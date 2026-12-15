@@ -1387,7 +1387,7 @@
   },
   "intl": {
     "005930.KS": {
-      "name": "三星電子",
+      "name": "三星电子",
       "price": 176900.0,
       "prevClose": 185500.0,
       "currency": "KRW",
@@ -1401,7 +1401,7 @@
       "combinedMktCapTrilKrw": 1154.8
     },
     "005935.KS": {
-      "name": "三星電子優先股",
+      "name": "三星电子优先股",
       "price": 150300.0,
       "prevClose": 154000.0,
       "currency": "KRW",
@@ -1452,7 +1452,7 @@
       "mktCapLocal": 8619345000.0
     },
     "2603.TW": {
-      "name": "長榮海運",
+      "name": "长荣海运",
       "price": 248.5,
       "prevClose": 259.5,
       "currency": "TWD",
@@ -1462,7 +1462,7 @@
       "mktCapLocal": 538002500000.0
     },
     "2609.TW": {
-      "name": "陽明海運",
+      "name": "阳明海运",
       "price": 56.4,
       "prevClose": 58.1,
       "currency": "TWD",

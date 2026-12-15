@@ -19,5 +19,5 @@
   <rect x="192" y="236" width="54" height="160" rx="12" fill="url(#cyan)"/>
   <rect x="268" y="182" width="54" height="214" rx="12" fill="url(#gold)"/>
   <rect x="344" y="144" width="54" height="252" rx="12" fill="rgba(255,255,255,0.88)"/>
-  <text x="256" y="114" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang HK', sans-serif" font-size="48" font-weight="700" letter-spacing="6">估值</text>
+  <text x="256" y="114" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="48" font-weight="700" letter-spacing="6">估值</text>
 </svg>

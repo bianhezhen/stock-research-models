@@ -49,14 +49,14 @@ QT_SYMBOLS = [
 
 # Non-Tencent exchanges fetched via Yahoo chart API (with verified fallback baselines)
 YAHOO_FALLBACKS = {
-    "005930.KS": {"name": "三星電子", "price": 188700.0, "prevClose": 188700.0, "currency": "KRW", "shares": 5846278608, "extraMcapKrwTril": 120.6},
-    "005935.KS": {"name": "三星電子優先股", "price": 150300.0, "prevClose": 150300.0, "currency": "KRW", "shares": 802371203},
+    "005930.KS": {"name": "三星电子", "price": 188700.0, "prevClose": 188700.0, "currency": "KRW", "shares": 5846278608, "extraMcapKrwTril": 120.6},
+    "005935.KS": {"name": "三星电子优先股", "price": 150300.0, "prevClose": 150300.0, "currency": "KRW", "shares": 802371203},
     "000660.KS": {"name": "SK海力士", "price": 1132000.0, "prevClose": 1132000.0, "currency": "KRW", "shares": 730492365},
     "NST.AX": {"name": "Northern Star", "price": 23.67, "prevClose": 23.67, "currency": "AUD", "shares": 1425000000},
     "EVN.AX": {"name": "Evolution Mining", "price": 11.83, "prevClose": 11.83, "currency": "AUD", "shares": 2065000000},
     "PRU.AX": {"name": "Perseus Mining", "price": 6.20, "prevClose": 6.20, "currency": "AUD", "shares": 1323000000},
-    "2603.TW": {"name": "長榮海運", "price": 215.0, "prevClose": 215.0, "currency": "TWD", "shares": 2165000000},
-    "2609.TW": {"name": "陽明海運", "price": 72.5, "prevClose": 72.5, "currency": "TWD", "shares": 3492000000},
+    "2603.TW": {"name": "长荣海运", "price": 215.0, "prevClose": 215.0, "currency": "TWD", "shares": 2165000000},
+    "2609.TW": {"name": "阳明海运", "price": 72.5, "prevClose": 72.5, "currency": "TWD", "shares": 3492000000},
 }
 
 

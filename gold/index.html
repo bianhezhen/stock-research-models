@@ -1,86 +1,86 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-HK">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>金礦股研究室 v2｜2259 逐礦橋接・US$2,000–5,000 金價壓力測試・18 金礦即時估值</title>
-  <meta name="description" content="紫金黃金國際 (02259.HK) 實績回測、Porgera 24.5% 權益法橋接、US$2,000–5,000 金價壓力測試與 18 家港股及國際金礦股即時股價、即時市值對比。" />
+  <title>金矿股研究室 v2｜2259 逐矿桥接・US$2,000–5,000 金价压力测试・18 金矿实时估值</title>
+  <meta name="description" content="紫金黄金国际 (02259.HK) 实绩回测、Porgera 24.5% 权益法桥接、US$2,000–5,000 金价压力测试与 18 家港股及国际金矿股实时股价、实时市值对比。" />
   <link rel="stylesheet" href="../assets/research-ui.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-group">
-        <a href="../index.html" class="nav-link">← 模型總庫</a>
-        <h1>金礦股研究室 v2 · 2259 &amp; 18 金礦即時估值</h1>
-        <span class="badge-tag">US$2,000–5,000 壓力測試</span>
+        <a href="../index.html" class="nav-link">← 模型总库</a>
+        <h1>金矿股研究室 v2 · 2259 &amp; 18 金矿实时估值</h1>
+        <span class="badge-tag">US$2,000–5,000 压力测试</span>
       </div>
       <div class="nav-actions">
-        <a href="../mining/zijin-2899.html" class="nav-link">2899 紫金礦業框架 ↗</a>
-        <a href="../models/gold/金礦股研究室_2259_實績回測與三年金價壓力測試_20261203.xlsx" class="nav-link" download>下載 2259 Excel</a>
-        <button type="button" class="nav-btn" id="btn-refresh">刷新股價・金價</button>
+        <a href="../mining/zijin-2899.html" class="nav-link">2899 紫金矿业框架 ↗</a>
+        <a href="../models/gold/金矿股研究室_2259_实绩回测与三年金价压力测试_20261203.xlsx" class="nav-link" download>下载 2259 Excel</a>
+        <button type="button" class="nav-btn" id="btn-refresh">刷新股价・金价</button>
       </div>
     </div>
   </header>
 
   <main class="container">
     <div class="status-banner">
-      <div><span class="dot" id="status-dot"></span><span id="status-text">正在連線 COMEX 黃金與 18 隻金礦股即時股價、市值…</span></div>
-      <div id="fx-info" style="font-size:12px;">口徑：2259 Porgera (24.5%) 採權益法單列，不併入集團收入或 CFO；重建版 v2</div>
+      <div><span class="dot" id="status-dot"></span><span id="status-text">正在连接 COMEX 黄金与 18 只金矿股实时股价、市值…</span></div>
+      <div id="fx-info" style="font-size:12px;">口径：2259 Porgera (24.5%) 采权益法单列，不并入集团收入或 CFO；重建版 v2</div>
     </div>
 
     <section class="macro-strip" id="macro-strip"></section>
 
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="stress" type="button">1. 2259 金價壓力測試 ($2,000–$5,000)</button>
-      <button class="tab-btn" data-tab="mines" type="button">2. 逐礦產量與 Porgera 股權橋</button>
-      <button class="tab-btn" data-tab="actuals" type="button">3. 2024–2026Q3 官方實績</button>
-      <button class="tab-btn" data-tab="peers" type="button">4. 18 家港股／國際金礦即時市值對比</button>
+      <button class="tab-btn active" data-tab="stress" type="button">1. 2259 金价压力测试 ($2,000–$5,000)</button>
+      <button class="tab-btn" data-tab="mines" type="button">2. 逐矿产量与 Porgera 股权桥</button>
+      <button class="tab-btn" data-tab="actuals" type="button">3. 2024–2026Q3 官方实绩</button>
+      <button class="tab-btn" data-tab="peers" type="button">4. 18 家港股／国际金矿实时市值对比</button>
     </nav>
 
     <!-- TAB 1: Stress Test -->
     <section id="panel-stress" class="card">
-      <h2>02259.HK 紫金黃金國際 · 三年金價現金流壓力測試 (2026-07 至 2029-06)</h2>
-      <p class="card-sub">起點（2026-06-30）：不受限現金等價物 US$3,869m、有息借款 US$430m（淨現金 US$3,439m）；基準售量 1.68 百萬oz/年（只計合併礦），基準 H1 實現金價 US$4,643/oz、年化 FCF US$2,833m，邊際權利金率 5%，有效稅率 30.03%（虧損不即時確認稅盾）。</p>
+      <h2>02259.HK 紫金黄金国际 · 三年金价现金流压力测试 (2026-07 至 2029-06)</h2>
+      <p class="card-sub">起点（2026-06-30）：不受限现金等价物 US$3,869m、有息借款 US$430m（净现金 US$3,439m）；基准售量 1.68 百万oz/年（只计合并矿），基准 H1 实现金价 US$4,643/oz、年化 FCF US$2,833m，边际权利金率 5%，有效税率 30.03%（亏损不即时确认税盾）。</p>
 
       <div class="controls-grid">
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>情景實現金價 (US$/oz)</span><strong id="lbl-gold">$3,700</strong></div>
+          <div class="ctrl-head"><span>情景实现金价 (US$/oz)</span><strong id="lbl-gold">$3,700</strong></div>
           <input type="range" id="rng-gold" min="2000" max="5000" step="25" value="3700" />
           <div class="preset-row">
-            <button type="button" class="preset-btn" data-gold="2000">$2,000 端點</button>
+            <button type="button" class="preset-btn" data-gold="2000">$2,000 端点</button>
             <button type="button" class="preset-btn" data-gold="2500">$2,500 保守</button>
-            <button type="button" class="preset-btn" data-gold="3500">$3,500 中樞</button>
-            <button type="button" class="preset-btn" id="btn-use-spot">套用即時金價</button>
-            <button type="button" class="preset-btn" data-gold="4643">$4,643 H1基準</button>
+            <button type="button" class="preset-btn" data-gold="3500">$3,500 中枢</button>
+            <button type="button" class="preset-btn" id="btn-use-spot">应用实时金价</button>
+            <button type="button" class="preset-btn" data-gold="4643">$4,643 H1基准</button>
             <button type="button" class="preset-btn" data-gold="5000">$5,000 上限</button>
           </div>
         </div>
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>合併售量倍數 (相對 1.68 Moz)</span><strong id="lbl-vol">1.00× (1.68 Moz)</strong></div>
+          <div class="ctrl-head"><span>合并售量倍数 (相对 1.68 Moz)</span><strong id="lbl-vol">1.00× (1.68 Moz)</strong></div>
           <input type="range" id="rng-vol" min="0.80" max="1.20" step="0.05" value="1.00" />
           <div class="preset-row">
             <button type="button" class="preset-btn" data-vol="0.8">0.8×</button>
-            <button type="button" class="preset-btn" data-vol="1.0">1.0× 基準</button>
-            <button type="button" class="preset-btn" data-vol="1.1">1.1× 擴產</button>
+            <button type="button" class="preset-btn" data-vol="1.0">1.0× 基准</button>
+            <button type="button" class="preset-btn" data-vol="1.1">1.1× 扩产</button>
             <button type="button" class="preset-btn" data-vol="1.2">1.2×</button>
           </div>
         </div>
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>每盎司額外成本變動 (US$/oz)</span><strong id="lbl-cost">$0/oz</strong></div>
+          <div class="ctrl-head"><span>每盎司额外成本变动 (US$/oz)</span><strong id="lbl-cost">$0/oz</strong></div>
           <input type="range" id="rng-cost" min="-200" max="400" step="25" value="0" />
           <div class="preset-row">
             <button type="button" class="preset-btn" data-cost="-100">-$100</button>
-            <button type="button" class="preset-btn" data-cost="0">$0 基準</button>
-            <button type="button" class="preset-btn" data-cost="150">+$150 通脹</button>
-            <button type="button" class="preset-btn" data-cost="300">+$300 壓力</button>
+            <button type="button" class="preset-btn" data-cost="0">$0 基准</button>
+            <button type="button" class="preset-btn" data-cost="150">+$150 通胀</button>
+            <button type="button" class="preset-btn" data-cost="300">+$300 压力</button>
           </div>
         </div>
       </div>
 
       <div class="kpi-grid" id="stress-kpis"></div>
 
-      <h2 style="margin-top:20px;">US$2,000–5,000 金價壓力測試全表（含三年末淨現金／淨債務路徑）</h2>
+      <h2 style="margin-top:20px;">US$2,000–5,000 金价压力测试全表（含三年末净现金／净债务路径）</h2>
       <div class="table-wrap">
         <table class="data-table" id="stress-table"></table>
       </div>
@@ -88,8 +88,8 @@
 
     <!-- TAB 2: Mine-by-mine & Porgera Bridge -->
     <section id="panel-mines" class="card" hidden>
-      <h2>2259 逐礦產量、AISC 與 Porgera 24.5% 權益法覆核</h2>
-      <p class="card-sub">9M26 集團實際產金 41.0 噸（全年指引 59.2 噸，隱含 Q4 需 18.2 噸，較 Q3 13.7 噸 +32.8%）。Porgera 保留紫金原指引 3.3 噸（H1 1.3 噸；若參考同持股 24.5% 之 Barrick Q3 15 koz ≈ 0.47 噸，推算 YTD 約 1.77 噸、達標需 Q4 約 1.53 噸；Barrick 全年 80–100 koz ≈ 2.49–3.11 噸僅列獨立比較區間）。</p>
+      <h2>2259 逐矿产量、AISC 与 Porgera 24.5% 权益法复核</h2>
+      <p class="card-sub">9M26 集团实际产金 41.0 吨（全年指引 59.2 吨，隐含 Q4 需 18.2 吨，较 Q3 13.7 吨 +32.8%）。Porgera 保留紫金原指引 3.3 吨（H1 1.3 吨；若参考同持股 24.5% 之 Barrick Q3 15 koz ≈ 0.47 吨，推算 YTD 约 1.77 吨、达标需 Q4 约 1.53 吨；Barrick 全年 80–100 koz ≈ 2.49–3.11 吨仅列独立比较区间）。</p>
       <div class="kpi-grid" id="bridge-kpis" style="margin-bottom:16px;"></div>
       <div class="table-wrap">
         <table class="data-table" id="mines-table"></table>
@@ -98,8 +98,8 @@
 
     <!-- TAB 3: Official Actuals -->
     <section id="panel-actuals" class="card" hidden>
-      <h2>02259.HK 紫金黃金國際 · 2024–2026Q3 官方實績序列</h2>
-      <p class="card-sub">嚴格鎖定披露原值，歷史實績永不被情景滑桿覆寫。FCF = CFO − 現金 PPE − 現金無形資產（剔除併購對價）。</p>
+      <h2>02259.HK 紫金黄金国际 · 2024–2026Q3 官方实绩序列</h2>
+      <p class="card-sub">严格锁定披露原值，历史实绩永不被情景滑块覆盖。FCF = CFO − 现金 PPE − 现金无形资产（剔除并购对价）。</p>
       <div class="table-wrap">
         <table class="data-table" id="actuals-table"></table>
       </div>
@@ -107,8 +107,8 @@
 
     <!-- TAB 4: 18 Global & HK Gold Miners Live Comparison -->
     <section id="panel-peers" class="card" hidden>
-      <h2>18 家港股與國際金礦股 · 即時股價、即時市值與類石油框架估值對比</h2>
-      <p class="card-sub">市值與企業價值 (EV = 即時市值 + 淨負債) 隨即時股價及匯率自動重算；單盎司現貨利潤率以即時 COMEX 金價減公司披露 AISC 計算。</p>
+      <h2>18 家港股与国际金矿股 · 实时股价、实时市值与类石油框架估值对比</h2>
+      <p class="card-sub">市值与企业价值 (EV = 实时市值 + 净负债) 随实时股价及汇率自动重算；单盎司现货利润率以实时 COMEX 金价减公司披露 AISC 计算。</p>
       <div class="table-wrap hide-mobile-table">
         <table class="data-table" id="peers-table"></table>
       </div>
@@ -136,15 +136,15 @@
       };
 
       const MINES = [
-        { name: "Buriticá (哥倫比亞)", guideT: 9.2, h1_25: 3.9, h1_26: 4.2, aisc: 1235, basis: "合併控制礦 · 高品位地下礦" },
-        { name: "Rosebel (蘇里南)", guideT: 8.7, h1_25: 3.3, h1_26: 3.8, aisc: 1701, basis: "合併控制礦 · 露天礦" },
-        { name: "Akyem (加納)", guideT: 8.5, h1_25: 1.2, h1_26: 4.0, aisc: 2023, basis: "合併控制礦 · 2025年4月完成收購" },
-        { name: "Norton (澳洲)", guideT: 8.4, h1_25: 3.9, h1_26: 3.8, aisc: 2146, basis: "合併控制礦 · 綁定擴產改造" },
-        { name: "Raygorodok (哈薩克)", guideT: 6.4, h1_25: 0.0, h1_26: 3.3, aisc: 1560, basis: "合併控制礦 · 2025年10月收購" },
-        { name: "Jilau / Taror (塔吉克)", guideT: 6.2, h1_25: 3.0, h1_26: 2.9, aisc: 1298, basis: "合併控制礦 · 低成本主力" },
-        { name: "Aurora (圭亞那)", guideT: 5.0, h1_25: 2.0, h1_26: 2.2, aisc: 1682, basis: "合併控制礦 · 地採轉型" },
-        { name: "Taldybulak (吉爾吉斯)", guideT: 3.5, h1_25: 1.7, h1_26: 1.8, aisc: 2038, basis: "合併控制礦" },
-        { name: "Porgera (巴新 · 24.5%權益)", guideT: 3.3, h1_25: 0.0, h1_26: 1.3, aisc: null, basis: "權益法合資（不併入收入/CFO；賬面值 US$253.4m；Barrick 口徑 YTD≈1.77t）" }
+        { name: "Buriticá (哥伦比亚)", guideT: 9.2, h1_25: 3.9, h1_26: 4.2, aisc: 1235, basis: "合并控制矿 · 高品位地下矿" },
+        { name: "Rosebel (苏里南)", guideT: 8.7, h1_25: 3.3, h1_26: 3.8, aisc: 1701, basis: "合并控制矿 · 露天矿" },
+        { name: "Akyem (加纳)", guideT: 8.5, h1_25: 1.2, h1_26: 4.0, aisc: 2023, basis: "合并控制矿 · 2025年4月完成收购" },
+        { name: "Norton (澳洲)", guideT: 8.4, h1_25: 3.9, h1_26: 3.8, aisc: 2146, basis: "合并控制矿 · 绑定扩产改造" },
+        { name: "Raygorodok (哈萨克)", guideT: 6.4, h1_25: 0.0, h1_26: 3.3, aisc: 1560, basis: "合并控制矿 · 2025年10月收购" },
+        { name: "Jilau / Taror (塔吉克)", guideT: 6.2, h1_25: 3.0, h1_26: 2.9, aisc: 1298, basis: "合并控制矿 · 低成本主力" },
+        { name: "Aurora (圭亚那)", guideT: 5.0, h1_25: 2.0, h1_26: 2.2, aisc: 1682, basis: "合并控制矿 · 地采转型" },
+        { name: "Taldybulak (吉尔吉斯)", guideT: 3.5, h1_25: 1.7, h1_26: 1.8, aisc: 2038, basis: "合并控制矿" },
+        { name: "Porgera (巴新 · 24.5%权益)", guideT: 3.3, h1_25: 0.0, h1_26: 1.3, aisc: null, basis: "权益法合资（不并入收入/CFO；账面值 US$253.4m；Barrick 口径 YTD≈1.77t）" }
       ];
 
       const ACTUALS = [
@@ -153,29 +153,29 @@
         { period: "2025 H2", rev: 3387, pbt: 1890.0, np: 1081.0, cfo: 1985.0, ppe: 344.9, intang: 12.08, fcf: 1628.0, prodT: "27.9", realGold: "—" },
         { period: "2025 FY", rev: 5383, pbt: 2754.0, np: 1602.0, cfo: 2402.0, ppe: 595.2, intang: 20.10, fcf: 1787.0, prodT: "46.9", realGold: "—" },
         { period: "2026 H1", rev: 3987, pbt: 2368.0, np: 1451.0, cfo: 1798.0, ppe: 364.9, intang: 16.89, fcf: 1417.0, prodT: "27.3", realGold: "$4,643" },
-        { period: "2026 Q3 (單季)", rev: 1822, pbt: 932.1, np: 564.1, cfo: 979.5, ppe: null, intang: null, fcf: null, prodT: "13.7", realGold: "季報未單列" },
-        { period: "2026 9M (累計)", rev: 5809, pbt: 3300.0, np: 2015.0, cfo: 2778.0, ppe: null, intang: null, fcf: null, prodT: "41.0", realGold: "季報未單列" }
+        { period: "2026 Q3 (单季)", rev: 1822, pbt: 932.1, np: 564.1, cfo: 979.5, ppe: null, intang: null, fcf: null, prodT: "13.7", realGold: "季报未单列" },
+        { period: "2026 9M (累计)", rev: 5809, pbt: 3300.0, np: 2015.0, cfo: 2778.0, ppe: null, intang: null, fcf: null, prodT: "41.0", realGold: "季报未单列" }
       ];
 
       const PEERS = [
-        { market: "港股", code: "02259.HK", name: "紫金黃金國際", spec: { qt: "hk02259" }, basePrice: 115.7, curr: "HKD", baseMcapB: 39.43, netDebtB: -3.44, koz27: 1900, aisc: 1649, note: "9M26 AISC $1,649 (Q3 $1,591)" },
-        { market: "港股", code: "02899.HK", name: "紫金礦業", spec: { qt: "hk02899", aShare: "sh601899" }, basePrice: 25.34, curr: "HKD", baseMcapB: 94.57, netDebtB: 5.11, koz27: 3200, aisc: null, note: "A+H實算市值 · 銅金多元" },
-        { market: "美股", code: "NEM", name: "Newmont", spec: { qt: "usNEM" }, basePrice: 108.26, curr: "USD", baseMcapB: 112.5, netDebtB: -3.20, koz27: 5300, aisc: 1520, note: "副產品 AISC 指引 $1,520" },
+        { market: "港股", code: "02259.HK", name: "紫金黄金国际", spec: { qt: "hk02259" }, basePrice: 115.7, curr: "HKD", baseMcapB: 39.43, netDebtB: -3.44, koz27: 1900, aisc: 1649, note: "9M26 AISC $1,649 (Q3 $1,591)" },
+        { market: "港股", code: "02899.HK", name: "紫金矿业", spec: { qt: "hk02899", aShare: "sh601899" }, basePrice: 25.34, curr: "HKD", baseMcapB: 94.57, netDebtB: 5.11, koz27: 3200, aisc: null, note: "A+H实算市值 · 铜金多元" },
+        { market: "美股", code: "NEM", name: "Newmont", spec: { qt: "usNEM" }, basePrice: 108.26, curr: "USD", baseMcapB: 112.5, netDebtB: -3.20, koz27: 5300, aisc: 1520, note: "副产品 AISC 指引 $1,520" },
         { market: "美股", code: "AEM", name: "Agnico Eagle", spec: { qt: "usAEM" }, basePrice: 174.39, curr: "USD", baseMcapB: 88.16, netDebtB: -3.42, koz27: 3350, aisc: 1550, note: "9M26 AISC $1,529" },
         { market: "美股", code: "B", name: "Barrick Mining", spec: { qt: "usB" }, basePrice: 36.31, curr: "USD", baseMcapB: 59.14, netDebtB: -0.91, koz27: 3100, aisc: 1911, note: "Q326 AISC $1,911" },
         { market: "美股", code: "KGC", name: "Kinross Gold", spec: { qt: "usKGC" }, basePrice: 19.57, curr: "USD", baseMcapB: 23.05, netDebtB: -1.90, koz27: 2100, aisc: 1947, note: "Q326 Au eq. AISC $1,947" },
         { market: "澳股", code: "NST.AX", name: "Northern Star", spec: { intl: "NST.AX" }, basePrice: 23.67, curr: "AUD", baseMcapB: 22.43, netDebtB: 0.08, koz27: 1575, aisc: 2138, note: "Q1FY27 A$3,217/oz" },
-        { market: "澳股", code: "EVN.AX", name: "Evolution Mining", spec: { intl: "EVN.AX" }, basePrice: 11.83, curr: "AUD", baseMcapB: 16.23, netDebtB: -0.09, koz27: 720, aisc: 1100, note: "含銅副產抵扣低 AISC" },
+        { market: "澳股", code: "EVN.AX", name: "Evolution Mining", spec: { intl: "EVN.AX" }, basePrice: 11.83, curr: "AUD", baseMcapB: 16.23, netDebtB: -0.09, koz27: 720, aisc: 1100, note: "含铜副产抵扣低 AISC" },
         { market: "澳股", code: "PRU.AX", name: "Perseus Mining", spec: { intl: "PRU.AX" }, basePrice: 6.20, curr: "AUD", baseMcapB: 5.45, netDebtB: -0.90, koz27: 450, aisc: 1950, note: "FY27 指引 $1,835–2,070" },
-        { market: "港股", code: "01787.HK", name: "山東黃金", spec: { qt: "hk01787", aShare: "sh600547" }, basePrice: 16.34, curr: "HKD", baseMcapB: 12.40, netDebtB: 3.19, koz27: 1550, aisc: null, note: "Q3公允值波動拖累" },
-        { market: "港股", code: "06693.HK", name: "赤峰黃金", spec: { qt: "hk06693", aShare: "sh600988" }, basePrice: 30.76, curr: "HKD", baseMcapB: 8.69, netDebtB: -0.64, koz27: 550, aisc: 1600, note: "估算 AISC $1,550–1,650" },
-        { market: "港股", code: "02099.HK", name: "中國黃金國際", spec: { qt: "hk02099" }, basePrice: 148.10, curr: "HKD", baseMcapB: 7.53, netDebtB: -0.43, koz27: 175, aisc: null, note: "金銅混合（9M淨利 $766m）" },
-        { market: "港股", code: "01818.HK", name: "招金礦業", spec: { qt: "hk01818" }, basePrice: 15.88, curr: "HKD", baseMcapB: 7.23, netDebtB: 2.07, koz27: 750, aisc: null, note: "海域金礦投產期" },
-        { market: "港股", code: "03939.HK", name: "萬國黃金", spec: { qt: "hk03939" }, basePrice: 10.98, curr: "HKD", baseMcapB: 6.18, netDebtB: -0.25, koz27: 350, aisc: null, note: "高品位擴產期" },
-        { market: "港股", code: "03330.HK", name: "靈寶黃金", spec: { qt: "hk03330" }, basePrice: 14.32, curr: "HKD", baseMcapB: 2.52, netDebtB: 0.59, koz27: 400, aisc: null, note: "併購擴產期" },
-        { market: "港股", code: "00340.HK", name: "潼關黃金", spec: { qt: "hk00340" }, basePrice: 2.28, curr: "HKD", baseMcapB: 1.54, netDebtB: 0.00, koz27: 140, aisc: null, note: "高品位地下礦" },
-        { market: "港股", code: "03788.HK", name: "中國罕王", spec: { qt: "hk03788" }, basePrice: 2.38, curr: "HKD", baseMcapB: 0.74, netDebtB: -0.09, koz27: 180, aisc: null, note: "澳洲金礦建設期" },
-        { market: "港股", code: "02489.HK", name: "集海資源", spec: { qt: "hk02489" }, basePrice: 0.65, curr: "HKD", baseMcapB: 0.20, netDebtB: -0.13, koz27: 65, aisc: null, note: "小型淨現金金礦" }
+        { market: "港股", code: "01787.HK", name: "山东黄金", spec: { qt: "hk01787", aShare: "sh600547" }, basePrice: 16.34, curr: "HKD", baseMcapB: 12.40, netDebtB: 3.19, koz27: 1550, aisc: null, note: "Q3公允值波动拖累" },
+        { market: "港股", code: "06693.HK", name: "赤峰黄金", spec: { qt: "hk06693", aShare: "sh600988" }, basePrice: 30.76, curr: "HKD", baseMcapB: 8.69, netDebtB: -0.64, koz27: 550, aisc: 1600, note: "估算 AISC $1,550–1,650" },
+        { market: "港股", code: "02099.HK", name: "中国黄金国际", spec: { qt: "hk02099" }, basePrice: 148.10, curr: "HKD", baseMcapB: 7.53, netDebtB: -0.43, koz27: 175, aisc: null, note: "金铜混合（9M净利 $766m）" },
+        { market: "港股", code: "01818.HK", name: "招金矿业", spec: { qt: "hk01818" }, basePrice: 15.88, curr: "HKD", baseMcapB: 7.23, netDebtB: 2.07, koz27: 750, aisc: null, note: "海域金矿投产期" },
+        { market: "港股", code: "03939.HK", name: "万国黄金", spec: { qt: "hk03939" }, basePrice: 10.98, curr: "HKD", baseMcapB: 6.18, netDebtB: -0.25, koz27: 350, aisc: null, note: "高品位扩产期" },
+        { market: "港股", code: "03330.HK", name: "灵宝黄金", spec: { qt: "hk03330" }, basePrice: 14.32, curr: "HKD", baseMcapB: 2.52, netDebtB: 0.59, koz27: 400, aisc: null, note: "并购扩产期" },
+        { market: "港股", code: "00340.HK", name: "潼关黄金", spec: { qt: "hk00340" }, basePrice: 2.28, curr: "HKD", baseMcapB: 1.54, netDebtB: 0.00, koz27: 140, aisc: null, note: "高品位地下矿" },
+        { market: "港股", code: "03788.HK", name: "中国罕王", spec: { qt: "hk03788" }, basePrice: 2.38, curr: "HKD", baseMcapB: 0.74, netDebtB: -0.09, koz27: 180, aisc: null, note: "澳洲金矿建设期" },
+        { market: "港股", code: "02489.HK", name: "集海资源", spec: { qt: "hk02489" }, basePrice: 0.65, curr: "HKD", baseMcapB: 0.20, netDebtB: -0.13, koz27: 65, aisc: null, note: "小型净现金金矿" }
       ];
 
       let spotGold = 3705.9;
@@ -228,24 +228,24 @@
 
         document.getElementById("stress-kpis").innerHTML = `
           <div class="kpi-box">
-            <div class="kpi-title">02259 即時股價 / 市值</div>
+            <div class="kpi-title">02259 实时股价 / 市值</div>
             <div class="kpi-num">HK$${price2259.toFixed(2)}</div>
-            <div class="kpi-foot">即時市值 ${mcapHkdYi.toFixed(1)} 億港元 (US$${mcapUsdB.toFixed(2)}B)</div>
+            <div class="kpi-foot">实时市值 ${mcapHkdYi.toFixed(1)} 亿港元 (US$${mcapUsdB.toFixed(2)}B)</div>
           </div>
           <div class="kpi-box">
-            <div class="kpi-title">即時企業價值 (Live EV)</div>
+            <div class="kpi-title">实时企业价值 (Live EV)</div>
             <div class="kpi-num">US$${evUsdB.toFixed(2)}B</div>
-            <div class="kpi-foot">扣除淨現金 US$3.44B</div>
+            <div class="kpi-foot">扣除净现金 US$3.44B</div>
           </div>
           <div class="kpi-box">
-            <div class="kpi-title">情景年度自由現金流 (FCF)</div>
+            <div class="kpi-title">情景年度自由现金流 (FCF)</div>
             <div class="kpi-num ${cur.annualFcf < 0 ? 'down' : 'up'}">US$${Math.round(cur.annualFcf).toLocaleString()}m</div>
-            <div class="kpi-foot">即時市值 FCF 收益率 ${fcfYield.toFixed(2)}%</div>
+            <div class="kpi-foot">实时市值 FCF 收益率 ${fcfYield.toFixed(2)}%</div>
           </div>
           <div class="kpi-box">
-            <div class="kpi-title">三年末淨現金 / (淨債務)</div>
-            <div class="kpi-num ${cur.y3NetDebt > 0 ? 'down' : 'up'}">${cur.y3NetDebt <= 0 ? '淨現金 $' + Math.round(-cur.y3NetDebt).toLocaleString() + 'm' : '淨債 $' + Math.round(cur.y3NetDebt).toLocaleString() + 'm'}</div>
-            <div class="kpi-foot">假設每年派息 US$1,288m 不變</div>
+            <div class="kpi-title">三年末净现金 / (净债务)</div>
+            <div class="kpi-num ${cur.y3NetDebt > 0 ? 'down' : 'up'}">${cur.y3NetDebt <= 0 ? '净现金 $' + Math.round(-cur.y3NetDebt).toLocaleString() + 'm' : '净债 $' + Math.round(cur.y3NetDebt).toLocaleString() + 'm'}</div>
+            <div class="kpi-foot">假设每年派息 US$1,288m 不变</div>
           </div>
         `;
 
@@ -253,14 +253,14 @@
         document.getElementById("stress-table").innerHTML = `
           <thead>
             <tr>
-              <th>實現金價 (US$/oz)</th>
-              <th>年度稅前增減 ($m)</th>
-              <th>現金稅增減 ($m)</th>
+              <th>实现金价 (US$/oz)</th>
+              <th>年度税前增减 ($m)</th>
+              <th>现金税增减 ($m)</th>
               <th>年度 FCF ($m)</th>
-              <th>即時 FCF Yield</th>
-              <th>1年末淨債務 ($m)</th>
-              <th>2年末淨債務 ($m)</th>
-              <th>3年末淨債務 ($m)</th>
+              <th>实时 FCF Yield</th>
+              <th>1年末净债务 ($m)</th>
+              <th>2年末净债务 ($m)</th>
+              <th>3年末净债务 ($m)</th>
             </tr>
           </thead>
           <tbody>
@@ -269,7 +269,7 @@
               const yld = mcapUsdB > 0 ? ((r.annualFcf / 1000) / mcapUsdB) * 100 : 0;
               const hi = Math.abs(g - gold) < 13 ? 'style="background:rgba(15,76,129,0.08);font-weight:700;"' : "";
               return `<tr ${hi}>
-                <td>US$${g.toLocaleString()}${g === 2000 ? ' <span class="pill amber">端點驗收</span>' : ""}</td>
+                <td>US$${g.toLocaleString()}${g === 2000 ? ' <span class="pill amber">端点验收</span>' : ""}</td>
                 <td>${fmtSigned(r.preTaxDelta)}</td>
                 <td>${fmtSigned(r.taxDelta)}</td>
                 <td class="${r.annualFcf < 0 ? 'down' : 'up'}">${Math.round(r.annualFcf).toLocaleString()}</td>
@@ -286,29 +286,29 @@
         const nav3500Usdm = BASE_2259.controlledPv3500 + BASE_2259.porgeraBvUsdm + BASE_2259.cashUsdm - BASE_2259.debtUsdm - BASE_2259.leaseUsdm;
         const navPerShareHkd = (nav3500Usdm / BASE_2259.sharesM) * usdHkd;
         document.getElementById("bridge-kpis").innerHTML = `
-          <div class="kpi-box"><div class="kpi-title">8 座控制礦歸屬 PV (@$3,500)</div><div class="kpi-num">US$14,010m</div><div class="kpi-foot">各礦僅乘一次權益比例</div></div>
-          <div class="kpi-box"><div class="kpi-title">Porgera 合資賬面值 (24.5%)</div><div class="kpi-num">US$253.4m</div><div class="kpi-foot">權益法替代估值，不重計礦山 DCF</div></div>
-          <div class="kpi-box"><div class="kpi-title">示意股權 NAV (@$3,500, r=8%)</div><div class="kpi-num">US$17,622m</div><div class="kpi-foot">折合 HK$${navPerShareHkd.toFixed(2)}/股 · 即時 P/NAV ${(price2259 / navPerShareHkd).toFixed(2)}×</div></div>
-          <div class="kpi-box"><div class="kpi-title">9M26 實際產金 / 全年指引</div><div class="kpi-num">41.0t / 59.2t</div><div class="kpi-foot">達標率 69.3% · Q4 需產 18.2t</div></div>
+          <div class="kpi-box"><div class="kpi-title">8 座控制矿归属 PV (@$3,500)</div><div class="kpi-num">US$14,010m</div><div class="kpi-foot">各矿仅乘一次权益比例</div></div>
+          <div class="kpi-box"><div class="kpi-title">Porgera 合资账面值 (24.5%)</div><div class="kpi-num">US$253.4m</div><div class="kpi-foot">权益法替代估值，不重计矿山 DCF</div></div>
+          <div class="kpi-box"><div class="kpi-title">示意股权 NAV (@$3,500, r=8%)</div><div class="kpi-num">US$17,622m</div><div class="kpi-foot">折合 HK$${navPerShareHkd.toFixed(2)}/股 · 实时 P/NAV ${(price2259 / navPerShareHkd).toFixed(2)}×</div></div>
+          <div class="kpi-box"><div class="kpi-title">9M26 实际产金 / 全年指引</div><div class="kpi-num">41.0t / 59.2t</div><div class="kpi-foot">达标率 69.3% · Q4 需产 18.2t</div></div>
         `;
 
         document.getElementById("mines-table").innerHTML = `
           <thead>
             <tr>
-              <th>礦山名稱</th>
-              <th>2026 指引 (噸)</th>
-              <th>2025 H1 (噸)</th>
-              <th>2026 H1 (噸)</th>
-              <th>H1 佔全年指引</th>
+              <th>矿山名称</th>
+              <th>2026 指引 (吨)</th>
+              <th>2025 H1 (吨)</th>
+              <th>2026 H1 (吨)</th>
+              <th>H1 占全年指引</th>
               <th>2026 H1 AISC ($/oz)</th>
-              <th>即時現貨利潤率 ($/oz)</th>
-              <th>會計與估值口徑</th>
+              <th>实时现货利润率 ($/oz)</th>
+              <th>会计与估值口径</th>
             </tr>
           </thead>
           <tbody>
             ${MINES.map((m) => {
               const pct = ((m.h1_26 / m.guideT) * 100).toFixed(1) + "%";
-              const margin = m.aisc != null ? `$${Math.round(spotGold - m.aisc).toLocaleString()}` : "權益法單列";
+              const margin = m.aisc != null ? `$${Math.round(spotGold - m.aisc).toLocaleString()}` : "权益法单列";
               return `<tr>
                 <td><strong>${m.name}</strong></td>
                 <td>${m.guideT.toFixed(1)}</td>
@@ -327,16 +327,16 @@
         document.getElementById("actuals-table").innerHTML = `
           <thead>
             <tr>
-              <th>報告期</th>
+              <th>报告期</th>
               <th>收入 (US$m)</th>
-              <th>稅前盈利 (US$m)</th>
-              <th>歸母淨利 (US$m)</th>
+              <th>税前盈利 (US$m)</th>
+              <th>归母净利 (US$m)</th>
               <th>CFO (US$m)</th>
-              <th>現金 PPE (US$m)</th>
-              <th>無形資產 (US$m)</th>
-              <th>嚴格 FCF (US$m)</th>
-              <th>產金 (噸)</th>
-              <th>實現金價</th>
+              <th>现金 PPE (US$m)</th>
+              <th>无形资产 (US$m)</th>
+              <th>严格 FCF (US$m)</th>
+              <th>产金 (吨)</th>
+              <th>实现金价</th>
             </tr>
           </thead>
           <tbody>
@@ -348,7 +348,7 @@
               <td>${a.cfo.toLocaleString()}</td>
               <td>${a.ppe != null ? a.ppe.toLocaleString() : "—"}</td>
               <td>${a.intang != null ? a.intang.toLocaleString() : "—"}</td>
-              <td>${a.fcf != null ? a.fcf.toLocaleString() : "季報未單列"}</td>
+              <td>${a.fcf != null ? a.fcf.toLocaleString() : "季报未单列"}</td>
               <td>${a.prodT}</td>
               <td>${a.realGold}</td>
             </tr>`).join("")}
@@ -370,17 +370,17 @@
         document.getElementById("peers-table").innerHTML = `
           <thead>
             <tr>
-              <th>代碼 / 公司</th>
-              <th>市場</th>
-              <th>即時股價</th>
+              <th>代码 / 公司</th>
+              <th>市场</th>
+              <th>实时股价</th>
               <th>即日升跌</th>
-              <th>即時市值 (US$B)</th>
-              <th>淨負債/(現金) ($B)</th>
-              <th>即時 EV (US$B)</th>
-              <th>2027E 產金 (koz)</th>
-              <th>即時 EV/oz ($/oz)</th>
+              <th>实时市值 (US$B)</th>
+              <th>净负债/(现金) ($B)</th>
+              <th>实时 EV (US$B)</th>
+              <th>2027E 产金 (koz)</th>
+              <th>实时 EV/oz ($/oz)</th>
               <th>AISC ($/oz)</th>
-              <th>即時金價利潤率</th>
+              <th>实时金价利润率</th>
             </tr>
           </thead>
           <tbody>
@@ -396,7 +396,7 @@
                 <td>$${r.evB.toFixed(2)}B</td>
                 <td>${r.koz27.toLocaleString()}</td>
                 <td>${r.evPerOz ? "$" + Math.round(r.evPerOz).toLocaleString() : "—"}</td>
-                <td>${r.aisc ? "$" + r.aisc.toLocaleString() : "非統一AISC"}</td>
+                <td>${r.aisc ? "$" + r.aisc.toLocaleString() : "非统一AISC"}</td>
                 <td class="up">${r.margin != null ? "$" + Math.round(r.margin).toLocaleString() + "/oz" : r.note}</td>
               </tr>`;
             }).join("")}
@@ -411,9 +411,9 @@
               <div style="text-align:right;"><strong>${LiveMarket.formatPrice(r.price, r.curr)}</strong> <span class="${cls}">${r.chg > 0 ? "+" : ""}${r.chg.toFixed(2)}%</span></div>
             </div>
             <div class="m-card-grid">
-              <div><span style="color:var(--text-muted)">即時市值：</span><strong>US$${r.mcapB.toFixed(2)}B</strong></div>
-              <div><span style="color:var(--text-muted)">即時 EV：</span><strong>US$${r.evB.toFixed(2)}B</strong></div>
-              <div><span style="color:var(--text-muted)">27E 產金：</span>${r.koz27.toLocaleString()} koz</div>
+              <div><span style="color:var(--text-muted)">实时市值：</span><strong>US$${r.mcapB.toFixed(2)}B</strong></div>
+              <div><span style="color:var(--text-muted)">实时 EV：</span><strong>US$${r.evB.toFixed(2)}B</strong></div>
+              <div><span style="color:var(--text-muted)">27E 产金：</span>${r.koz27.toLocaleString()} koz</div>
               <div><span style="color:var(--text-muted)">EV / oz：</span>${r.evPerOz ? "$" + Math.round(r.evPerOz).toLocaleString() : "—"}</div>
             </div>
           </div>`;
@@ -432,14 +432,14 @@
         const st = document.getElementById("status-text");
         dot.className = `dot ${LiveMarket.state.liveOk ? "ok" : ""}`;
         st.textContent = LiveMarket.state.liveOk
-          ? `即時股價・市值・COMEX金價已連線更新 (${LiveMarket.state.updatedAtHkt})`
-          : `基準快照模式 (${LiveMarket.state.updatedAtHkt || "離線備援"})`;
+          ? `实时股价・市值・COMEX金价已更新 (${LiveMarket.state.updatedAtHkt})`
+          : `基准快照模式 (${LiveMarket.state.updatedAtHkt || "离线备用"})`;
 
         const items = [
-          { k: "COMEX 即時金價", v: `$${spotGold.toFixed(2)}/oz`, c: gc ? gc.changePct : 0 },
-          { k: "02259 紫金黃金國際", v: s2259 ? `HK$${s2259.price.toFixed(2)}` : "HK$115.70", c: s2259 ? s2259.changePct : 0, sub: s2259 ? s2259.mktCapDisplay : "" },
-          { k: "02899 紫金礦業 (A+H)", v: s2899 ? `HK$${s2899.price.toFixed(2)}` : "HK$25.34", c: s2899 ? s2899.changePct : 0, sub: s2899 ? s2899.mktCapDisplay : "" },
-          { k: "COMEX 白銀 / 美銅", v: si ? `$${si.price.toFixed(2)} / $${hg ? (hg.price/100).toFixed(2) : "5.70"}` : "—", c: si ? si.changePct : 0 }
+          { k: "COMEX 实时金价", v: `$${spotGold.toFixed(2)}/oz`, c: gc ? gc.changePct : 0 },
+          { k: "02259 紫金黄金国际", v: s2259 ? `HK$${s2259.price.toFixed(2)}` : "HK$115.70", c: s2259 ? s2259.changePct : 0, sub: s2259 ? s2259.mktCapDisplay : "" },
+          { k: "02899 紫金矿业 (A+H)", v: s2899 ? `HK$${s2899.price.toFixed(2)}` : "HK$25.34", c: s2899 ? s2899.changePct : 0, sub: s2899 ? s2899.mktCapDisplay : "" },
+          { k: "COMEX 白银 / 美铜", v: si ? `$${si.price.toFixed(2)} / $${hg ? (hg.price/100).toFixed(2) : "5.70"}` : "—", c: si ? si.changePct : 0 }
         ];
         document.getElementById("macro-strip").innerHTML = items.map((it) => {
           const cls = it.c > 0 ? "up" : it.c < 0 ? "down" : "flat";

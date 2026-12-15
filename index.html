@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-HK">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>股票研究模型與 App 總控台｜全板塊即時股價與市值更新</title>
-  <meta name="description" content="跨板塊已完成股票研究模型與港股回購監察 App 總入口：涵蓋石油、黃金礦業、煤炭、集運油運、韓國記憶體半導體、港股高息、嚴格淨現金及穿透 NAV 模型，全面整合即時股價與即時市值更新。" />
+  <title>股票研究模型与 App 总控台｜全板块实时股价与市值更新</title>
+  <meta name="description" content="跨板块已完成股票研究模型与港股回购监控 App 总入口：涵盖石油、黄金矿业、煤炭、集运油运、韩国存储芯片、港股高息、严格净现金及穿透 NAV 模型，全面整合实时股价与实时市值更新。" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="股票模型" />
@@ -85,14 +85,14 @@
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-group">
-        <h1>跨板塊股票模型與即時估值總控台</h1>
-        <span class="badge-tag">35 標的 · 即時股價與市值</span>
+        <h1>跨板块股票模型与实时估值总控台</h1>
+        <span class="badge-tag">35 只股票 · 实时股价与市值</span>
       </div>
       <div class="nav-actions">
-        <a href="https://bianhezhen.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener" class="nav-link" id="buyback-link">港股回購監察 App ↗</a>
-        <a href="./models/index/Codex_Backup_跨板塊研究總索引_2026Q3_20261129_現行版.xlsx" class="nav-link" download>下載總索引 Excel</a>
-        <button type="button" class="nav-btn" id="btn-refresh">刷新即時股價・市值</button>
-        <a href="./__auth/logout" class="nav-link" id="site-link" title="在此裝置登出並重新上鎖">鎖定</a>
+        <a href="https://bianhezhen.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener" class="nav-link" id="buyback-link">港股回购监控 App ↗</a>
+        <a href="./models/index/Codex_Backup_跨板块研究总索引_2026Q3_20261129_现行版.xlsx" class="nav-link" download>下载总索引 Excel</a>
+        <button type="button" class="nav-btn" id="btn-refresh">刷新实时股价・市值</button>
+        <a href="./__auth/logout" class="nav-link" id="site-link" title="在此设备上退出登录并重新锁定">锁定</a>
       </div>
     </div>
   </header>
@@ -101,31 +101,31 @@
     <div class="status-banner">
       <div>
         <span class="dot" id="status-dot"></span>
-        <span id="status-text">正在連線港股、A股、美股、商品期貨與匯率即時接口…</span>
+        <span id="status-text">正在获取港股、A 股、美股、商品期货的实时行情和汇率…</span>
       </div>
       <div style="display:flex;align-items:center;gap:10px;font-size:12px;">
         <label style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;">
           <input type="checkbox" id="chk-auto" checked />
-          <span>每 60 秒自動刷新</span>
+          <span>每 60 秒自动刷新</span>
         </label>
-        <span>A+H 雙重上市同時顯示「A+H 實算總市值」與「H股口徑市值」</span>
+        <span>A+H 双重上市同时显示「A+H 实算总市值」与「H股口径市值」</span>
       </div>
     </div>
 
     <!-- Live Macro Strip -->
-    <section class="macro-strip" id="macro-strip" aria-label="全球大宗商品與匯率即時行情"></section>
+    <section class="macro-strip" id="macro-strip" aria-label="全球大宗商品与汇率实时行情"></section>
 
     <!-- Sector Filter Tabs -->
     <section>
       <nav class="tabs" id="sector-tabs" style="margin-bottom:12px;">
-        <button class="tab-btn active" data-sec="ALL" type="button">全部模型與 App</button>
+        <button class="tab-btn active" data-sec="ALL" type="button">全部模型与 App</button>
         <button class="tab-btn" data-sec="APP" type="button">App 工具</button>
-        <button class="tab-btn" data-sec="OIL" type="button">石油與天然氣</button>
-        <button class="tab-btn" data-sec="GOLD" type="button">黃金與礦業</button>
+        <button class="tab-btn" data-sec="OIL" type="button">石油与天然气</button>
+        <button class="tab-btn" data-sec="GOLD" type="button">黄金与矿业</button>
         <button class="tab-btn" data-sec="COAL" type="button">煤炭</button>
-        <button class="tab-btn" data-sec="SHIP" type="button">集運與油運</button>
-        <button class="tab-btn" data-sec="SEMI" type="button">半導體</button>
-        <button class="tab-btn" data-sec="VALUE" type="button">高息・淨現金・穿透NAV</button>
+        <button class="tab-btn" data-sec="SHIP" type="button">集运与油运</button>
+        <button class="tab-btn" data-sec="SEMI" type="button">半导体</button>
+        <button class="tab-btn" data-sec="VALUE" type="button">高息・净现金・穿透NAV</button>
       </nav>
 
       <div class="hub-grid" id="models-grid"></div>
@@ -135,10 +135,10 @@
     <section class="card">
       <div class="search-row">
         <div>
-          <h2 style="margin-bottom:2px;">全板塊 35 隻核心覆蓋股票 · 即時股價、即時市值與 2026 最新業績／收息總表</h2>
-          <p class="card-sub" style="margin:0;">支援搜尋代號、中文名稱或板塊；點擊右側按鈕直接進入該股專屬互動估值模型。</p>
+          <h2 style="margin-bottom:2px;">全板块 35 只核心覆盖股票 · 实时股价、实时市值与 2026 最新业绩／收息总表</h2>
+          <p class="card-sub" style="margin:0;">可按股票代码、中文名称或板块搜索。点击右侧按钮打开对应的估值模型。</p>
         </div>
-        <input type="search" id="stock-search" class="search-box-input" placeholder="搜尋股票代號或名稱（如 00883、00811、03983、2259、紫金、神華、海控、XOM）" />
+        <input type="search" id="stock-search" class="search-box-input" placeholder="搜索股票代码或名称（如 00883、00811、03983、2259、紫金、神华、海控、XOM）" />
       </div>
 
       <div class="table-wrap hide-mobile-table">
@@ -151,188 +151,188 @@
   <script src="./assets/live-quotes.js"></script>
   <script>
     (function () {
-      // GitHub Pages 不提供 Vercel 的登入與登出路由。
+      // GitHub Pages 不提供 Vercel 的登录与退出登录路由。
       if (location.hostname === "bianhezhen.github.io") {
         const siteLink = document.getElementById("site-link");
         siteLink.href = "/";
-        siteLink.textContent = "投研工具首頁";
+        siteLink.textContent = "投研工具首页";
         siteLink.removeAttribute("title");
       }
 
       const MODEL_CARDS = [
         {
           sec: "APP", badge: "iPhone PWA & SwiftUI App", badgeCls: "teal",
-          title: "港股回購監察 App（HKEX 主板即時市值版）",
-          desc: "自動抓取港交所每日主板股份購回報告，整合逐隻回購股即時股價、即時總市值、當日回購佔市值比例 (bps)，一鍵匯出標準 6 分頁中文 Excel。",
-          leadSpec: { qt: "hk00700" }, leadLabel: "00700 騰訊示範",
+          title: "港股回购监控 App（HKEX 主板实时市值版）",
+          desc: "自动抓取港交所每日主板股份购回报告，展示每只股票的实时股价、总市值和当日回购占市值的比例（bps），支持一键导出含 6 个工作表的中文 Excel 文件。",
+          leadSpec: { qt: "hk00700" }, leadLabel: "00700 腾讯示范",
           href: document.getElementById("buyback-link").href, external: true,
           repoHref: "https://github.com/bianhezhen/hkex-buyback-monitor"
         },
         {
-          sec: "OIL", badge: "油氣旗艦 v34", badgeCls: "",
+          sec: "OIL", badge: "油气旗舰 v34", badgeCls: "",
           title: "中海油 CNOOC Research v34 (00883.HK)",
-          desc: "Brent $50–120 確定性盈利與五級暴利稅模型、每萬股每日盈利派息、2022Q1–2026Q3 19季核實資料庫與六大油企即時市值橫向對比。",
+          desc: "Brent $50–120 确定性盈利与五级暴利税模型、每万股每日盈利派息、2022Q1–2026Q3 19季核实数据库与六大油企实时市值横向对比。",
           leadSpec: { qt: "hk00883", aShare: "sh600938" }, leadLabel: "00883 中海油",
           href: "./oil/index.html",
-          xlsx: "./models/oil/國際油企與中海油_00883HK_統一IFRS口徑對比與估值模型_20261129.xlsx"
+          xlsx: "./models/oil/国际油企与中海油_00883HK_统一IFRS口径对比与估值模型_20261129.xlsx"
         },
         {
           sec: "OIL", badge: "六大油企引擎", badgeCls: "",
-          title: "Global Oil Earnings Lab（六大油企 26E–28E 預測）",
-          desc: "三組獨立油氣滑桿（Brent、Henry Hub、國際 LNG），整合六大油企最新 2026/12 Business Plan、逐年油氣產量與 26 個產油國生產稅／資源稅／利得稅／PSC 利潤分成實算。",
+          title: "Global Oil Earnings Lab（六大油企 26E–28E 预测）",
+          desc: "三组独立油气滑块（Brent、Henry Hub、国际 LNG），整合六大油企最新 2026/12 Business Plan、逐年油气产量与 26 个产油国生产税／资源税／利得税／PSC 利润分成实算。",
           leadSpec: { qt: "usXOM" }, leadLabel: "XOM 埃克森美孚",
           href: "./oil/earnings-lab.html",
-          xlsx: "./models/oil/國際油企與中海油_00883HK_統一IFRS口徑對比與估值模型_20261129.xlsx"
+          xlsx: "./models/oil/国际油企与中海油_00883HK_统一IFRS口径对比与估值模型_20261129.xlsx"
         },
         {
-          sec: "OIL", badge: "中石油互動模型", badgeCls: "",
-          title: "中國石油 (00857.HK) 油價敏感度與派息模型",
-          desc: "Brent $60–120 實現油價、暴利稅與匯率互動計算器，支援即時 H/A 股價與市值更新，對照 2026 9M IFRS 歸母淨利 1,557.8 億 RMB。",
-          leadSpec: { qt: "hk00857", aShare: "sh601857" }, leadLabel: "00857 中國石油",
+          sec: "OIL", badge: "中石油交互模型", badgeCls: "",
+          title: "中国石油 (00857.HK) 油价敏感度与派息模型",
+          desc: "Brent $60–120 实现油价、暴利税与汇率交互计算器，支持实时 H/A 股价与市值更新，对照 2026 9M IFRS 归母净利 1,557.8 亿 RMB。",
+          leadSpec: { qt: "hk00857", aShare: "sh601857" }, leadLabel: "00857 中国石油",
           href: "./oil/petrochina/index.html"
         },
         {
-          sec: "OIL", badge: "專題深度報告", badgeCls: "",
-          title: "全球上游油企 Brent $85 研究 & OXY 頁岩油四季分析",
-          desc: "跨國油企統一 IFRS 調整與頁岩油單井經濟性拆解，頂部配備即時油價、即時股價與市值追蹤列。",
+          sec: "OIL", badge: "专题深度报告", badgeCls: "",
+          title: "全球上游油企 Brent $85 研究 & OXY 页岩油四季分析",
+          desc: "跨国油企统一 IFRS 调整与页岩油单井经济性拆解，顶部配备实时油价、实时股价与市值追踪列。",
           leadSpec: { qt: "usOXY" }, leadLabel: "OXY 西方石油",
           href: "./oil/brent85.html",
-          related: [{ href: "./oil/oxy-2025.html", label: "OXY 頁岩油報告 ↗" }]
+          related: [{ href: "./oil/oxy-2025.html", label: "OXY 页岩油报告 ↗" }]
         },
         {
-          sec: "GOLD", badge: "12 家金礦深度 v3", badgeCls: "amber",
-          title: "香港 12 家金礦股深度分析 v3｜歷史傳導 × 53 座礦山壽命 × 7 檔金價壓測",
-          desc: "全口徑統一「億港元」：2023A–2026Q3 業績傳導回測、四口徑礦山壽命與 53 座單體礦山庫、2026E–2028E 2,500–5,000 美元/盎司即時滑桿、盈虧平衡與三組二維壓力測試。",
-          leadSpec: { qt: "hk02099" }, leadLabel: "02099 中國黃金國際",
+          sec: "GOLD", badge: "12 家金矿深度 v3", badgeCls: "amber",
+          title: "香港 12 家金矿股深度分析 v3｜历史传导 × 53 座矿山寿命 × 7 档金价压测",
+          desc: "全口径统一「亿港元」：2023A–2026Q3 业绩传导回测、四口径矿山寿命与 53 座单体矿山库、2026E–2028E 2,500–5,000 美元/盎司实时滑块、盈亏平衡与三组二维压力测试。",
+          leadSpec: { qt: "hk02099" }, leadLabel: "02099 中国黄金国际",
           href: "./gold/hk-12-gold-miners-v3.html",
-          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/gold/HK_12_GOLD_MINERS_V3_REPORT.md", label: "GitHub 報告 ↗" }],
-          xlsx: "./models/gold/1031_香港12金礦股深度分析_業績壽命與金價敏感度_20261208.xlsx"
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/gold/HK_12_GOLD_MINERS_V3_REPORT.md", label: "GitHub 报告 ↗" }],
+          xlsx: "./models/gold/1031_香港12金矿股深度分析_业绩寿命与金价敏感度_20261208.xlsx"
         },
         {
-          sec: "GOLD", badge: "金礦研究室 v2", badgeCls: "amber",
-          title: "金礦股研究室｜2259 逐礦橋接與 18 金礦即時估值",
-          desc: "02259 紫金黃金國際 US$2,000–5,000 金價壓力測試、Porgera 24.5% 權益法單列橋接，以及 18 家港股／美股／澳股金礦即時市值 EV/oz 對比。",
-          leadSpec: { qt: "hk02259" }, leadLabel: "02259 紫金黃金國際",
+          sec: "GOLD", badge: "金矿研究室 v2", badgeCls: "amber",
+          title: "金矿股研究室｜2259 逐矿桥接与 18 金矿实时估值",
+          desc: "02259 紫金黄金国际 US$2,000–5,000 金价压力测试、Porgera 24.5% 权益法单列桥接，以及 18 家港股／美股／澳股金矿实时市值 EV/oz 对比。",
+          leadSpec: { qt: "hk02259" }, leadLabel: "02259 紫金黄金国际",
           href: "./gold/index.html",
-          xlsx: "./models/gold/金礦股研究室_2259_實績回測與三年金價壓力測試_20261203.xlsx"
+          xlsx: "./models/gold/金矿股研究室_2259_实绩回测与三年金价压力测试_20261203.xlsx"
         },
         {
-          sec: "GOLD", badge: "礦業 100 分框架", badgeCls: "amber",
-          title: "紫金礦業 (02899.HK) 2026 預測與五年分析框架",
-          desc: "2026 9M 歸母淨利 575.3 億 RMB（超 2025 全年）、全球礦山成本曲線與銅金價格敏感度，即時顯示 A+H 實算總市值與 H股口徑市值。",
-          leadSpec: { qt: "hk02899", aShare: "sh601899" }, leadLabel: "02899 紫金礦業",
+          sec: "GOLD", badge: "矿业 100 分框架", badgeCls: "amber",
+          title: "紫金矿业 (02899.HK) 2026 预测与五年分析框架",
+          desc: "2026 9M 归母净利 575.3 亿 RMB（超 2025 全年）、全球矿山成本曲线与铜金价格敏感度，实时显示 A+H 实算总市值与 H股口径市值。",
+          leadSpec: { qt: "hk02899", aShare: "sh601899" }, leadLabel: "02899 紫金矿业",
           href: "./mining/zijin-2899.html",
           xlsx: "./models/mining/zijin_mining_framework_2026_updated.xlsx"
         },
         {
-          sec: "COAL", badge: "IFRS 分部互動", badgeCls: "",
-          title: "香港煤炭股 IFRS 18季互動與分部敏感度 (1088·1171·1898)",
-          desc: "中國神華煤電運化六分部對沖、兗礦與中煤長協/現貨彈性互動模擬，自動帶入即時 H/A 股價與即時市值重算動態 P/E 及股息率。",
-          leadSpec: { qt: "hk01088", aShare: "sh601088" }, leadLabel: "01088 中國神華",
+          sec: "COAL", badge: "IFRS 分部交互", badgeCls: "",
+          title: "香港煤炭股 IFRS 18季交互与分部敏感度 (1088·1171·1898)",
+          desc: "中国神华煤电运化六分部对冲、兖矿与中煤长协/现货弹性交互模拟，自动带入实时 H/A 股价与实时市值重算动态 P/E 及股息率。",
+          leadSpec: { qt: "hk01088", aShare: "sh601088" }, leadLabel: "01088 中国神华",
           href: "./coal/index.html",
-          xlsx: "./models/coal/煤炭股_1088龍頭Benchmark_IFRS分部三表敏感度_V3_20261008.xlsx"
+          xlsx: "./models/coal/煤炭股_1088龙头Benchmark_IFRS分部三表敏感度_V3_20261008.xlsx"
         },
         {
-          sec: "SHIP", badge: "集運敏感度 v3", badgeCls: "teal",
-          title: "航運盈利研究室｜中遠海控 (01919.HK) 與國際同業",
-          desc: "CCFI 運價、貨量與燃油成本二維敏感度矩陣，橫向比較中遠海控、東方海外、海豐、長榮、陽明及 ZIM 即時股價與即時市值。",
-          leadSpec: { qt: "hk01919", aShare: "sh601919" }, leadLabel: "01919 中遠海控",
+          sec: "SHIP", badge: "集运敏感度 v3", badgeCls: "teal",
+          title: "航运盈利研究室｜中远海控 (01919.HK) 与国际同业",
+          desc: "CCFI 运价、货量与燃油成本二维敏感度矩阵，横向比较中远海控、东方海外、海丰、长荣、阳明及 ZIM 实时股价与实时市值。",
+          leadSpec: { qt: "hk01919", aShare: "sh601919" }, leadLabel: "01919 中远海控",
           href: "./shipping/index.html",
-          related: [{ href: "./shipping/shipping-sensitivity-report.html", label: "集運敏感度報告 ↗" }],
+          related: [{ href: "./shipping/shipping-sensitivity-report.html", label: "集运敏感度报告 ↗" }],
           xlsx: "./models/shipping/1919-Shipping-Model-v3.xlsx"
         },
         {
-          sec: "SHIP", badge: "VLCC 油運回測", badgeCls: "teal",
-          title: "中遠海能 (01138.HK) 18季財務回測與運價敏感度",
-          desc: "拆解內貿油運／LNG 長約底盤與外貿 VLCC 現貨彈性（2026 9M 歸母 +171.9% 至 73.9 億 RMB），配備即時 A+H 股價與市值追蹤。",
-          leadSpec: { qt: "hk01138", aShare: "sh600026" }, leadLabel: "01138 中遠海能",
+          sec: "SHIP", badge: "VLCC 油运回测", badgeCls: "teal",
+          title: "中远海能 (01138.HK) 18季财务回测与运价敏感度",
+          desc: "拆解内贸油运／LNG 长约底盘与外贸 VLCC 现货弹性（2026 9M 归母 +171.9% 至 73.9 亿 RMB），配备实时 A+H 股价与市值追踪。",
+          leadSpec: { qt: "hk01138", aShare: "sh600026" }, leadLabel: "01138 中远海能",
           href: "./shipping/cosco-energy-1138.html",
-          related: [{ href: "./shipping/1138-research.html", label: "中遠海能深度研究 ↗" }],
-          xlsx: "./models/shipping/1138_中遠海能_18季財務回測_運價敏感度.xlsx"
+          related: [{ href: "./shipping/1138-research.html", label: "中远海能深度研究 ↗" }],
+          xlsx: "./models/shipping/1138_中远海能_18季财务回测_运价敏感度.xlsx"
         },
         {
-          sec: "SEMI", badge: "K-IFRS 記憶體", badgeCls: "",
-          title: "三星電子 & SK 海力士 五年 K-IFRS 與 2027 HBM 情景",
-          desc: "2021Q4–2026Q3 20季現金流、LTA 產能覆蓋、KRX 即時總市值（含三星優先股）、淨現金 EV Proxy 與 2027 量價利潤率互動引擎。",
+          sec: "SEMI", badge: "K-IFRS 存储芯片", badgeCls: "",
+          title: "三星电子 & SK 海力士 五年 K-IFRS 与 2027 HBM 情景",
+          desc: "2021Q4–2026Q3 20季现金流、LTA 产能覆盖、KRX 实时总市值（含三星优先股）、净现金 EV Proxy 与 2027 量价利润率交互引擎。",
           leadSpec: { intl: "000660.KS" }, leadLabel: "000660 SK 海力士",
           href: "./value/semiconductor.html",
           xlsx: "./models/semiconductor/Samsung_SKHynix_5Y_Model_20261108.xlsx"
         },
         {
-          sec: "VALUE", badge: "收息模型一 · 護城河核心", badgeCls: "",
-          title: "全港股護城河收息組合模型 (v0.3 R2 · 2,767股全掃描)",
-          desc: "全市場 2,767 隻普通股+REIT 嚴格篩選：美債 5.06% 門檻、高淨現金、10 年低谷正 FCF 與 6 欄極端壓測，支援 1030 標準 A 池、1031 嚴格壓測及大盤增強三模式切換。",
-          leadSpec: { qt: "hk00811", aShare: "sh601811" }, leadLabel: "00811 新華文軒",
+          sec: "VALUE", badge: "收息模型一 · 护城河核心", badgeCls: "",
+          title: "全港股护城河收息组合模型 (v0.3 R2 · 2,767股全扫描)",
+          desc: "全市场 2,767 只普通股+REIT 严格筛选：美债 5.06% 门槛、高净现金、10 年低谷正 FCF 与 6 栏极端压测，支持 1030 标准 A 池、1031 严格压测及大盘增强三模式切换。",
+          leadSpec: { qt: "hk00811", aShare: "sh601811" }, leadLabel: "00811 新华文轩",
           href: "./value/moat-dividend.html",
-          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/MOAT_DIVIDEND_MODEL.md", label: "GitHub 報告 ↗" }],
-          xlsx: "./models/value/全港股護城河收息組合模型_v03_r2_20261207.xlsx"
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/MOAT_DIVIDEND_MODEL.md", label: "GitHub 报告 ↗" }],
+          xlsx: "./models/value/全港股护城河收息组合模型_v03_r2_20261207.xlsx"
         },
         {
-          sec: "VALUE", badge: "收息模型二 · 負企業價值", badgeCls: "teal",
-          title: "港股破淨現金收息組合模型（市值 ≤ 1.0× 嚴格淨現金）",
-          desc: "獨立破淨現金（市值/嚴格淨現金 0.45×–0.86×）穿透精算器：即時重算每百萬本金穿透享有淨現金倍數、常規普通息 vs 特別息拆解及 ≥1.25× 估值修復止盈訊號。",
-          leadSpec: { qt: "hk03983" }, leadLabel: "03983 中海石油化學",
+          sec: "VALUE", badge: "收息模型二 · 负企业价值", badgeCls: "teal",
+          title: "港股破净现金收息组合模型（市值 ≤ 1.0× 严格净现金）",
+          desc: "独立破净现金（市值/严格净现金 0.45×–0.86×）穿透精算器：实时重算每百万本金穿透享有净现金倍数、常规普通息 vs 特别息拆解及 ≥1.25× 估值修复止盈信号。",
+          leadSpec: { qt: "hk03983" }, leadLabel: "03983 中海石油化学",
           href: "./value/net-cash-dividend.html",
-          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/NET_CASH_DIVIDEND_MODEL.md", label: "GitHub 報告 ↗" }],
-          xlsx: "./models/value/港股破淨現金收息組合模型_20261207.xlsx"
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/NET_CASH_DIVIDEND_MODEL.md", label: "GitHub 报告 ↗" }],
+          xlsx: "./models/value/港股破净现金收息组合模型_20261207.xlsx"
         },
         {
-          sec: "VALUE", badge: "35 隻即時重算", badgeCls: "teal",
-          title: "港股嚴格淨現金實時監察・PB<1 池・00655 & 03818",
-          desc: "16 隻 A/B 級淨現金股即時「市值/淨現金」排序、17 隻藍籌動態 P/B、00655 穿透 NAV 回收滑桿與 03818 Level 3 資金核對。",
-          leadSpec: { qt: "hk00655" }, leadLabel: "00655 香港華人",
+          sec: "VALUE", badge: "35 只实时重算", badgeCls: "teal",
+          title: "港股严格净现金实时监控・PB<1 池・00655 & 03818",
+          desc: "16 只 A/B 级净现金股实时「市值/净现金」排序、17 只蓝筹动态 P/B、00655 穿透 NAV 回收滑块与 03818 Level 3 资金核对。",
+          leadSpec: { qt: "hk00655" }, leadLabel: "00655 香港华人",
           href: "./value/net-cash-pb.html",
-          xlsx: "./models/value/港股主板淨現金核心追蹤表_20261128.xlsx"
+          xlsx: "./models/value/港股主板净现金核心追踪表_20261128.xlsx"
         },
         {
-          sec: "VALUE", badge: "高息價值深度", badgeCls: "",
-          title: "港股高息核心三股 (0941·0883·0288) 與萬洲專題",
-          desc: "中國移動可用淨現金與 FCF 覆息率、萬洲國際歐美肉製品現金流及恆指高息股環球折讓比較，整合即時股價與市值追蹤。",
-          leadSpec: { qt: "hk00941", aShare: "sh600941" }, leadLabel: "00941 中國移動",
+          sec: "VALUE", badge: "高息价值深度", badgeCls: "",
+          title: "港股高息核心三股 (0941·0883·0288) 与万洲专题",
+          desc: "中国移动可用净现金与 FCF 覆息率、万洲国际欧美肉制品现金流及恒指高息股环球折让比较，整合实时股价与市值追踪。",
+          leadSpec: { qt: "hk00941", aShare: "sh600941" }, leadLabel: "00941 中国移动",
           href: "./value/hsi-core-three.html",
           related: [
-            { href: "./value/hsi-high-dividend.html", label: "恆指高息股估值 ↗" },
-            { href: "./value/wh-group-0288.html", label: "0288 萬洲專題 ↗" }
+            { href: "./value/hsi-high-dividend.html", label: "恒指高息股估值 ↗" },
+            { href: "./value/wh-group-0288.html", label: "0288 万洲专题 ↗" }
           ]
         }
       ];
 
       const STOCKS = [
-        { sec: "石油與天然氣", code: "00883.HK", name: "中國海洋石油", spec: { qt: "hk00883", aShare: "sh600938" }, period: "2026 9M", metric: "歸母 RMB 1,191.2億 (+16.8%) · 淨現金 2,628億", link: "./oil/index.html" },
-        { sec: "石油與天然氣", code: "00857.HK", name: "中國石油股份", spec: { qt: "hk00857", aShare: "sh601857" }, period: "2026 9M", metric: "IFRS 歸母 RMB 1,557.8億 (+21.9%) · Q3 518.4億", link: "./oil/petrochina/index.html" },
-        { sec: "石油與天然氣", code: "XOM", name: "ExxonMobil", spec: { qt: "usXOM" }, period: "2026 Q3", metric: "Q3 調整後淨利 US$17.5B · FCF US$19.1B", link: "./oil/earnings-lab.html" },
-        { sec: "石油與天然氣", code: "CVX", name: "Chevron", spec: { qt: "usCVX" }, period: "2026 Q3", metric: "Q3 調整後淨利 US$10.4B · FCF US$12.0B", link: "./oil/earnings-lab.html" },
-        { sec: "石油與天然氣", code: "COP", name: "ConocoPhillips", spec: { qt: "usCOP" }, period: "2026 Q3", metric: "Q3 調整後淨利 US$3.9B · 股息上調 11%", link: "./oil/earnings-lab.html" },
-        { sec: "石油與天然氣", code: "OXY", name: "Occidental", spec: { qt: "usOXY" }, period: "2026 Q3", metric: "Q3 調整後持續經營 EPS $1.91 · 售 OxyChem 減債", link: "./oil/oxy-2025.html" },
-        { sec: "石油與天然氣", code: "PBR", name: "Petrobras", spec: { qt: "usPBR" }, period: "2026 Q3", metric: "Q3 剔除一次性淨利 US$9.3B · CFO US$12.0B", link: "./oil/earnings-lab.html" },
-        { sec: "黃金與礦業", code: "02259.HK", name: "紫金黃金國際", spec: { qt: "hk02259" }, period: "2026 9M", metric: "9M 歸母 US$2,015m · 產金 41.0噸 · 淨現金 $3.44B", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "02899.HK", name: "紫金礦業", spec: { qt: "hk02899", aShare: "sh601899" }, period: "2026 9M", metric: "9M 歸母 RMB 575.3億 (超25全年) · FCF 653.1億", link: "./mining/zijin-2899.html" },
-        { sec: "黃金與礦業", code: "01787.HK", name: "山東黃金", spec: { qt: "hk01787", aShare: "sh600547" }, period: "2026 9M", metric: "9M 歸母 RMB 31.8億 (-19.6%，Q3受證券公允值拖累)", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "02099.HK", name: "中國黃金國際", spec: { qt: "hk02099" }, period: "2026 9M", metric: "9M 淨溢利 US$766.3m (+122%) · CFO $889.6m", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "01818.HK", name: "招金礦業", spec: { qt: "hk01818" }, period: "2026 9M", metric: "9M 歸母 RMB 19.7億 (-7.0%，合併淨利 24.1億)", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "NEM", name: "Newmont", spec: { qt: "usNEM" }, period: "2026 Q3", metric: "27E 產金 5,300 koz · 指引 AISC $1,520/oz", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "AEM", name: "Agnico Eagle", spec: { qt: "usAEM" }, period: "2026 Q3", metric: "27E 產金 3,350 koz · 9M26 AISC $1,529/oz", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "B", name: "Barrick Mining", spec: { qt: "usB" }, period: "2026 Q3", metric: "27E 產金 3,100 koz · Q3 AISC $1,911/oz", link: "./gold/index.html" },
-        { sec: "黃金與礦業", code: "KGC", name: "Kinross Gold", spec: { qt: "usKGC" }, period: "2026 Q3", metric: "27E 產金 2,100 koz · Q3 AISC $1,947/oz", link: "./gold/index.html" },
-        { sec: "煤炭", code: "01088.HK", name: "中國神華", spec: { qt: "hk01088", aShare: "sh601088" }, period: "2026 9M", metric: "IFRS 歸母 RMB 473.2億 (+2.1%) · CFO 927.0億", link: "./coal/index.html" },
-        { sec: "煤炭", code: "01171.HK", name: "兗礦能源", spec: { qt: "hk01171", aShare: "sh600188" }, period: "2026 9M", metric: "9M 歸母 RMB 111.2億 (+56.0%) · Q3單季 +73.3%", link: "./coal/index.html" },
-        { sec: "煤炭", code: "01898.HK", name: "中煤能源", spec: { qt: "hk01898", aShare: "sh601898" }, period: "2026 9M", metric: "9M 歸母 RMB 127.5億 (+2.1%) · CFO 225.8億", link: "./coal/index.html" },
-        { sec: "集運與油運", code: "01919.HK", name: "中遠海控", spec: { qt: "hk01919", aShare: "sh601919" }, period: "2026 9M", metric: "9M 歸母 RMB 306.5億 (+13.2%) · Q3單季 172.3億", link: "./shipping/index.html" },
-        { sec: "集運與油運", code: "01138.HK", name: "中遠海能", spec: { qt: "hk01138", aShare: "sh600026" }, period: "2026 9M", metric: "9M 歸母 RMB 73.9億 (+171.9%) · CFO 103.7億", link: "./shipping/cosco-energy-1138.html" },
-        { sec: "半導體", code: "005930.KS", name: "三星電子", spec: { intl: "005930.KS" }, period: "2026 Q3", metric: "Q3 EBIT ₩107.4萬億 · 單季 FCF ₩71.7萬億", link: "./value/semiconductor.html" },
-        { sec: "半導體", code: "000660.KS", name: "SK 海力士", spec: { intl: "000660.KS" }, period: "2026 Q3", metric: "Q3 EBIT ₩83.3萬億 · 單季 FCF ₩42.1萬億", link: "./value/semiconductor.html" },
-        { sec: "高息與淨現金", code: "00941.HK", name: "中國移動", spec: { qt: "hk00941", aShare: "sh600941" }, period: "2026 9M", metric: "9M 歸母 RMB 1,062.0億 (-7.9%) · EBITDA 2,475億", link: "./value/hsi-core-three.html" },
-        { sec: "高息與淨現金", code: "00288.HK", name: "萬洲國際", spec: { qt: "hk00288" }, period: "2026 9M", metric: "9M 調整前歸母 US$1,017m · 包裝肉銷量 +3.9%", link: "./value/wh-group-0288.html" },
-        { sec: "高息與淨現金", code: "03818.HK", name: "中國動向", spec: { qt: "hk03818" }, period: "FY27 H1", metric: "Level 3 金融資產 RMB 54.7億 · H1 歸母 -0.13億", link: "./value/net-cash-pb.html" },
-        { sec: "高息與淨現金", code: "00655.HK", name: "香港華人", spec: { qt: "hk00655" }, period: "2026 H1", metric: "每股帳面 NAV HK$4.087 · 穿透基本情景 HK$0.862", link: "./value/net-cash-pb.html" },
-        { sec: "護城河收息", code: "00811.HK", name: "新華文軒", spec: { qt: "hk00811", aShare: "sh601811" }, period: "1H26 R2", metric: "淨現金 RMB 87.4億(59.5% A+H市值) · 淨息 7.27% (四川教材壟斷)", link: "./value/moat-dividend.html" },
-        { sec: "護城河收息", code: "02669.HK", name: "中海物業", spec: { qt: "hk02669" }, period: "1H26 R2", metric: "扣暫收款淨現金 RMB 45.2億(50.2%市值) · 淨息 6.22% (0%稅)", link: "./value/moat-dividend.html" },
-        { sec: "護城河收息", code: "01126.HK", name: "德林國際", spec: { qt: "hk01126" }, period: "1H26 R2", metric: "扣質押淨現金 HK$12.9億(34.3%市值) · 淨息 10.79% (越南玩具ODM)", link: "./value/moat-dividend.html" },
-        { sec: "護城河收息", code: "02232.HK", name: "晶苑國際", spec: { qt: "hk02232" }, period: "1H26 R2", metric: "嚴格淨現金 US$409m(13.9%市值) · 淨息 5.25% (全球服裝ODM)", link: "./value/moat-dividend.html" },
-        { sec: "護城河收息", code: "01127.HK", name: "獅子山集團", spec: { qt: "hk01127" }, period: "1H26 R2", metric: "淨現金 HK$3.19億(34.6%) · 淨息 10.0% · 唯一嚴格壓測 1.55x PASS", link: "./value/moat-dividend.html" },
-        { sec: "破淨現金收息", code: "03983.HK", name: "中海石油化學", spec: { qt: "hk03983" }, period: "1H26", metric: "嚴格淨現金 133.8億 (市值/淨現金 0.58x) · 淨息 6.82% (10%稅)", link: "./value/net-cash-dividend.html" },
-        { sec: "破淨現金收息", code: "06626.HK", name: "越秀服務", spec: { qt: "hk06626" }, period: "1H26", metric: "嚴格淨現金 57.2億 (市值/淨現金 0.48x) · 淨息 7.65% (0負債物管)", link: "./value/net-cash-dividend.html" },
-        { sec: "破淨現金收息", code: "00710.HK", name: "京東方精電", spec: { qt: "hk00710" }, period: "1H26", metric: "嚴格淨現金 45.0億 (市值/淨現金 0.52x) · 淨息 5.13% (車載顯示龍頭)", link: "./value/net-cash-dividend.html" }
+        { sec: "石油与天然气", code: "00883.HK", name: "中国海洋石油", spec: { qt: "hk00883", aShare: "sh600938" }, period: "2026 9M", metric: "归母 RMB 1,191.2亿 (+16.8%) · 净现金 2,628亿", link: "./oil/index.html" },
+        { sec: "石油与天然气", code: "00857.HK", name: "中国石油股份", spec: { qt: "hk00857", aShare: "sh601857" }, period: "2026 9M", metric: "IFRS 归母 RMB 1,557.8亿 (+21.9%) · Q3 518.4亿", link: "./oil/petrochina/index.html" },
+        { sec: "石油与天然气", code: "XOM", name: "ExxonMobil", spec: { qt: "usXOM" }, period: "2026 Q3", metric: "Q3 调整后净利 US$17.5B · FCF US$19.1B", link: "./oil/earnings-lab.html" },
+        { sec: "石油与天然气", code: "CVX", name: "Chevron", spec: { qt: "usCVX" }, period: "2026 Q3", metric: "Q3 调整后净利 US$10.4B · FCF US$12.0B", link: "./oil/earnings-lab.html" },
+        { sec: "石油与天然气", code: "COP", name: "ConocoPhillips", spec: { qt: "usCOP" }, period: "2026 Q3", metric: "Q3 调整后净利 US$3.9B · 股息上调 11%", link: "./oil/earnings-lab.html" },
+        { sec: "石油与天然气", code: "OXY", name: "Occidental", spec: { qt: "usOXY" }, period: "2026 Q3", metric: "Q3 调整后持续经营 EPS $1.91 · 售 OxyChem 减债", link: "./oil/oxy-2025.html" },
+        { sec: "石油与天然气", code: "PBR", name: "Petrobras", spec: { qt: "usPBR" }, period: "2026 Q3", metric: "Q3 剔除一次性净利 US$9.3B · CFO US$12.0B", link: "./oil/earnings-lab.html" },
+        { sec: "黄金与矿业", code: "02259.HK", name: "紫金黄金国际", spec: { qt: "hk02259" }, period: "2026 9M", metric: "9M 归母 US$2,015m · 产金 41.0吨 · 净现金 $3.44B", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "02899.HK", name: "紫金矿业", spec: { qt: "hk02899", aShare: "sh601899" }, period: "2026 9M", metric: "9M 归母 RMB 575.3亿 (超25全年) · FCF 653.1亿", link: "./mining/zijin-2899.html" },
+        { sec: "黄金与矿业", code: "01787.HK", name: "山东黄金", spec: { qt: "hk01787", aShare: "sh600547" }, period: "2026 9M", metric: "9M 归母 RMB 31.8亿 (-19.6%，Q3受证券公允值拖累)", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "02099.HK", name: "中国黄金国际", spec: { qt: "hk02099" }, period: "2026 9M", metric: "9M 净溢利 US$766.3m (+122%) · CFO $889.6m", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "01818.HK", name: "招金矿业", spec: { qt: "hk01818" }, period: "2026 9M", metric: "9M 归母 RMB 19.7亿 (-7.0%，合并净利 24.1亿)", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "NEM", name: "Newmont", spec: { qt: "usNEM" }, period: "2026 Q3", metric: "27E 产金 5,300 koz · 指引 AISC $1,520/oz", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "AEM", name: "Agnico Eagle", spec: { qt: "usAEM" }, period: "2026 Q3", metric: "27E 产金 3,350 koz · 9M26 AISC $1,529/oz", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "B", name: "Barrick Mining", spec: { qt: "usB" }, period: "2026 Q3", metric: "27E 产金 3,100 koz · Q3 AISC $1,911/oz", link: "./gold/index.html" },
+        { sec: "黄金与矿业", code: "KGC", name: "Kinross Gold", spec: { qt: "usKGC" }, period: "2026 Q3", metric: "27E 产金 2,100 koz · Q3 AISC $1,947/oz", link: "./gold/index.html" },
+        { sec: "煤炭", code: "01088.HK", name: "中国神华", spec: { qt: "hk01088", aShare: "sh601088" }, period: "2026 9M", metric: "IFRS 归母 RMB 473.2亿 (+2.1%) · CFO 927.0亿", link: "./coal/index.html" },
+        { sec: "煤炭", code: "01171.HK", name: "兖矿能源", spec: { qt: "hk01171", aShare: "sh600188" }, period: "2026 9M", metric: "9M 归母 RMB 111.2亿 (+56.0%) · Q3单季 +73.3%", link: "./coal/index.html" },
+        { sec: "煤炭", code: "01898.HK", name: "中煤能源", spec: { qt: "hk01898", aShare: "sh601898" }, period: "2026 9M", metric: "9M 归母 RMB 127.5亿 (+2.1%) · CFO 225.8亿", link: "./coal/index.html" },
+        { sec: "集运与油运", code: "01919.HK", name: "中远海控", spec: { qt: "hk01919", aShare: "sh601919" }, period: "2026 9M", metric: "9M 归母 RMB 306.5亿 (+13.2%) · Q3单季 172.3亿", link: "./shipping/index.html" },
+        { sec: "集运与油运", code: "01138.HK", name: "中远海能", spec: { qt: "hk01138", aShare: "sh600026" }, period: "2026 9M", metric: "9M 归母 RMB 73.9亿 (+171.9%) · CFO 103.7亿", link: "./shipping/cosco-energy-1138.html" },
+        { sec: "半导体", code: "005930.KS", name: "三星电子", spec: { intl: "005930.KS" }, period: "2026 Q3", metric: "Q3 EBIT ₩107.4万亿 · 单季 FCF ₩71.7万亿", link: "./value/semiconductor.html" },
+        { sec: "半导体", code: "000660.KS", name: "SK 海力士", spec: { intl: "000660.KS" }, period: "2026 Q3", metric: "Q3 EBIT ₩83.3万亿 · 单季 FCF ₩42.1万亿", link: "./value/semiconductor.html" },
+        { sec: "高息与净现金", code: "00941.HK", name: "中国移动", spec: { qt: "hk00941", aShare: "sh600941" }, period: "2026 9M", metric: "9M 归母 RMB 1,062.0亿 (-7.9%) · EBITDA 2,475亿", link: "./value/hsi-core-three.html" },
+        { sec: "高息与净现金", code: "00288.HK", name: "万洲国际", spec: { qt: "hk00288" }, period: "2026 9M", metric: "9M 调整前归母 US$1,017m · 包装肉销量 +3.9%", link: "./value/wh-group-0288.html" },
+        { sec: "高息与净现金", code: "03818.HK", name: "中国动向", spec: { qt: "hk03818" }, period: "FY27 H1", metric: "Level 3 金融资产 RMB 54.7亿 · H1 归母 -0.13亿", link: "./value/net-cash-pb.html" },
+        { sec: "高息与净现金", code: "00655.HK", name: "香港华人", spec: { qt: "hk00655" }, period: "2026 H1", metric: "每股账面 NAV HK$4.087 · 穿透基本情景 HK$0.862", link: "./value/net-cash-pb.html" },
+        { sec: "护城河收息", code: "00811.HK", name: "新华文轩", spec: { qt: "hk00811", aShare: "sh601811" }, period: "1H26 R2", metric: "净现金 RMB 87.4亿(59.5% A+H市值) · 净息 7.27% (四川教材垄断)", link: "./value/moat-dividend.html" },
+        { sec: "护城河收息", code: "02669.HK", name: "中海物业", spec: { qt: "hk02669" }, period: "1H26 R2", metric: "扣暂收款净现金 RMB 45.2亿(50.2%市值) · 净息 6.22% (0%税)", link: "./value/moat-dividend.html" },
+        { sec: "护城河收息", code: "01126.HK", name: "德林国际", spec: { qt: "hk01126" }, period: "1H26 R2", metric: "扣质押净现金 HK$12.9亿(34.3%市值) · 净息 10.79% (越南玩具ODM)", link: "./value/moat-dividend.html" },
+        { sec: "护城河收息", code: "02232.HK", name: "晶苑国际", spec: { qt: "hk02232" }, period: "1H26 R2", metric: "严格净现金 US$409m(13.9%市值) · 净息 5.25% (全球服装ODM)", link: "./value/moat-dividend.html" },
+        { sec: "护城河收息", code: "01127.HK", name: "狮子山集团", spec: { qt: "hk01127" }, period: "1H26 R2", metric: "净现金 HK$3.19亿(34.6%) · 净息 10.0% · 唯一严格压测 1.55x PASS", link: "./value/moat-dividend.html" },
+        { sec: "破净现金收息", code: "03983.HK", name: "中海石油化学", spec: { qt: "hk03983" }, period: "1H26", metric: "严格净现金 133.8亿 (市值/净现金 0.58x) · 净息 6.82% (10%税)", link: "./value/net-cash-dividend.html" },
+        { sec: "破净现金收息", code: "06626.HK", name: "越秀服务", spec: { qt: "hk06626" }, period: "1H26", metric: "严格净现金 57.2亿 (市值/净现金 0.48x) · 净息 7.65% (0负债物管)", link: "./value/net-cash-dividend.html" },
+        { sec: "破净现金收息", code: "00710.HK", name: "京东方精电", spec: { qt: "hk00710" }, period: "1H26", metric: "严格净现金 45.0亿 (市值/净现金 0.52x) · 净息 5.13% (车载显示龙头)", link: "./value/net-cash-dividend.html" }
       ];
 
       let activeSec = "ALL";
@@ -345,16 +345,16 @@
         const st = document.getElementById("status-text");
         dot.className = `dot ${LiveMarket.state.liveOk ? "ok" : ""}`;
         st.textContent = LiveMarket.state.liveOk
-          ? `全球即時股價・市值・商品行情已更新 (${LiveMarket.state.updatedAtHkt})`
-          : `基準快照模式 (${LiveMarket.state.updatedAtHkt || "離線備援"})`;
+          ? `全球实时股价・市值・商品行情已更新 (${LiveMarket.state.updatedAtHkt})`
+          : `基准快照模式 (${LiveMarket.state.updatedAtHkt || "离线备用"})`;
 
         const macroList = [
           { label: "Brent 原油", obj: cm["hf_OIL"], fmt: (v) => `$${v.toFixed(2)}/bbl` },
           { label: "WTI 原油", obj: cm["hf_CL"], fmt: (v) => `$${v.toFixed(2)}/bbl` },
-          { label: "Henry Hub 氣", obj: cm["hf_NG"], fmt: (v) => `$${v.toFixed(2)}/mcf` },
-          { label: "COMEX 黃金", obj: cm["hf_GC"], fmt: (v) => `$${v.toFixed(2)}/oz` },
-          { label: "COMEX 銅", obj: cm["hf_HG"], fmt: (v) => `$${(v / 100).toFixed(2)}/lb` },
-          { label: "即時匯率", custom: `CNY/HKD ${fx.CNY_HKD.toFixed(4)}`, sub: `USD/HKD ${fx.USD_HKD.toFixed(2)} · KRW ${Math.round(fx.USD_KRW)}` }
+          { label: "Henry Hub 气", obj: cm["hf_NG"], fmt: (v) => `$${v.toFixed(2)}/mcf` },
+          { label: "COMEX 黄金", obj: cm["hf_GC"], fmt: (v) => `$${v.toFixed(2)}/oz` },
+          { label: "COMEX 铜", obj: cm["hf_HG"], fmt: (v) => `$${(v / 100).toFixed(2)}/lb` },
+          { label: "实时汇率", custom: `CNY/HKD ${fx.CNY_HKD.toFixed(4)}`, sub: `USD/HKD ${fx.USD_HKD.toFixed(2)} · KRW ${Math.round(fx.USD_KRW)}` }
         ];
 
         document.getElementById("macro-strip").innerHTML = macroList.map((m) => {
@@ -375,7 +375,7 @@
         const list = activeSec === "ALL" ? MODEL_CARDS : MODEL_CARDS.filter((c) => c.sec === activeSec);
         document.getElementById("models-grid").innerHTML = list.map((c) => {
           const st = LiveMarket.getStock(c.leadSpec);
-          let liveHtml = `<span class="flat">載入即時報價…</span>`;
+          let liveHtml = `<span class="flat">加载实时报价…</span>`;
           if (st) {
             const cls = st.changePct > 0 ? "up" : st.changePct < 0 ? "down" : "flat";
             liveHtml = `<span><strong>${c.leadLabel}</strong> ${LiveMarket.formatPrice(st.price, st.currency)} <span class="${cls}">(${st.changePct >= 0 ? "+" : ""}${st.changePct.toFixed(2)}%)</span></span><span>${st.mktCapDisplay}</span>`;
@@ -390,10 +390,10 @@
             <div>
               <div class="hub-live-box" style="margin-bottom:10px;">${liveHtml}</div>
               <div class="hub-actions">
-                <a class="btn-link" href="${c.href}" ${targetAttr}>${c.external ? "開啟線上 App ↗" : "開啟互動模型 →"}</a>
+                <a class="btn-link" href="${c.href}" ${targetAttr}>${c.external ? "打开在线 App ↗" : "打开交互模型 →"}</a>
                 ${(c.related || []).map(({ href, label }) => `<a class="btn-link sec" href="${href}">${label}</a>`).join("")}
                 ${c.xlsx ? `<a class="btn-link sec" href="${c.xlsx}" download>Excel 模型</a>` : ""}
-                ${c.repoHref ? `<a class="btn-link sec" href="${c.repoHref}" target="_blank" rel="noopener">GitHub 源碼</a>` : ""}
+                ${c.repoHref ? `<a class="btn-link sec" href="${c.repoHref}" target="_blank" rel="noopener">GitHub 源码</a>` : ""}
               </div>
             </div>
           </article>`;
@@ -412,14 +412,14 @@
         document.getElementById("stocks-table").innerHTML = `
           <thead>
             <tr>
-              <th>代碼 / 公司名稱</th>
-              <th>板塊</th>
-              <th>即時股價</th>
+              <th>代码 / 公司名称</th>
+              <th>板块</th>
+              <th>实时股价</th>
               <th>即日升跌</th>
-              <th>即時市值（A+H 實算 / H口徑 / 原幣）</th>
+              <th>实时市值（A+H 实算 / H口径 / 原币）</th>
               <th>折合美元市值</th>
-              <th>最新核實業績截點 (${filtered.length} 隻)</th>
-              <th>模型連結</th>
+              <th>最新核实业绩截点 (${filtered.length} 只)</th>
+              <th>模型链接</th>
             </tr>
           </thead>
           <tbody>
@@ -438,7 +438,7 @@
                 <td><strong>${mcapStr}</strong></td>
                 <td>${usdStr}</td>
                 <td style="text-align:left;font-size:12px;color:var(--text-sec);"><strong>[${s.period}]</strong> ${s.metric}</td>
-                <td><a class="btn-link" href="${s.link}">開啟模型</a></td>
+                <td><a class="btn-link" href="${s.link}">打开模型</a></td>
               </tr>`;
             }).join("")}
           </tbody>
@@ -454,9 +454,9 @@
               <div><strong>${s.code} ${s.name}</strong> <span class="pill">${s.sec}</span></div>
               <div><strong>${priceStr}</strong> <span class="${cls}">${chg > 0 ? "+" : ""}${chg.toFixed(2)}%</span></div>
             </div>
-            <div style="font-size:12px;margin-bottom:6px;">即時市值：<strong>${info ? info.mktCapDisplay : "—"}</strong></div>
+            <div style="font-size:12px;margin-bottom:6px;">实时市值：<strong>${info ? info.mktCapDisplay : "—"}</strong></div>
             <div style="font-size:12px;color:var(--text-sec);margin-bottom:8px;">[${s.period}] ${s.metric}</div>
-            <a class="btn-link" href="${s.link}">開啟互動模型 →</a>
+            <a class="btn-link" href="${s.link}">打开交互模型 →</a>
           </div>`;
         }).join("");
       }

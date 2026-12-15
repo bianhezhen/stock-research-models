@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <title>CNOOC Research · 00883.HK (v34 · iPhone/iPad 專版)</title>
+  <title>CNOOC Research · 00883.HK (v34 · iPhone/iPad 专版)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -22,7 +22,7 @@
       -webkit-tap-highlight-color: transparent;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Noto Sans TC", "PingFang HK", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Noto Sans SC", "PingFang SC", sans-serif;
       background-color: #f4f7f9;
       color: #0f172a;
       -webkit-font-smoothing: antialiased;
@@ -161,45 +161,45 @@
               <span class="font-bold text-sm sm:text-lg tracking-tight truncate">CNOOC Research</span>
               <span class="text-[10px] sm:text-[11px] font-semibold px-1.5 sm:px-2 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 shrink-0">v34</span>
             </div>
-            <div class="text-[11px] sm:text-xs text-slate-400 truncate">00883.HK · 2026Q3 實績與 IFRS 估值</div>
+            <div class="text-[11px] sm:text-xs text-slate-400 truncate">00883.HK · 2026Q3 实绩与 IFRS 估值</div>
           </div>
         </div>
 
         <div class="flex items-center gap-1.5 shrink-0">
-          <a href="../index.html" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition">← 模型總庫</a>
-          <a href="earnings-lab.html" class="inline-flex items-center gap-1 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-amber-500/50 bg-amber-500/15 hover:bg-amber-500/25 text-xs sm:text-sm font-semibold text-amber-200 transition"><span>六企預測</span><span aria-hidden="true">↗</span></a>
-          <button id="refreshQuotesBtn" type="button" aria-label="立即更新最新報價" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-cyan-600/60 bg-cyan-950/60 active:bg-cyan-900 hover:bg-cyan-900/70 text-xs sm:text-sm font-semibold text-cyan-200 transition">
+          <a href="../index.html" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition">← 模型总库</a>
+          <a href="earnings-lab.html" class="inline-flex items-center gap-1 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-amber-500/50 bg-amber-500/15 hover:bg-amber-500/25 text-xs sm:text-sm font-semibold text-amber-200 transition"><span>六企预测</span><span aria-hidden="true">↗</span></a>
+          <button id="refreshQuotesBtn" type="button" aria-label="立即更新最新报价" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-cyan-600/60 bg-cyan-950/60 active:bg-cyan-900 hover:bg-cyan-900/70 text-xs sm:text-sm font-semibold text-cyan-200 transition">
             <i id="refreshIcon" data-lucide="refresh-cw" class="w-4 h-4 text-cyan-400"></i>
-            <span class="hidden sm:inline">更新報價</span>
+            <span class="hidden sm:inline">更新报价</span>
           </button>
           <button id="toggleEditorBtn" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-slate-700 bg-slate-900 active:bg-slate-800 hover:bg-slate-800 text-xs sm:text-sm font-medium text-slate-200 transition">
             <i data-lucide="sliders-horizontal" class="w-4 h-4 text-cyan-400"></i>
-            <span>報價</span>
+            <span>报价</span>
           </button>
-          <button id="resetBtn" type="button" aria-label="重設基準報價" class="inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-slate-700 active:bg-slate-800 hover:bg-slate-800 text-xs sm:text-sm font-medium text-slate-300 transition">
+          <button id="resetBtn" type="button" aria-label="重置基准报价" class="inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-3 min-h-[40px] rounded-xl border border-slate-700 active:bg-slate-800 hover:bg-slate-800 text-xs sm:text-sm font-medium text-slate-300 transition">
             <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-            <span class="hidden sm:inline">重設</span>
+            <span class="hidden sm:inline">重置</span>
           </button>
         </div>
       </div>
 
       <!-- iPad & Desktop Top Navigation Tabs (Hidden on iPhone where Bottom Tab Bar takes over) -->
-      <nav class="hidden md:flex mt-3 items-center gap-1.5" aria-label="主要功能分頁">
+      <nav class="hidden md:flex mt-3 items-center gap-1.5" aria-label="主要功能分页">
         <button type="button" data-tab="overview" class="tab-btn active shrink-0 px-4 py-2 rounded-xl text-sm font-semibold inline-flex items-center gap-1.5">
           <i data-lucide="gauge" class="w-4 h-4"></i>
-          <span>總覽與油價情境</span>
+          <span>总览与油价情景</span>
         </button>
         <button type="button" data-tab="financials" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold inline-flex items-center gap-1.5">
           <i data-lucide="layers" class="w-4 h-4"></i>
-          <span>業績與盈利橋</span>
+          <span>业绩与盈利桥</span>
         </button>
         <button type="button" data-tab="history" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold inline-flex items-center gap-1.5">
           <i data-lucide="line-chart" class="w-4 h-4"></i>
-          <span>季度走勢與資料庫</span>
+          <span>季度走势与数据库</span>
         </button>
         <button type="button" data-tab="peers" class="tab-btn shrink-0 px-4 py-2 rounded-xl text-sm font-semibold inline-flex items-center gap-1.5">
           <i data-lucide="globe-2" class="w-4 h-4"></i>
-          <span>國際六大油企對比</span>
+          <span>国际六大油企对比</span>
         </button>
       </nav>
     </div>
@@ -209,20 +209,20 @@
   <div id="paramEditor" class="hidden bg-slate-900 text-white border-b border-slate-800">
     <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-4">
       <div class="flex items-center justify-between mb-3">
-        <div class="text-xs font-semibold text-cyan-300 tracking-wide">自訂報價與假設（即時重算全站指標）</div>
+        <div class="text-xs font-semibold text-cyan-300 tracking-wide">自定义报价与假设（实时重算全站指标）</div>
         <button id="closeEditorBtn" type="button" class="text-xs font-semibold text-slate-300 bg-slate-800 px-3 py-1.5 rounded-lg">完成</button>
       </div>
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
         <label class="block">
-          <span class="text-xs text-slate-400">H 股股價 (HK$)</span>
+          <span class="text-xs text-slate-400">H 股股价 (HK$)</span>
           <input id="inputStockHkd" type="number" inputmode="decimal" step="0.02" min="5" max="80" value="21.34" class="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 font-semibold tabular-nums text-white focus:border-cyan-400 focus:outline-none" />
         </label>
         <label class="block">
-          <span class="text-xs text-slate-400">A 股股價 (RMB)</span>
+          <span class="text-xs text-slate-400">A 股股价 (RMB)</span>
           <input id="inputAStockRmb" type="number" inputmode="decimal" step="0.05" min="10" max="100" value="30.88" class="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 font-semibold tabular-nums text-white focus:border-cyan-400 focus:outline-none" />
         </label>
         <label class="block">
-          <span class="text-xs text-slate-400">現貨 Brent (US$)</span>
+          <span class="text-xs text-slate-400">现货 Brent (US$)</span>
           <input id="inputBrentLive" type="number" inputmode="decimal" step="0.25" min="40" max="150" value="91.64" class="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 font-semibold tabular-nums text-white focus:border-cyan-400 focus:outline-none" />
         </label>
         <label class="block">
@@ -234,11 +234,11 @@
           <input id="inputPayout" type="number" inputmode="numeric" step="1" min="25" max="80" value="45" class="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 font-semibold tabular-nums text-white focus:border-cyan-400 focus:outline-none" />
         </label>
         <label class="block">
-          <span class="text-xs text-slate-400">股息預提稅</span>
+          <span class="text-xs text-slate-400">股息预提税</span>
           <select id="inputWht" class="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-2.5 py-2 font-semibold text-white focus:border-cyan-400 focus:outline-none">
-            <option value="10" selected>10% 香港/離岸</option>
+            <option value="10" selected>10% 香港/离岸</option>
             <option value="20">20% 港股通</option>
-            <option value="0">0% 稅前</option>
+            <option value="0">0% 税前</option>
           </select>
         </label>
       </div>
@@ -255,7 +255,7 @@
         <article class="bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-4 shadow-sm">
           <div class="flex items-center justify-between gap-1 text-[11px] sm:text-xs text-slate-500 font-medium">
             <span class="truncate">00883.HK</span>
-            <span id="badgeStockSource" class="px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold text-[10px] shrink-0">參考快照</span>
+            <span id="badgeStockSource" class="px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold text-[10px] shrink-0">参考快照</span>
           </div>
           <div class="mt-2 flex items-baseline justify-between gap-1 flex-wrap">
             <div class="text-slate-500 text-xs sm:text-sm">HK$<span id="dispStockHkd" class="ml-0.5 text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">21.34</span></div>
@@ -269,32 +269,32 @@
         <article class="bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-4 shadow-sm">
           <div class="flex items-center justify-between gap-1 text-[11px] sm:text-xs text-slate-500 font-medium">
             <span class="truncate">Brent 原油</span>
-            <span id="badgeBrentSource" class="px-1.5 py-0.5 rounded-md bg-amber-50 text-amber-800 font-bold text-[10px] shrink-0">參考快照</span>
+            <span id="badgeBrentSource" class="px-1.5 py-0.5 rounded-md bg-amber-50 text-amber-800 font-bold text-[10px] shrink-0">参考快照</span>
           </div>
           <div class="mt-2 flex items-baseline justify-between gap-1 flex-wrap">
             <div class="text-slate-500 text-xs sm:text-sm">US$<span id="dispBrentLive" class="ml-0.5 text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">91.64</span></div>
             <span id="dispBrentChange" class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded-md tabular-nums">+1.21%</span>
           </div>
-          <div class="mt-1.5 text-[11px] text-slate-500 truncate">9M26 均價 US$88.86</div>
+          <div class="mt-1.5 text-[11px] text-slate-500 truncate">9M26 均价 US$88.86</div>
         </article>
 
         <article class="col-span-2 md:col-span-1 bg-white rounded-2xl border border-slate-200/90 p-3.5 sm:p-4 shadow-sm">
           <div class="flex items-center justify-between gap-2 text-[11px] sm:text-xs text-slate-500 font-medium">
-            <span>A/H 折讓參考 · 600938.SH</span>
-            <span class="px-1.5 py-0.5 rounded-md bg-cyan-50 text-cyan-800 font-bold text-[10px]">均折讓 38.63%</span>
+            <span>A/H 折让参考 · 600938.SH</span>
+            <span class="px-1.5 py-0.5 rounded-md bg-cyan-50 text-cyan-800 font-bold text-[10px]">均折让 38.63%</span>
           </div>
           <div class="mt-2 grid grid-cols-2 gap-3">
             <div>
-              <div class="text-[11px] text-slate-500">H 股參考價</div>
+              <div class="text-[11px] text-slate-500">H 股参考价</div>
               <div id="dispAhRefPrice" class="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">HK$ 22.10</div>
             </div>
             <div>
-              <div id="dispAhGapLabel" class="text-[11px] text-slate-500">較參考價折價</div>
+              <div id="dispAhGapLabel" class="text-[11px] text-slate-500">较参考价折价</div>
               <div id="dispAhGapPct" class="text-xl sm:text-2xl font-extrabold text-emerald-700 tabular-nums">3.08%</div>
             </div>
           </div>
           <div class="mt-1.5 flex items-center justify-between text-[11px] text-slate-500">
-            <span id="dispAhCurrentDisc">現行折讓 40.52%</span>
+            <span id="dispAhCurrentDisc">现行折让 40.52%</span>
             <span id="dispFxSummary">CNY/HKD 1.1769</span>
           </div>
         </article>
@@ -304,13 +304,13 @@
       <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white/80 border border-slate-200/80 px-3.5 py-2 text-[11px] sm:text-xs text-slate-600">
         <div class="flex items-center gap-2 min-w-0">
           <span id="liveDot" class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>
-          <span id="liveStatusText" class="truncate">正在連線獲取最新報價…</span>
+          <span id="liveStatusText" class="truncate">正在获取最新报价…</span>
         </div>
         <div class="flex items-center gap-3 shrink-0">
-          <span id="liveUpdatedTime" class="text-slate-400 tabular-nums">每 5 分鐘自動更新</span>
+          <span id="liveUpdatedTime" class="text-slate-400 tabular-nums">每 5 分钟自动更新</span>
           <label class="inline-flex items-center gap-1.5 cursor-pointer select-none">
             <input id="autoRefreshToggle" type="checkbox" checked class="rounded border-slate-300 text-cyan-600 focus:ring-cyan-500 w-3.5 h-3.5" />
-            <span class="font-medium text-slate-700">自動更新</span>
+            <span class="font-medium text-slate-700">自动更新</span>
           </label>
         </div>
       </div>
@@ -320,18 +320,18 @@
         <div class="flex items-start justify-between gap-2">
           <div>
             <div class="flex items-center gap-2">
-              <p class="eyebrow">油價情境模擬</p>
-              <span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-bold">模型假設</span>
+              <p class="eyebrow">油价情景模拟</p>
+              <span class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-bold">模型假设</span>
             </div>
             <div class="mt-1 flex items-center gap-2 flex-wrap">
               <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">Brent $<span id="dispScenarioBrent">92</span></h1>
               <div class="inline-flex items-center rounded-xl border border-slate-200 bg-slate-50 overflow-hidden">
-                <button id="brentMinusBtn" type="button" aria-label="油價減1美元" class="w-9 h-9 flex items-center justify-center text-slate-700 font-bold active:bg-slate-200 hover:bg-slate-100">−</button>
-                <button id="brentPlusBtn" type="button" aria-label="油價加1美元" class="w-9 h-9 flex items-center justify-center text-slate-700 font-bold border-l border-slate-200 active:bg-slate-200 hover:bg-slate-100">＋</button>
+                <button id="brentMinusBtn" type="button" aria-label="油价减1美元" class="w-9 h-9 flex items-center justify-center text-slate-700 font-bold active:bg-slate-200 hover:bg-slate-100">−</button>
+                <button id="brentPlusBtn" type="button" aria-label="油价加1美元" class="w-9 h-9 flex items-center justify-center text-slate-700 font-bold border-l border-slate-200 active:bg-slate-200 hover:bg-slate-100">＋</button>
               </div>
               <span id="dispExtrapBadge" class="hidden px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 text-[11px] font-bold">外推</span>
             </div>
-            <div id="dispRealizedOil" class="mt-1 text-xs font-medium text-cyan-800 tabular-nums">實現油價 US$89.89/bbl · 790 mmboe 基準</div>
+            <div id="dispRealizedOil" class="mt-1 text-xs font-medium text-cyan-800 tabular-nums">实现油价 US$89.89/bbl · 790 mmboe 基准</div>
           </div>
           <button id="useLiveBrentBtn" type="button" class="px-3 py-2.5 rounded-xl bg-slate-950 active:bg-slate-800 hover:bg-slate-800 text-white text-xs font-semibold transition shrink-0">
             最新 <span id="btnLiveBrentLabel">$92</span>
@@ -339,11 +339,11 @@
         </div>
 
         <div class="mt-4">
-          <input id="brentSlider" type="range" min="50" max="120" step="1" value="92" class="w-full" aria-label="Brent 油價情境滑桿" />
+          <input id="brentSlider" type="range" min="50" max="120" step="1" value="92" class="w-full" aria-label="Brent 油价情景滑块" />
           <div class="mt-1.5 flex justify-between text-[11px] font-medium text-slate-400 tabular-nums">
             <span>$50</span>
-            <span>$65 起徵暴利稅</span>
-            <span>$85 封頂 40%</span>
+            <span>$65 起征暴利税</span>
+            <span>$85 封顶 40%</span>
             <span>$120</span>
           </div>
         </div>
@@ -357,8 +357,8 @@
       <div>
         <div class="flex items-end justify-between mb-2 px-0.5">
           <div>
-            <p class="eyebrow">每 10,000 股股東權益</p>
-            <h2 class="text-base sm:text-xl font-bold text-slate-900">盈利與現金派息</h2>
+            <p class="eyebrow">每 10,000 股股东权益</p>
+            <h2 class="text-base sm:text-xl font-bold text-slate-900">盈利与现金派息</h2>
           </div>
           <span id="dispPayoutTag" class="text-[11px] sm:text-xs font-semibold text-slate-500">派息率 45% · 10% WHT</span>
         </div>
@@ -393,10 +393,10 @@
           <article class="rounded-2xl border border-slate-200 bg-white p-3.5 sm:p-5 shadow-sm">
             <div class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
               <i data-lucide="droplets" class="w-4 h-4 text-cyan-600 shrink-0"></i>
-              <span>年產量</span>
+              <span>年产量</span>
             </div>
             <div id="kpiProd10k" class="mt-2.5 text-xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">166.1 boe</div>
-            <div id="kpiProd10kDay" class="mt-1 text-[11px] sm:text-xs text-slate-500 tabular-nums">日產 0.455 boe</div>
+            <div id="kpiProd10kDay" class="mt-1 text-[11px] sm:text-xs text-slate-500 tabular-nums">日产 0.455 boe</div>
           </article>
         </div>
       </div>
@@ -404,24 +404,24 @@
       <!-- Valuation Strip (2x2 on iPhone/iPad, 4-col on Desktop) -->
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
-          <div class="text-xs font-medium text-slate-500">預測扣非 EPS</div>
+          <div class="text-xs font-medium text-slate-500">预测扣非 EPS</div>
           <div id="valEpsHkd" class="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">—</div>
           <div id="valEpsRmb" class="mt-0.5 text-[11px] sm:text-xs text-slate-500 tabular-nums">—</div>
         </article>
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
-          <div class="text-xs font-medium text-slate-500">預測市盈率 (P/E)</div>
+          <div class="text-xs font-medium text-slate-500">预测市盈率 (P/E)</div>
           <div id="valPe" class="mt-1 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">—</div>
           <div id="valSogNote" class="mt-0.5 text-[11px] sm:text-xs text-slate-500 tabular-nums">—</div>
         </article>
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
-          <div class="text-xs font-medium text-slate-500">預期股息率</div>
+          <div class="text-xs font-medium text-slate-500">预期股息率</div>
           <div id="valDivYield" class="mt-1 text-xl sm:text-2xl font-extrabold text-emerald-700 tabular-nums">—</div>
           <div id="valDivYieldNet" class="mt-0.5 text-[11px] sm:text-xs text-slate-500 tabular-nums">—</div>
         </article>
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
           <div class="text-xs font-medium text-slate-500">EV / 年化 FCF</div>
           <div id="valEvFcf" class="mt-1 text-xl sm:text-2xl font-extrabold text-cyan-800 tabular-nums">—</div>
-          <div id="valEvFcfNote" class="mt-0.5 text-[11px] sm:text-xs text-slate-500 tabular-nums truncate">H 股口徑 · 9M 年化</div>
+          <div id="valEvFcfNote" class="mt-0.5 text-[11px] sm:text-xs text-slate-500 tabular-nums truncate">H 股口径 · 9M 年化</div>
         </article>
       </div>
 
@@ -430,8 +430,8 @@
         <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div>
-              <p class="eyebrow">非線性盈利曲線</p>
-              <h3 class="text-base sm:text-lg font-bold text-slate-900">扣非盈利 vs 特別收益金（RMB bn）</h3>
+              <p class="eyebrow">非线性盈利曲线</p>
+              <h3 class="text-base sm:text-lg font-bold text-slate-900">扣非盈利 vs 特别收益金（RMB bn）</h3>
             </div>
           </div>
           <div class="relative h-64 sm:h-72">
@@ -441,33 +441,33 @@
 
         <div class="bg-slate-950 text-white rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col justify-between">
           <div>
-            <p class="eyebrow text-cyan-300">當前情境 P&L 拆解</p>
+            <p class="eyebrow text-cyan-300">当前情景 P&L 拆解</p>
             <h3 class="mt-1 text-base sm:text-lg font-bold">Brent US$<span id="cardBrentTitle">92</span></h3>
             <dl class="mt-3.5 space-y-2.5 text-sm">
               <div class="flex justify-between border-b border-slate-800 pb-2">
-                <dt class="text-slate-400">油氣銷售收入</dt>
+                <dt class="text-slate-400">油气销售收入</dt>
                 <dd id="cardSales" class="font-semibold tabular-nums">—</dd>
               </div>
               <div class="flex justify-between border-b border-slate-800 pb-2">
-                <dt class="text-slate-400">特別收益金 (暴利稅)</dt>
+                <dt class="text-slate-400">特别收益金 (暴利税)</dt>
                 <dd id="cardSog" class="font-semibold text-amber-300 tabular-nums">—</dd>
               </div>
               <div class="flex justify-between border-b border-slate-800 pb-2">
-                <dt class="text-slate-400">營業利潤 (EBIT)</dt>
+                <dt class="text-slate-400">营业利润 (EBIT)</dt>
                 <dd id="cardEbit" class="font-semibold tabular-nums">—</dd>
               </div>
               <div class="flex justify-between border-b border-slate-800 pb-2">
-                <dt class="text-slate-400">企業所得稅</dt>
+                <dt class="text-slate-400">企业所得税</dt>
                 <dd id="cardTax" class="font-semibold text-slate-300 tabular-nums">—</dd>
               </div>
               <div class="flex justify-between pt-1">
-                <dt class="text-cyan-300 font-bold">扣非歸母淨利</dt>
+                <dt class="text-cyan-300 font-bold">扣非归母净利</dt>
                 <dd id="cardNetProfit" class="font-extrabold text-cyan-300 text-base tabular-nums">—</dd>
               </div>
             </dl>
           </div>
           <p class="mt-4 text-[11px] leading-4 text-slate-400">
-            採用 EIA/FRED 2022–2025 月度 Brent 形狀計算五級暴利稅，並以 2026H1 實績 (RMB 9.734bn) 校準。
+            采用 EIA/FRED 2022–2025 月度 Brent 形状计算五级暴利税，并以 2026H1 实绩 (RMB 9.734bn) 校准。
           </p>
         </div>
       </div>
@@ -476,8 +476,8 @@
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div class="px-4 sm:px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div>
-            <p class="eyebrow">盈利敏感度矩陣</p>
-            <h2 class="text-base sm:text-lg font-bold text-slate-900">Brent US$50–120（輕點切換情境）</h2>
+            <p class="eyebrow">盈利敏感度矩阵</p>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">Brent US$50–120（轻点切换情景）</h2>
           </div>
           <span class="text-xs text-slate-500">派息率 <span id="tablePayoutLabel">45%</span></span>
         </div>
@@ -493,11 +493,11 @@
             <thead class="bg-slate-50 text-xs text-slate-500 uppercase">
               <tr>
                 <th class="px-4 py-3 text-left font-semibold">Brent</th>
-                <th class="px-3 py-3 text-right font-semibold">實現油價</th>
-                <th class="px-3 py-3 text-right font-semibold">油氣銷售</th>
-                <th class="px-3 py-3 text-right font-semibold">暴利稅</th>
-                <th class="px-3 py-3 text-right font-semibold">營業利潤</th>
-                <th class="px-3 py-3 text-right font-semibold">所得稅</th>
+                <th class="px-3 py-3 text-right font-semibold">实现油价</th>
+                <th class="px-3 py-3 text-right font-semibold">油气销售</th>
+                <th class="px-3 py-3 text-right font-semibold">暴利税</th>
+                <th class="px-3 py-3 text-right font-semibold">营业利润</th>
+                <th class="px-3 py-3 text-right font-semibold">所得税</th>
                 <th class="px-3 py-3 text-right font-semibold">扣非盈利</th>
                 <th class="px-3 py-3 text-right font-semibold">扣非 EPS</th>
                 <th class="px-3 py-3 text-right font-semibold">每日盈利 HKD</th>
@@ -520,13 +520,13 @@
         <div class="px-4 sm:px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div>
             <div class="flex items-center gap-2">
-              <p class="eyebrow">2026 首九個月實績</p>
-              <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方實績</span>
+              <p class="eyebrow">2026 首九个月实绩</p>
+              <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方实绩</span>
             </div>
-            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">2026 9M 及 Q3 港交所三季報</h2>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">2026 9M 及 Q3 港交所三季报</h2>
           </div>
           <a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103000587_c.pdf" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-700 bg-cyan-50 active:bg-cyan-100 px-3 py-2 rounded-xl">
-            <span>三季報 PDF</span>
+            <span>三季报 PDF</span>
             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           </a>
         </div>
@@ -534,39 +534,39 @@
         <div class="p-3.5 sm:p-5 space-y-4">
           <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
             <article class="rounded-2xl border border-slate-200 bg-slate-50/70 p-3.5 sm:p-4">
-              <div class="text-[11px] sm:text-xs font-semibold text-slate-500">9M26 營運現金流</div>
+              <div class="text-[11px] sm:text-xs font-semibold text-slate-500">9M26 营运现金流</div>
               <div id="nmCfoHkd" class="mt-1.5 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">—</div>
               <div class="mt-1 text-[11px] text-slate-500 tabular-nums">RMB 199.6bn</div>
             </article>
             <article class="rounded-2xl border border-cyan-200 bg-cyan-50/70 p-3.5 sm:p-4">
-              <div class="text-[11px] sm:text-xs font-semibold text-cyan-900">9M26 嚴格 FCF</div>
+              <div class="text-[11px] sm:text-xs font-semibold text-cyan-900">9M26 严格 FCF</div>
               <div id="nmFcfHkd" class="mt-1.5 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">—</div>
               <div class="mt-1 text-[11px] text-cyan-800 tabular-nums">RMB 117.9bn</div>
             </article>
             <article class="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-3.5 sm:p-4">
-              <div class="text-[11px] sm:text-xs font-semibold text-emerald-900">2026Q3 淨現金</div>
+              <div class="text-[11px] sm:text-xs font-semibold text-emerald-900">2026Q3 净现金</div>
               <div id="nmNetCashHkd" class="mt-1.5 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">—</div>
               <div id="nmNetCashPerShare" class="mt-1 text-[11px] text-emerald-800 tabular-nums">—</div>
             </article>
             <article class="rounded-2xl border border-slate-200 bg-slate-50/70 p-3.5 sm:p-4">
-              <div class="text-[11px] sm:text-xs font-semibold text-slate-500">9M26 扣非淨利</div>
+              <div class="text-[11px] sm:text-xs font-semibold text-slate-500">9M26 扣非净利</div>
               <div class="mt-1.5 text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums">RMB 118.9bn</div>
-              <div class="mt-1 text-[11px] text-slate-500 tabular-nums">Q3 單季 33.2bn</div>
+              <div class="mt-1 text-[11px] text-slate-500 tabular-nums">Q3 单季 33.2bn</div>
             </article>
           </div>
 
           <!-- Production Guidance Progress Bar -->
           <div class="rounded-xl border border-slate-200 bg-slate-50 p-3.5 sm:p-4">
             <div class="flex items-center justify-between gap-2 text-xs font-semibold">
-              <span class="text-slate-700">全年產量達標（593.7 / 790 mmboe）</span>
+              <span class="text-slate-700">全年产量达标（593.7 / 790 mmboe）</span>
               <span class="text-cyan-800 tabular-nums shrink-0">75.2%</span>
             </div>
             <div class="mt-2 h-2.5 w-full rounded-full bg-slate-200 overflow-hidden">
               <div class="h-full rounded-full bg-gradient-to-r from-cyan-600 to-teal-500" style="width: 75.2%"></div>
             </div>
             <div class="mt-2.5 grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] text-slate-600 tabular-nums">
-              <div>9M 實現油價：<strong class="text-slate-900">$86.32</strong></div>
-              <div>9M 實現氣價：<strong class="text-slate-900">$8.13</strong></div>
+              <div>9M 实现油价：<strong class="text-slate-900">$86.32</strong></div>
+              <div>9M 实现气价：<strong class="text-slate-900">$8.13</strong></div>
               <div>桶油全成本：<strong class="text-slate-900">$30.57</strong></div>
               <div>管理 Capex：<strong class="text-slate-900">RMB 89.9bn</strong></div>
             </div>
@@ -579,40 +579,40 @@
         <div class="px-4 sm:px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div>
             <div class="flex items-center gap-2">
-              <p class="eyebrow">2026 中期報告明細</p>
-              <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方實績</span>
+              <p class="eyebrow">2026 中期报告明细</p>
+              <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方实绩</span>
             </div>
-            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">2026H1 現金流、核心淨現金與派息</h2>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">2026H1 现金流、核心净现金与派息</h2>
           </div>
           <a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0908/2026090800241_c.pdf" target="_blank" rel="noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-700 bg-cyan-50 active:bg-cyan-100 px-3 py-2 rounded-xl">
-            <span>中期報告 PDF</span>
+            <span>中期报告 PDF</span>
             <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           </a>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12">
           <div class="lg:col-span-7 divide-y divide-slate-100 px-4 sm:px-5 py-2 tabular-nums">
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">營運現金流 (CFO)</div><div class="text-[11px] text-slate-500">現金流量表（為扣非盈利 1.65 倍）</div></div><div class="text-sm font-bold text-slate-900 shrink-0">RMB 141.6bn</div></div>
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">現金資本支出</div><div class="text-[11px] text-slate-500">用於嚴格自由現金流計算</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 53.4bn</div></div>
-            <div class="py-2.5 -mx-4 sm:-mx-5 px-4 sm:px-5 bg-cyan-50/70 flex items-baseline justify-between gap-3"><div><div class="text-sm font-bold text-cyan-950">嚴格自由現金流 (FCF)</div><div class="text-[11px] text-cyan-800">CFO 減現金資本支出</div></div><div class="text-sm font-extrabold text-cyan-950 shrink-0">RMB 88.3bn</div></div>
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">管理層披露資本支出</div><div class="text-[11px] text-slate-500">投資完成額，與現金支付存在時點差</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 62.0bn</div></div>
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">核心現金及類現金</div><div class="text-[11px] text-slate-500">現金 161.7 + 定存 152.7 + 貨幣基金 2.2</div></div><div class="text-sm font-semibold text-slate-900 shrink-0">RMB 316.6bn</div></div>
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">借款及租賃負債</div><div class="text-[11px] text-slate-500">借款 57.6bn + IFRS 16 租賃 10.5bn</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 68.1bn</div></div>
-            <div class="py-2.5 -mx-4 sm:-mx-5 px-4 sm:px-5 bg-emerald-50/70 flex items-baseline justify-between gap-3"><div><div class="text-sm font-bold text-emerald-950">核心淨現金</div><div class="text-[11px] text-emerald-800">已扣借款及租賃，排除結構性存款 9.1bn</div></div><div class="text-sm font-extrabold text-emerald-950 shrink-0">RMB 248.5bn</div></div>
-            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">資本負債率 / 中期息</div><div id="h1DivToFcfCell" class="text-[11px] text-slate-500">中期息總額 HK$44.7bn</div></div><div class="text-sm font-bold text-slate-900 shrink-0">7.3% / HK$0.94</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">营运现金流 (CFO)</div><div class="text-[11px] text-slate-500">现金流量表（为扣非盈利 1.65 倍）</div></div><div class="text-sm font-bold text-slate-900 shrink-0">RMB 141.6bn</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">现金资本支出</div><div class="text-[11px] text-slate-500">用于严格自由现金流计算</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 53.4bn</div></div>
+            <div class="py-2.5 -mx-4 sm:-mx-5 px-4 sm:px-5 bg-cyan-50/70 flex items-baseline justify-between gap-3"><div><div class="text-sm font-bold text-cyan-950">严格自由现金流 (FCF)</div><div class="text-[11px] text-cyan-800">CFO 减现金资本支出</div></div><div class="text-sm font-extrabold text-cyan-950 shrink-0">RMB 88.3bn</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">管理层披露资本支出</div><div class="text-[11px] text-slate-500">投资完成额，与现金支付存在时点差</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 62.0bn</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">核心现金及类现金</div><div class="text-[11px] text-slate-500">现金 161.7 + 定存 152.7 + 货币基金 2.2</div></div><div class="text-sm font-semibold text-slate-900 shrink-0">RMB 316.6bn</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">借款及租赁负债</div><div class="text-[11px] text-slate-500">借款 57.6bn + IFRS 16 租赁 10.5bn</div></div><div class="text-sm font-semibold text-slate-700 shrink-0">RMB 68.1bn</div></div>
+            <div class="py-2.5 -mx-4 sm:-mx-5 px-4 sm:px-5 bg-emerald-50/70 flex items-baseline justify-between gap-3"><div><div class="text-sm font-bold text-emerald-950">核心净现金</div><div class="text-[11px] text-emerald-800">已扣借款及租赁，排除结构性存款 9.1bn</div></div><div class="text-sm font-extrabold text-emerald-950 shrink-0">RMB 248.5bn</div></div>
+            <div class="py-2.5 flex items-baseline justify-between gap-3"><div><div class="text-sm font-semibold text-slate-900">资本负债率 / 中期息</div><div id="h1DivToFcfCell" class="text-[11px] text-slate-500">中期息总额 HK$44.7bn</div></div><div class="text-sm font-bold text-slate-900 shrink-0">7.3% / HK$0.94</div></div>
           </div>
 
           <div class="lg:col-span-5 bg-slate-950 text-white p-4 sm:p-6 flex flex-col justify-between">
             <div>
-              <p class="eyebrow text-cyan-300">投資分析要點</p>
+              <p class="eyebrow text-cyan-300">投资分析要点</p>
               <div class="mt-3 space-y-3 text-sm leading-6 text-slate-300">
-                <p><strong class="text-white">盈利質素強：</strong>2026H1 營運現金流為扣非盈利的 <span class="text-cyan-300 font-bold">1.65 倍</span>（9M26 達 1.68 倍）。</p>
-                <p><strong class="text-white">再投資後餘力充裕：</strong>H1 CFO 為現金資本支出的 <span class="text-cyan-300 font-bold">2.65 倍</span>，9M26 嚴格 FCF 達 RMB 117.9bn。</p>
-                <p><strong class="text-white">資產負債表具防守力：</strong>至 2026Q3 期末淨現金增至 <span class="text-emerald-300 font-bold">RMB 262.8bn</span>，為六大油企唯一巨額淨現金標的。</p>
+                <p><strong class="text-white">盈利质素强：</strong>2026H1 营运现金流为扣非盈利的 <span class="text-cyan-300 font-bold">1.65 倍</span>（9M26 达 1.68 倍）。</p>
+                <p><strong class="text-white">再投资后余力充裕：</strong>H1 CFO 为现金资本支出的 <span class="text-cyan-300 font-bold">2.65 倍</span>，9M26 严格 FCF 达 RMB 117.9bn。</p>
+                <p><strong class="text-white">资产负债表具防守力：</strong>至 2026Q3 期末净现金增至 <span class="text-emerald-300 font-bold">RMB 262.8bn</span>，为六大油企唯一巨额净现金标的。</p>
               </div>
             </div>
             <div class="mt-4 pt-3 border-t border-slate-800 text-[11px] text-slate-400">
-              2026Q3 淨現金 = 現金及銀行存款 329.5bn − 借款與租賃 66.7bn。
+              2026Q3 净现金 = 现金及银行存款 329.5bn − 借款与租赁 66.7bn。
             </div>
           </div>
         </div>
@@ -622,8 +622,8 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
         <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
           <div class="px-4 sm:px-5 py-4 border-b border-slate-200">
-            <p class="eyebrow">損益表勾稽 · 2026H1</p>
-            <h2 class="text-base sm:text-lg font-bold text-slate-900">盈利計算橋（億元人民幣）</h2>
+            <p class="eyebrow">损益表勾稽 · 2026H1</p>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">盈利计算桥（亿元人民币）</h2>
           </div>
           <div id="pnlBridgeBody" class="divide-y divide-slate-100 px-4 sm:px-5 py-1 tabular-nums">
             <!-- Populated by JS -->
@@ -632,31 +632,31 @@
 
         <div class="lg:col-span-5 space-y-4">
           <div class="bg-slate-950 text-white rounded-2xl p-4 sm:p-5 shadow-sm">
-            <p class="eyebrow text-cyan-300">計算次序</p>
-            <h3 class="mt-1 text-base font-bold">四層損益傳導邏輯</h3>
+            <p class="eyebrow text-cyan-300">计算次序</p>
+            <h3 class="mt-1 text-base font-bold">四层损益传导逻辑</h3>
             <div class="mt-3 space-y-2 text-sm leading-6 text-slate-300">
-              <p><strong class="text-white">第一層：</strong>產量 × 實現油氣價格形成油氣銷售（206.086bn）。</p>
-              <p><strong class="text-white">第二層：</strong>扣營運、勘探、DD&amp;A、暴利稅（9.734bn）及其他營業開支，得 EBIT 112.736bn。</p>
-              <p><strong class="text-white">第三層：</strong>加財務及聯營淨額，扣所得稅（24.4%）及少數股東損益。</p>
-              <p><strong class="text-white">第四層：</strong>剔除非經常項目，得 RMB 85.733bn 扣非盈利。</p>
+              <p><strong class="text-white">第一层：</strong>产量 × 实现油气价格形成油气销售（206.086bn）。</p>
+              <p><strong class="text-white">第二层：</strong>扣营运、勘探、DD&amp;A、暴利税（9.734bn）及其他营业开支，得 EBIT 112.736bn。</p>
+              <p><strong class="text-white">第三层：</strong>加财务及联营净额，扣所得税（24.4%）及少数股东损益。</p>
+              <p><strong class="text-white">第四层：</strong>剔除非经常项目，得 RMB 85.733bn 扣非盈利。</p>
             </div>
           </div>
 
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
             <div class="px-4 sm:px-5 py-3.5 border-b border-slate-200">
               <div class="flex items-center justify-between gap-2">
-                <p class="eyebrow">中國境內原油暴利稅</p>
-                <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">財政部法定</span>
+                <p class="eyebrow">中国境内原油暴利税</p>
+                <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">财政部法定</span>
               </div>
-              <h3 class="text-base font-bold text-slate-900 mt-0.5">五級超額累進石油特別收益金</h3>
+              <h3 class="text-base font-bold text-slate-900 mt-0.5">五级超额累进石油特别收益金</h3>
               <p id="sogActiveNote" class="text-xs text-cyan-800 font-semibold mt-1">—</p>
             </div>
             <div class="p-3">
               <table class="w-full text-xs sm:text-sm border-collapse tabular-nums">
                 <thead class="bg-slate-50 text-slate-500">
                   <tr>
-                    <th class="px-2.5 py-2 text-left">實現油價 (US$/bbl)</th>
-                    <th class="px-2 py-2 text-right">稅率</th>
+                    <th class="px-2.5 py-2 text-left">实现油价 (US$/bbl)</th>
+                    <th class="px-2 py-2 text-right">税率</th>
                     <th class="px-2.5 py-2 text-right">速算扣除</th>
                   </tr>
                 </thead>
@@ -665,7 +665,7 @@
                 </tbody>
               </table>
               <p class="mt-2.5 px-2 text-[11px] text-slate-500 leading-4">
-                僅徵收中國境內原油（2026H1 佔比 69.02%）；低於 US$65 自動歸零。
+                仅征收中国境内原油（2026H1 占比 69.02%）；低于 US$65 自动归零。
               </p>
             </div>
           </div>
@@ -679,11 +679,11 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
         <div class="mb-3">
           <div class="flex items-center gap-2">
-            <p class="eyebrow">19 個獨立季度</p>
-            <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方實績 + 差額推算</span>
+            <p class="eyebrow">19 个独立季度</p>
+            <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 text-[10px] font-bold">官方实绩 + 差额推算</span>
           </div>
           <h2 class="text-base sm:text-xl font-bold text-slate-900 mt-0.5">2022Q1–2026Q3 · 扣非盈利 vs Brent</h2>
-          <p class="text-xs text-slate-500 mt-0.5">柱狀：季度扣非盈利（左軸 RMB bn）；折線：平均 Brent（右軸 US$/bbl）。</p>
+          <p class="text-xs text-slate-500 mt-0.5">柱状：季度扣非盈利（左轴 RMB bn）；折线：平均 Brent（右轴 US$/bbl）。</p>
         </div>
         <div class="relative h-64 sm:h-80">
           <canvas id="quarterlyProfitChart"></canvas>
@@ -694,8 +694,8 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
           <div>
-            <p class="eyebrow">資產負債表轉型</p>
-            <h2 class="text-base sm:text-xl font-bold text-slate-900">期末淨現金走勢 (RMB bn)</h2>
+            <p class="eyebrow">资产负债表转型</p>
+            <h2 class="text-base sm:text-xl font-bold text-slate-900">期末净现金走势 (RMB bn)</h2>
           </div>
           <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 text-xs font-bold tabular-nums">-53.6bn → +262.8bn</span>
         </div>
@@ -708,31 +708,31 @@
       <div class="bg-slate-950 text-white rounded-2xl p-4 sm:p-5 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <p class="eyebrow text-cyan-300">樣本內校準統計 (In-Sample Fit)</p>
-            <h3 class="text-base sm:text-lg font-bold mt-0.5">v34 模型 19 季回測擬合指標</h3>
+            <p class="eyebrow text-cyan-300">样本内校准统计 (In-Sample Fit)</p>
+            <h3 class="text-base sm:text-lg font-bold mt-0.5">v34 模型 19 季回测拟合指标</h3>
           </div>
-          <span class="text-[10px] sm:text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">非樣本外預測精度</span>
+          <span class="text-[10px] sm:text-[11px] px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700">非样本外预测精度</span>
         </div>
         <div class="mt-3.5 grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 tabular-nums">
           <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
-            <div class="text-[11px] text-slate-400">全鏈條季節調整 MAPE</div>
+            <div class="text-[11px] text-slate-400">全链条季节调整 MAPE</div>
             <div id="statFullMape" class="mt-1 text-xl sm:text-2xl font-extrabold text-cyan-300">—</div>
             <div id="statFullR2" class="text-[11px] text-slate-400 mt-0.5">—</div>
           </div>
           <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
-            <div class="text-[11px] text-slate-400">盈利橋季節調整 MAPE</div>
+            <div class="text-[11px] text-slate-400">盈利桥季节调整 MAPE</div>
             <div id="statBridgeMape" class="mt-1 text-xl sm:text-2xl font-extrabold text-emerald-300">—</div>
             <div id="statBridgeR2" class="text-[11px] text-slate-400 mt-0.5">—</div>
           </div>
           <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
-            <div class="text-[11px] text-slate-400">全鏈條銷售 MAPE</div>
+            <div class="text-[11px] text-slate-400">全链条销售 MAPE</div>
             <div id="statSalesMape" class="mt-1 text-xl sm:text-2xl font-extrabold text-white">—</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">Brent → 銷量換算</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">Brent → 销量换算</div>
           </div>
           <div class="rounded-xl bg-slate-900 border border-slate-800 p-3">
-            <div class="text-[11px] text-slate-400">最大單季殘差</div>
+            <div class="text-[11px] text-slate-400">最大单季残差</div>
             <div id="statMaxErr" class="mt-1 text-xl sm:text-2xl font-extrabold text-amber-300">—</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">19 季最大絕對偏離</div>
+            <div class="text-[11px] text-slate-400 mt-0.5">19 季最大绝对偏离</div>
           </div>
         </div>
       </div>
@@ -741,7 +741,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div class="px-4 sm:px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <p class="eyebrow">官方季度資料庫</p>
+            <p class="eyebrow">官方季度数据库</p>
             <h2 class="text-base sm:text-lg font-bold text-slate-900">2022Q1–2026Q3（附官方 PDF）</h2>
           </div>
           <div id="yearFilterBtns" class="flex flex-wrap items-center gap-1.5">
@@ -761,16 +761,16 @@
               <tr>
                 <th class="px-4 py-3 text-left font-semibold">季度</th>
                 <th class="px-2.5 py-3 text-right font-semibold">平均 Brent</th>
-                <th class="px-2.5 py-3 text-right font-semibold">總產量</th>
-                <th class="px-2.5 py-3 text-right font-semibold">原油 / 天然氣</th>
-                <th class="px-2.5 py-3 text-right font-semibold">實現油 / 氣價</th>
-                <th class="px-2.5 py-3 text-right font-semibold">總收入</th>
-                <th class="px-2.5 py-3 text-right font-semibold">油氣銷售</th>
-                <th class="px-2.5 py-3 text-right font-semibold">報告盈利</th>
+                <th class="px-2.5 py-3 text-right font-semibold">总产量</th>
+                <th class="px-2.5 py-3 text-right font-semibold">原油 / 天然气</th>
+                <th class="px-2.5 py-3 text-right font-semibold">实现油 / 气价</th>
+                <th class="px-2.5 py-3 text-right font-semibold">总收入</th>
+                <th class="px-2.5 py-3 text-right font-semibold">油气销售</th>
+                <th class="px-2.5 py-3 text-right font-semibold">报告盈利</th>
                 <th class="px-2.5 py-3 text-right font-semibold">扣非盈利</th>
-                <th class="px-2.5 py-3 text-right font-semibold">期末淨現金</th>
+                <th class="px-2.5 py-3 text-right font-semibold">期末净现金</th>
                 <th class="px-2.5 py-3 text-right font-semibold">全成本</th>
-                <th class="px-4 py-3 text-left font-semibold">來源</th>
+                <th class="px-4 py-3 text-left font-semibold">来源</th>
               </tr>
             </thead>
             <tbody id="quarterlyTableBody" class="divide-y divide-slate-100 tabular-nums">
@@ -788,22 +788,22 @@
         <article class="bg-white rounded-2xl border border-cyan-200 p-3.5 sm:p-4 shadow-sm">
           <div class="text-[11px] sm:text-xs font-semibold text-cyan-800">中海油 EV / FCF</div>
           <div class="mt-1.5 text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">4.1×</div>
-          <div class="mt-1 text-[11px] text-slate-500">同業中位 14.5×</div>
+          <div class="mt-1 text-[11px] text-slate-500">同业中位 14.5×</div>
         </article>
         <article class="bg-white rounded-2xl border border-emerald-200 p-3.5 sm:p-4 shadow-sm">
           <div class="text-[11px] sm:text-xs font-semibold text-emerald-800">TTM FCF 收益率</div>
           <div class="mt-1.5 text-2xl sm:text-3xl font-extrabold text-emerald-700 tabular-nums">18.1%</div>
-          <div class="mt-1 text-[11px] text-slate-500">同業中位 8.5%</div>
+          <div class="mt-1 text-[11px] text-slate-500">同业中位 8.5%</div>
         </article>
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
-          <div class="text-[11px] sm:text-xs font-semibold text-slate-600">稅後淨股息率</div>
+          <div class="text-[11px] sm:text-xs font-semibold text-slate-600">税后净股息率</div>
           <div class="mt-1.5 text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums">6.26%</div>
           <div class="mt-1 text-[11px] text-slate-500">10% vs 美股 30% WHT</div>
         </article>
         <article class="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-sm">
-          <div class="text-[11px] sm:text-xs font-semibold text-slate-600">IFRS 淨現金</div>
+          <div class="text-[11px] sm:text-xs font-semibold text-slate-600">IFRS 净现金</div>
           <div class="mt-1.5 text-2xl sm:text-3xl font-extrabold text-cyan-800 tabular-nums">US$33.6B</div>
-          <div class="mt-1 text-[11px] text-slate-500">六大油企唯一淨現金</div>
+          <div class="mt-1 text-[11px] text-slate-500">六大油企唯一净现金</div>
         </article>
       </div>
 
@@ -811,7 +811,7 @@
       <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-3.5">
           <div>
-            <p class="eyebrow">2026-11-29 統一 IFRS 口徑</p>
+            <p class="eyebrow">2026-11-29 统一 IFRS 口径</p>
             <h2 class="text-base sm:text-xl font-bold text-slate-900">六大油企可分配 FCF 收益率 (%)</h2>
           </div>
           <div id="peerScenarioBtns" class="grid grid-cols-4 gap-1.5 w-full sm:w-auto">
@@ -827,10 +827,10 @@
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div class="px-4 sm:px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
           <div>
-            <p class="eyebrow">跨準則估值基準 · 2026-11-27 報價</p>
-            <h2 class="text-base sm:text-lg font-bold text-slate-900">國際六大油企對比（US$B）</h2>
+            <p class="eyebrow">跨准则估值基准 · 2026-11-27 报价</p>
+            <h2 class="text-base sm:text-lg font-bold text-slate-900">国际六大油企对比（US$B）</h2>
           </div>
-          <span id="peerTableScenarioTag" class="text-xs font-semibold text-cyan-800 bg-cyan-50 px-2.5 py-1 rounded-lg">當前情景：Brent $85</span>
+          <span id="peerTableScenarioTag" class="text-xs font-semibold text-cyan-800 bg-cyan-50 px-2.5 py-1 rounded-lg">当前情景：Brent $85</span>
         </div>
 
         <!-- iPhone / iPad Card Grid (Zero Horizontal Scroll!) -->
@@ -846,14 +846,14 @@
                 <th class="px-4 py-3 text-left font-semibold">公司</th>
                 <th class="px-2.5 py-3 text-right font-semibold">市值 (US$B)</th>
                 <th class="px-2.5 py-3 text-right font-semibold">IFRS EV</th>
-                <th class="px-2.5 py-3 text-right font-semibold">淨負債/(現金)</th>
-                <th class="px-2.5 py-3 text-right font-semibold">9M26 產量</th>
-                <th class="px-2.5 py-3 text-right font-semibold">桶油作業費</th>
+                <th class="px-2.5 py-3 text-right font-semibold">净负债/(现金)</th>
+                <th class="px-2.5 py-3 text-right font-semibold">9M26 产量</th>
+                <th class="px-2.5 py-3 text-right font-semibold">桶油作业费</th>
                 <th class="px-2.5 py-3 text-right font-semibold">TTM 可分配 FCF</th>
                 <th class="px-2.5 py-3 text-right font-semibold">EV / FCF</th>
                 <th class="px-2.5 py-3 text-right font-semibold">FCF 收益率</th>
-                <th class="px-2.5 py-3 text-right font-semibold">稅後股息率</th>
-                <th class="px-4 py-3 text-right font-semibold">含息盈虧平衡</th>
+                <th class="px-2.5 py-3 text-right font-semibold">税后股息率</th>
+                <th class="px-4 py-3 text-right font-semibold">含息盈亏平衡</th>
               </tr>
             </thead>
             <tbody id="peerTableBody" class="divide-y divide-slate-100 tabular-nums">
@@ -866,19 +866,19 @@
       <!-- Key IFRS Normalization Notes -->
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
-          <h3 class="text-sm font-bold text-slate-900">統一 IFRS 關鍵口徑調節</h3>
+          <h3 class="text-sm font-bold text-slate-900">统一 IFRS 关键口径调节</h3>
           <ul class="mt-2.5 space-y-2 text-xs leading-5 text-slate-600">
-            <li><strong class="text-slate-800">US GAAP 租賃加回 EV：</strong>XOM (+US$6.94B)、CVX (+US$5.99B)、OXY (+US$0.79B) 經營租賃負債按 IFRS 16 加回企業價值。</li>
-            <li><strong class="text-slate-800">Petrobras (PBR) 剛性扣減：</strong>自嚴格 FCF 扣除 FPSO 租賃本金還款 (TTM US$10.51B) 及融資活動利息 (US$2.10B)，可分配 FCF 修正為 US$9.11B。</li>
-            <li><strong class="text-slate-800">Occidental (OXY) 優先股息：</strong>扣除巴郡 8% 累積優先股年息 US$0.68B，EV 納入 US$8.49B 優先股面值。</li>
+            <li><strong class="text-slate-800">US GAAP 租赁加回 EV：</strong>XOM (+US$6.94B)、CVX (+US$5.99B)、OXY (+US$0.79B) 经营租赁负债按 IFRS 16 加回企业价值。</li>
+            <li><strong class="text-slate-800">Petrobras (PBR) 刚性扣减：</strong>自严格 FCF 扣除 FPSO 租赁本金还款 (TTM US$10.51B) 及融资活动利息 (US$2.10B)，可分配 FCF 修正为 US$9.11B。</li>
+            <li><strong class="text-slate-800">Occidental (OXY) 优先股息：</strong>扣除巴郡 8% 累积优先股年息 US$0.68B，EV 纳入 US$8.49B 优先股面值。</li>
           </ul>
         </div>
         <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm">
-          <h3 class="text-sm font-bold text-slate-900">中海油 (00883.HK) 獨立估值與風險</h3>
+          <h3 class="text-sm font-bold text-slate-900">中海油 (00883.HK) 独立估值与风险</h3>
           <ul class="mt-2.5 space-y-2 text-xs leading-5 text-slate-600">
-            <li><strong class="text-slate-800">成本與現金防守力：</strong>桶油作業費 US$7.60/boe；同時覆蓋 Capex 與現行普通股息之 Brent 盈虧平衡點約 US$55.2/bbl。</li>
-            <li><strong class="text-slate-800">高油價邊際稅負：</strong>Brent 85→95 美元區間，五級暴利稅加資源稅與所得稅令邊際稅負捕獲率達 54.3%。</li>
-            <li><strong class="text-slate-800">核心風險觀察點：</strong>2026 9M 產量同比增速放緩至 +2.7%（全成本升至 US$30.57/boe），需追蹤深水投產節奏及資本配置紀律。</li>
+            <li><strong class="text-slate-800">成本与现金防守力：</strong>桶油作业费 US$7.60/boe；同时覆盖 Capex 与现行普通股息之 Brent 盈亏平衡点约 US$55.2/bbl。</li>
+            <li><strong class="text-slate-800">高油价边际税负：</strong>Brent 85→95 美元区间，五级暴利税加资源税与所得税令边际税负捕获率达 54.3%。</li>
+            <li><strong class="text-slate-800">核心风险观察点：</strong>2026 9M 产量同比增速放缓至 +2.7%（全成本升至 US$30.57/boe），需追踪深水投产节奏及资本配置纪律。</li>
           </ul>
         </div>
       </div>
@@ -889,21 +889,21 @@
   <!-- Desktop / iPad Footer -->
   <footer class="hidden md:block border-t border-slate-200 bg-white">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
-      <div>CNOOC Research v34 · iPhone / iPad 零橫向滾動專版（整合 2026Q3 官方實績及 2026-11-29 統一 IFRS 六大油企模型）。</div>
-      <div>確定性代碼計算 · 僅供投資研究參考，不構成投資建議。</div>
+      <div>CNOOC Research v34 · iPhone / iPad 零横向滚动专版（整合 2026Q3 官方实绩及 2026-11-29 统一 IFRS 六大油企模型）。</div>
+      <div>确定性代码计算 · 仅供投资研究参考，不构成投资建议。</div>
     </div>
   </footer>
 
   <!-- iPhone Native Bottom Tab Bar (Thumb-Reachable, Safe-Area Aware) -->
-  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/92 border-t border-slate-200 bottom-nav shadow-[0_-4px_16px_rgba(15,23,42,0.06)]" aria-label="底部主選單">
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/92 border-t border-slate-200 bottom-nav shadow-[0_-4px_16px_rgba(15,23,42,0.06)]" aria-label="底部主菜单">
     <div class="grid grid-cols-4 px-1 pt-1">
       <button type="button" data-tab="overview" class="bottom-tab active flex flex-col items-center justify-center gap-0.5 rounded-xl">
         <i data-lucide="gauge" class="w-5 h-5"></i>
-        <span class="text-[10px] font-bold">情境</span>
+        <span class="text-[10px] font-bold">情景</span>
       </button>
       <button type="button" data-tab="financials" class="bottom-tab flex flex-col items-center justify-center gap-0.5 rounded-xl">
         <i data-lucide="layers" class="w-5 h-5"></i>
-        <span class="text-[10px] font-bold">業績橋</span>
+        <span class="text-[10px] font-bold">业绩桥</span>
       </button>
       <button type="button" data-tab="history" class="bottom-tab flex flex-col items-center justify-center gap-0.5 rounded-xl">
         <i data-lucide="line-chart" class="w-5 h-5"></i>
@@ -1265,23 +1265,23 @@
     const fullChainSalesMape = fullChainRaw.reduce((s, r) => s + Math.abs(r.sales / r.actualSales - 1), 0) / fullChainRaw.length * 100;
 
     const pnlBridgeRows = [
-      ["油氣銷售", 206.086, "上游原油及天然氣銷售", false],
-      ["市場銷售及其他收入", 36.574, "市場銷售 31.456 ＋ 其他收入 5.118", false],
-      ["總收入", 242.660, "損益表總營業收入", true],
-      ["營運開支", -19.572, "油氣田日常生產作業費", false],
-      ["勘探開支", -7.855, "未資本化勘探活動支出", false],
-      ["折舊、耗竭及攤銷 (DD&A)", -42.385, "油氣資產按產量耗竭", false],
-      ["特別收益金及其他稅金", -22.414, "特別收益金 9.734 ＋ 其他稅金 12.680", false],
-      ["購油、行政及其他開支", -37.698, "購油 27.056 ＋ 行政及其他披露開支", false],
-      ["營業利潤 (EBIT)", 112.736, "總收入減全部營業開支", true],
-      ["財務、匯兌、投資及聯營淨額", 0.777, "營業利潤以下項目合計", false],
-      ["稅前利潤 (PBT)", 113.513, "營業利潤 ＋ 營業外淨額", true],
-      ["企業所得稅", -27.644, "實際有效稅率約 24.4%", false],
-      ["期內利潤", 85.869, "稅後淨利潤", false],
-      ["非控股權益 (NCI)", -0.051, "歸屬少數股東損益", false],
-      ["歸母報告盈利", 85.818, "歸屬普通股股東報告盈利", true],
-      ["剔除非經常性項目", -0.085, "報告盈利調節至扣非盈利", false],
-      ["扣非歸母盈利", 85.733, "敏感度模型校準核心目標", "highlight"],
+      ["油气销售", 206.086, "上游原油及天然气销售", false],
+      ["市场销售及其他收入", 36.574, "市场销售 31.456 ＋ 其他收入 5.118", false],
+      ["总收入", 242.660, "损益表总营业收入", true],
+      ["营运开支", -19.572, "油气田日常生产作业费", false],
+      ["勘探开支", -7.855, "未资本化勘探活动支出", false],
+      ["折旧、耗竭及摊销 (DD&A)", -42.385, "油气资产按产量耗竭", false],
+      ["特别收益金及其他税金", -22.414, "特别收益金 9.734 ＋ 其他税金 12.680", false],
+      ["购油、行政及其他开支", -37.698, "购油 27.056 ＋ 行政及其他披露开支", false],
+      ["营业利润 (EBIT)", 112.736, "总收入减全部营业开支", true],
+      ["财务、汇兑、投资及联营净额", 0.777, "营业利润以下项目合计", false],
+      ["税前利润 (PBT)", 113.513, "营业利润 ＋ 营业外净额", true],
+      ["企业所得税", -27.644, "实际有效税率约 24.4%", false],
+      ["期内利润", 85.869, "税后净利润", false],
+      ["非控股权益 (NCI)", -0.051, "归属少数股东损益", false],
+      ["归母报告盈利", 85.818, "归属普通股股东报告盈利", true],
+      ["剔除非经常性项目", -0.085, "报告盈利调节至扣非盈利", false],
+      ["扣非归母盈利", 85.733, "敏感度模型校准核心目标", "highlight"],
     ];
 
     const PEERS = [
@@ -1292,7 +1292,7 @@
         scenarios: { "55": { yield: 3.2, evFcf: "33.0×" }, "70": { yield: 4.8, evFcf: "22.0×" }, "85": { yield: 6.4, evFcf: "16.5×" }, "95": { yield: 7.5, evFcf: "14.1×" } }
       },
       {
-        ticker: "CVX", name: "雪佛龍", isCnooc: false,
+        ticker: "CVX", name: "雪佛龙", isCnooc: false,
         mktCap: 417.55, ev: 449.92, netDebt: 20.73, prod9m: 3970, loe: 9.71, ttmDistFcf: 34.07,
         evFcf: 13.2, fcfYield: 8.2, netDivYield: 2.35, breakeven: 61.6,
         scenarios: { "55": { yield: 2.4, evFcf: "44.8×" }, "70": { yield: 4.6, evFcf: "23.6×" }, "85": { yield: 6.7, evFcf: "16.0×" }, "95": { yield: 8.2, evFcf: "13.2×" } }
@@ -1307,16 +1307,16 @@
         ticker: "OXY", name: "西方石油", isCnooc: false,
         mktCap: 54.16, ev: 72.03, netDebt: 7.95, prod9m: 1429, loe: 8.78, ttmDistFcf: 6.33,
         evFcf: 11.4, fcfYield: 11.7, netDivYield: 1.45, breakeven: 63.1,
-        scenarios: { "55": { yield: -1.5, evFcf: "不適用" }, "70": { yield: 5.1, evFcf: "25.9×" }, "85": { yield: 11.8, evFcf: "11.3×" }, "95": { yield: 16.2, evFcf: "8.2×" } }
+        scenarios: { "55": { yield: -1.5, evFcf: "不适用" }, "70": { yield: 5.1, evFcf: "25.9×" }, "85": { yield: 11.8, evFcf: "11.3×" }, "95": { yield: 16.2, evFcf: "8.2×" } }
       },
       {
         ticker: "PBR", name: "巴西石油", isCnooc: false,
         mktCap: 103.49, ev: 161.52, netDebt: 57.85, prod9m: 3359, loe: 6.39, ttmDistFcf: 9.11,
         evFcf: 17.7, fcfYield: 8.8, netDivYield: 8.91, breakeven: 69.4,
-        scenarios: { "55": { yield: -3.8, evFcf: "不適用" }, "70": { yield: 4.2, evFcf: "37.1×" }, "85": { yield: 12.2, evFcf: "12.8×" }, "95": { yield: 17.5, evFcf: "8.9×" } }
+        scenarios: { "55": { yield: -3.8, evFcf: "不适用" }, "70": { yield: 4.2, evFcf: "37.1×" }, "85": { yield: 12.2, evFcf: "12.8×" }, "95": { yield: 17.5, evFcf: "8.9×" } }
       },
       {
-        ticker: "00883.HK", name: "中國海洋石油", isCnooc: true,
+        ticker: "00883.HK", name: "中国海洋石油", isCnooc: true,
         mktCap: 130.06, ev: 96.80, netDebt: -33.64, prod9m: 2175, loe: 7.60, ttmDistFcf: 23.58,
         evFcf: 4.1, fcfYield: 18.1, netDivYield: 6.26, breakeven: 55.2,
         scenarios: { "55": { yield: 6.3, evFcf: "11.8×" }, "70": { yield: 11.0, evFcf: "6.8×" }, "85": { yield: 14.7, evFcf: "5.1×" }, "95": { yield: 16.9, evFcf: "4.4×" } }
@@ -1410,17 +1410,17 @@
       const currentDiscPct = (1 - state.stockPriceHkd / aPriceHkd) * 100;
       const discToRefPct = (1 - state.stockPriceHkd / refHkd) * 100;
       document.getElementById("dispAhRefPrice").textContent = `HK$ ${fmt2(refHkd)}`;
-      document.getElementById("dispAhGapLabel").textContent = discToRefPct < 0 ? "較參考價溢價" : "較參考價折價";
+      document.getElementById("dispAhGapLabel").textContent = discToRefPct < 0 ? "较参考价溢价" : "较参考价折价";
       const gapEl = document.getElementById("dispAhGapPct");
       gapEl.textContent = `${fmt2(Math.abs(discToRefPct))}%`;
       gapEl.className = `text-xl sm:text-2xl font-extrabold tabular-nums ${discToRefPct >= 0 ? "text-emerald-700" : "text-amber-700"}`;
-      document.getElementById("dispAhCurrentDisc").textContent = `現行折讓 ${fmt2(currentDiscPct)}%`;
+      document.getElementById("dispAhCurrentDisc").textContent = `现行折让 ${fmt2(currentDiscPct)}%`;
       document.getElementById("dispFxSummary").textContent = `CNY/HKD ${state.cnyHkd.toFixed(4)}`;
 
       // Brent Scenario Controls
       document.getElementById("dispScenarioBrent").textContent = state.brentScenario;
       document.getElementById("brentSlider").value = state.brentScenario;
-      document.getElementById("dispRealizedOil").textContent = `實現油價 US$${fmt2(m.realizedOil)}/bbl · 790 mmboe 基準`;
+      document.getElementById("dispRealizedOil").textContent = `实现油价 US$${fmt2(m.realizedOil)}/bbl · 790 mmboe 基准`;
       const extrapBadge = document.getElementById("dispExtrapBadge");
       if (state.brentScenario <= 60 || state.brentScenario >= 110) extrapBadge.classList.remove("hidden");
       else extrapBadge.classList.add("hidden");
@@ -1432,30 +1432,30 @@
       }).join("");
 
       // 10k-Share KPIs
-      const whtLabel = state.whtPct === 0 ? "稅前" : `${state.whtPct}% WHT`;
+      const whtLabel = state.whtPct === 0 ? "税前" : `${state.whtPct}% WHT`;
       document.getElementById("dispPayoutTag").textContent = `派息率 ${state.payoutPct}% · ${whtLabel}`;
       document.getElementById("kpiDailyProfitHkd").textContent = `HK$ ${fmt1(m.dailyProfitHkd)}`;
       document.getElementById("kpiDailyProfitRmb").textContent = `≈ RMB ${fmt1(m.dailyProfitRmb)} / 日`;
       document.getElementById("kpiDailyDivHkd").textContent = `HK$ ${fmt1(m.dailyDividendHkd)}`;
       document.getElementById("kpiDailyDivNet").textContent = state.whtPct > 0
-        ? `稅後 HK$ ${fmt1(m.dailyDividendHkd * whtFactor)} / 日`
+        ? `税后 HK$ ${fmt1(m.dailyDividendHkd * whtFactor)} / 日`
         : `年度 HK$ ${fmt0(m.dailyDividendHkd * 365)}`;
       document.getElementById("kpiAnnualProfitHkd").textContent = `HK$ ${fmt0(m.annualProfitHkd)}`;
       document.getElementById("kpiAnnualProfitRmb").textContent = `≈ RMB ${fmt0(m.annualProfitRmb)} / 年`;
 
       const prod10k = assumptions.annualProductionMmboe * 1e6 * 10000 / (assumptions.sharesBn * 1e9);
       document.getElementById("kpiProd10k").textContent = `${fmt1(prod10k)} boe`;
-      document.getElementById("kpiProd10kDay").textContent = `日產 ${(prod10k / 365).toFixed(3)} boe`;
+      document.getElementById("kpiProd10kDay").textContent = `日产 ${(prod10k / 365).toFixed(3)} boe`;
 
       // Valuation Strip
       document.getElementById("valEpsHkd").textContent = `HK$ ${fmt2(m.epsHkd)}`;
       document.getElementById("valEpsRmb").textContent = `RMB ${fmt2(m.epsRmb)} / 股`;
       document.getElementById("valPe").textContent = `${fmt2(m.pe)}×`;
-      document.getElementById("valSogNote").textContent = `暴利稅 RMB ${fmt1(m.specialOilGainLevyRmbBn)}bn`;
+      document.getElementById("valSogNote").textContent = `暴利税 RMB ${fmt1(m.specialOilGainLevyRmbBn)}bn`;
       document.getElementById("valDivYield").textContent = `${fmt1(m.dividendYield)}%`;
       document.getElementById("valDivYieldNet").textContent = state.whtPct > 0
-        ? `稅後 ${fmt2(m.dividendYield * whtFactor)}% (${state.whtPct}% WHT)`
-        : `稅前口徑`;
+        ? `税后 ${fmt2(m.dividendYield * whtFactor)}% (${state.whtPct}% WHT)`
+        : `税前口径`;
 
       const evHkdBn = mktCapHkdBn - latestNineMonth.netCashRmbBn * state.cnyHkd;
       const annFcfHkdBn = (latestNineMonth.freeCashFlowRmbBn * 4 / 3) * state.cnyHkd;
@@ -1491,8 +1491,8 @@
             <div><div class="text-[10px] text-slate-500">每日派息</div><div class="font-bold text-emerald-700">HK$ ${fmt1(row.dailyDividendHkd)}</div></div>
           </div>
           <div class="mt-2 pt-2 border-t border-slate-200/80 flex items-center justify-between text-[11px] text-slate-500">
-            <span>實現油價 $${fmt2(row.realizedOil)}</span>
-            <span class="text-amber-700 font-medium">暴利稅 RMB ${fmt1(row.specialOilGainLevyRmbBn)}bn</span>
+            <span>实现油价 $${fmt2(row.realizedOil)}</span>
+            <span class="text-amber-700 font-medium">暴利税 RMB ${fmt1(row.specialOilGainLevyRmbBn)}bn</span>
           </div>
         </button>
       `).join("");
@@ -1550,7 +1550,7 @@
             },
             {
               type: "bar",
-              label: "暴利稅",
+              label: "暴利税",
               data: sogs,
               backgroundColor: "rgba(245, 158, 11, 0.78)",
               borderRadius: 4,
@@ -1582,7 +1582,7 @@
 
       const h1DivTotalHkdBn = 0.94 * assumptions.sharesBn;
       const h1FcfHkdBn = 88.256 * state.cnyHkd;
-      document.getElementById("h1DivToFcfCell").textContent = `中期總額 HK$${fmt1(h1DivTotalHkdBn)}bn（佔 FCF ${fmt1(h1DivTotalHkdBn / h1FcfHkdBn * 100)}%）`;
+      document.getElementById("h1DivToFcfCell").textContent = `中期总额 HK$${fmt1(h1DivTotalHkdBn)}bn（占 FCF ${fmt1(h1DivTotalHkdBn / h1FcfHkdBn * 100)}%）`;
 
       // Zero-horizontal-scroll stacked P&L Bridge
       document.getElementById("pnlBridgeBody").innerHTML = pnlBridgeRows.map(([label, val, note, style]) => {
@@ -1605,7 +1605,7 @@
 
       const realized = state.brentScenario - assumptions.realizedOilDiscount;
       const levyPerBbl = specialOilGainLevyPerBbl(realized);
-      document.getElementById("sogActiveNote").textContent = `Brent $${state.brentScenario} → 實現 $${fmt2(realized)} → 單桶稅 $${fmt2(levyPerBbl)}`;
+      document.getElementById("sogActiveNote").textContent = `Brent $${state.brentScenario} → 实现 $${fmt2(realized)} → 单桶税 $${fmt2(levyPerBbl)}`;
 
       const tiers = [
         { label: "US$65 及以下", rate: "0%", deduct: "0.00", active: realized <= 65 },
@@ -1617,7 +1617,7 @@
       ];
       document.getElementById("sogTierBody").innerHTML = tiers.map(t => `
         <tr class="${t.active ? "bg-amber-50 font-bold text-amber-950" : ""}">
-          <td class="px-2.5 py-2">${t.label}${t.active ? '<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 text-amber-900 text-[10px]">當前</span>' : ""}</td>
+          <td class="px-2.5 py-2">${t.label}${t.active ? '<span class="ml-1 px-1.5 py-0.5 rounded bg-amber-200 text-amber-900 text-[10px]">当前</span>' : ""}</td>
           <td class="px-2 py-2 text-right">${t.rate}</td>
           <td class="px-2.5 py-2 text-right">$${t.deduct}</td>
         </tr>
@@ -1648,16 +1648,16 @@
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-1.5">
               <span class="text-base font-extrabold text-slate-900">${r.period}</span>
-              <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${r.derived ? "bg-slate-200 text-slate-700" : "bg-emerald-100 text-emerald-800"}">${r.derived ? "差額推算" : "季報實績"}</span>
+              <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${r.derived ? "bg-slate-200 text-slate-700" : "bg-emerald-100 text-emerald-800"}">${r.derived ? "差额推算" : "季报实绩"}</span>
             </div>
             <a href="${r.source}" target="_blank" rel="noreferrer" class="text-xs font-semibold text-cyan-700 bg-white border border-cyan-200 px-2.5 py-1 rounded-lg">官方 PDF</a>
           </div>
           <div class="mt-3 grid grid-cols-3 gap-2 text-xs">
             <div><div class="text-[10px] text-slate-500">扣非盈利</div><div class="font-bold text-cyan-800">RMB ${fmt1(r.adjustedProfitRmbBn)}bn</div></div>
             <div><div class="text-[10px] text-slate-500">平均 Brent</div><div class="font-bold text-slate-900">US$${fmt1(r.brent)}</div></div>
-            <div><div class="text-[10px] text-slate-500">期末淨現金</div><div class="font-bold ${r.netCashRmbBn < 0 ? "text-rose-700" : "text-emerald-700"}">RMB ${fmt1(r.netCashRmbBn)}bn</div></div>
-            <div><div class="text-[10px] text-slate-500">總產量</div><div class="font-semibold text-slate-800">${fmt1(r.productionMmboe)} mmboe</div></div>
-            <div><div class="text-[10px] text-slate-500">實現油價</div><div class="font-semibold text-slate-800">US$${fmt2(r.realizedOil)}</div></div>
+            <div><div class="text-[10px] text-slate-500">期末净现金</div><div class="font-bold ${r.netCashRmbBn < 0 ? "text-rose-700" : "text-emerald-700"}">RMB ${fmt1(r.netCashRmbBn)}bn</div></div>
+            <div><div class="text-[10px] text-slate-500">总产量</div><div class="font-semibold text-slate-800">${fmt1(r.productionMmboe)} mmboe</div></div>
+            <div><div class="text-[10px] text-slate-500">实现油价</div><div class="font-semibold text-slate-800">US$${fmt2(r.realizedOil)}</div></div>
             <div><div class="text-[10px] text-slate-500">桶油全成本</div><div class="font-semibold text-slate-800">US$${fmt2(r.allInCostPerBoe)}</div></div>
           </div>
         </article>
@@ -1744,7 +1744,7 @@
           data: {
             labels,
             datasets: [{
-              label: "期末淨現金 (RMB bn)",
+              label: "期末净现金 (RMB bn)",
               data: netCashes,
               borderColor: "#0f766e",
               backgroundColor: "rgba(15, 118, 110, 0.14)",
@@ -1795,11 +1795,11 @@
           </div>
           <div class="mt-2.5 grid grid-cols-3 gap-2 text-xs">
             <div><div class="text-[10px] text-slate-500">EV / FCF</div><div class="font-bold ${p.isCnooc ? "text-cyan-800" : "text-slate-900"}">${sc.evFcf}</div></div>
-            <div><div class="text-[10px] text-slate-500">稅後股息率</div><div class="font-bold text-slate-900">${p.netDivYield.toFixed(2)}%</div></div>
-            <div><div class="text-[10px] text-slate-500">含息盈虧平衡</div><div class="font-bold text-slate-900">US$${fmt1(p.breakeven)}</div></div>
+            <div><div class="text-[10px] text-slate-500">税后股息率</div><div class="font-bold text-slate-900">${p.netDivYield.toFixed(2)}%</div></div>
+            <div><div class="text-[10px] text-slate-500">含息盈亏平衡</div><div class="font-bold text-slate-900">US$${fmt1(p.breakeven)}</div></div>
             <div><div class="text-[10px] text-slate-500">市值 / EV</div><div class="font-semibold text-slate-700">$${fmt0(p.mktCap)}B / $${fmt0(p.ev)}B</div></div>
-            <div><div class="text-[10px] text-slate-500">淨負債/(現金)</div><div class="font-semibold ${p.netDebt < 0 ? "text-emerald-700" : "text-slate-700"}">${p.netDebt < 0 ? `($${fmt1(Math.abs(p.netDebt))}B)` : `$${fmt1(p.netDebt)}B`}</div></div>
-            <div><div class="text-[10px] text-slate-500">桶油作業費</div><div class="font-semibold text-slate-700">$${fmt2(p.loe)}</div></div>
+            <div><div class="text-[10px] text-slate-500">净负债/(现金)</div><div class="font-semibold ${p.netDebt < 0 ? "text-emerald-700" : "text-slate-700"}">${p.netDebt < 0 ? `($${fmt1(Math.abs(p.netDebt))}B)` : `$${fmt1(p.netDebt)}B`}</div></div>
+            <div><div class="text-[10px] text-slate-500">桶油作业费</div><div class="font-semibold text-slate-700">$${fmt2(p.loe)}</div></div>
           </div>
         </article>`;
       }).join("");
@@ -1994,13 +1994,13 @@
       }
 
       if (badgeStock) {
-        badgeStock.textContent = state.liveFeeds.stock ? "即時報價" : "參考快照";
+        badgeStock.textContent = state.liveFeeds.stock ? "实时报价" : "参考快照";
         badgeStock.className = state.liveFeeds.stock
           ? "px-1.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 font-bold text-[10px] shrink-0"
           : "px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-600 font-bold text-[10px] shrink-0";
       }
       if (badgeBrent) {
-        badgeBrent.textContent = state.liveFeeds.brent ? "即時報價" : "參考快照";
+        badgeBrent.textContent = state.liveFeeds.brent ? "实时报价" : "参考快照";
         badgeBrent.className = state.liveFeeds.brent
           ? "px-1.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 font-bold text-[10px] shrink-0"
           : "px-1.5 py-0.5 rounded-md bg-amber-50 text-amber-800 font-bold text-[10px] shrink-0";
@@ -2009,30 +2009,30 @@
       const liveCount = Object.values(state.liveFeeds).filter(Boolean).length;
       if (state.isRefreshing) {
         dot.className = "w-2 h-2 rounded-full bg-cyan-500 animate-pulse shrink-0";
-        text.textContent = "正在更新 00883.HK、600938.SH、Brent 及匯率…";
+        text.textContent = "正在更新 00883.HK、600938.SH、Brent 及汇率…";
       } else if (liveCount === 4) {
         dot.className = "w-2 h-2 rounded-full bg-emerald-500 shrink-0";
-        text.textContent = "全部市場報價已即時同步（每 5 分鐘自動更新）";
+        text.textContent = "全部市场报价已实时同步（每 5 分钟自动更新）";
       } else if (liveCount > 0) {
         const liveNames = [];
         if (state.liveFeeds.stock) liveNames.push("H股");
         if (state.liveFeeds.aStock) liveNames.push("A股");
         if (state.liveFeeds.brent) liveNames.push("Brent");
-        if (state.liveFeeds.fx) liveNames.push("匯率");
+        if (state.liveFeeds.fx) liveNames.push("汇率");
         dot.className = "w-2 h-2 rounded-full bg-cyan-500 shrink-0";
-        text.textContent = `已即時更新：${liveNames.join("、")}（其餘沿用 2026-11-30 16:08 HKT 收市基準）`;
+        text.textContent = `已实时更新：${liveNames.join("、")}（其余沿用 2026-11-30 16:08 HKT 收市基准）`;
       } else {
         dot.className = "w-2 h-2 rounded-full bg-amber-500 shrink-0";
-        text.textContent = "外部即時行情暫受限，現正顯示 2026-11-30 16:08 HKT 收市基準";
+        text.textContent = "外部实时行情暂受限，现正显示 2026-11-30 16:08 HKT 收市基准";
       }
 
       if (state.lastUpdatedAt) {
-        const hkt = new Intl.DateTimeFormat("zh-HK", {
+        const hkt = new Intl.DateTimeFormat("zh-CN", {
           hour: "2-digit", minute: "2-digit", second: "2-digit", timeZone: "Asia/Hong_Kong"
         }).format(state.lastUpdatedAt);
         timeEl.textContent = `HKT ${hkt}`;
       } else {
-        timeEl.textContent = "每 5 分鐘自動更新";
+        timeEl.textContent = "每 5 分钟自动更新";
       }
     }
 
@@ -2099,7 +2099,7 @@
       updateLiveStatusUI();
 
       if (isManualClick) {
-        showToast(updatedAny ? "已更新最新市場報價" : "行情連線受限，已保留最新基準快照");
+        showToast(updatedAny ? "已更新最新市场报价" : "行情连接受限，已保留最新基准快照");
       }
     }
 
@@ -2150,7 +2150,7 @@
         state.manualQuotes = false;
         renderAll();
         updateLiveStatusUI();
-        showToast("已重設至基準報價與預設參數");
+        showToast("已重置至基准报价与默认参数");
       });
 
       document.getElementById("refreshQuotesBtn").addEventListener("click", () => {
@@ -2160,7 +2160,7 @@
       document.getElementById("autoRefreshToggle").addEventListener("change", (e) => {
         state.autoRefresh = Boolean(e.target.checked);
         setupAutoRefreshTimer();
-        showToast(state.autoRefresh ? "已開啟每 5 分鐘自動更新" : "已暫停自動更新");
+        showToast(state.autoRefresh ? "已开启每 5 分钟自动更新" : "已暂停自动更新");
       });
 
       const bindNumberInput = (id, key, min, max) => {
@@ -2209,7 +2209,7 @@
         state.brentScenario = Math.max(50, Math.min(120, Math.round(state.brentLive)));
         renderOverview();
         renderFinancials();
-        showToast(`已套用最新 Brent：US$${state.brentScenario}`);
+        showToast(`已应用最新 Brent：US$${state.brentScenario}`);
       });
 
       // Delegated clicks: Presets, Mobile Sensitivity Cards, Desktop Sensitivity Table, Year Filters, Peer Scenario
@@ -2227,7 +2227,7 @@
         state.brentScenario = Number(target.dataset.brentRow);
         renderOverview();
         renderFinancials();
-        showToast(`已切換 Brent US$${state.brentScenario}/bbl`);
+        showToast(`已切换 Brent US$${state.brentScenario}/bbl`);
       };
       document.getElementById("sensitivityTableBody").addEventListener("click", handleBrentRowSelect);
       document.getElementById("sensitivityCardsMobile").addEventListener("click", handleBrentRowSelect);

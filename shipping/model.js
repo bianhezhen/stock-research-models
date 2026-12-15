@@ -9,7 +9,7 @@ function calculate(data,id,s={}){
  const costs=b.equipment_cargo_cost*(1+v)*(1+c)+b.voyage_cost*(1+v)*(1+(s.voyage||0)/100)+b.vessel_cost*(1+f)+b.other_shipping_cost*(1+v)*(1+c);
  const pbt=revenue-costs+b.terminal_revenue-b.terminal_cost+b.elimination_revenue-b.elimination_cost+b.nonfinancial_PBT_bridge-b.finance_expense;
  const tax=Math.max(0,pbt)*b.tax/b.pbt,profit=(pbt-tax)*(1-b.minority_profit/b.total_profit);
- return {value:profit,base:b.profit_attributable,eps:profit/b.shares_actual_bn,pbt,revenue,costs,label:'歸母盈利 · RMB十億元'};
+ return {value:profit,base:b.profit_attributable,eps:profit/b.shares_actual_bn,pbt,revenue,costs,label:'归母盈利 · RMB十亿元'};
  }
  const b=data.model[id],vol=id==='yangming'?0:v, share=s.fixedShare===undefined?.5:s.fixedShare/100;
  const value=b.ebit+b.rateRevenue*((1+p)*(1+vol)-1)-b.cost*(1-share)*((1+vol)*(1+c)-1)-b.cost*share*f;

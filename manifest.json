@@ -1,7 +1,8 @@
 {
-  "name": "股票研究模型總控台",
+  "lang": "zh-CN",
+  "name": "股票研究模型总控台",
   "short_name": "股票模型",
-  "description": "跨板塊股票研究模型、即時股價與 A+H 實算市值私人總控台",
+  "description": "跨板块股票研究模型、实时股价与 A+H 实算市值私人总控台",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0f172a",

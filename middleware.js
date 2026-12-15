@@ -70,7 +70,7 @@ function buildCookieHeader(value, maxAge, isHttps) {
 
 function renderShell({ title, body }) {
   return `<!DOCTYPE html>
-<html lang="zh-Hant-HK">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -95,7 +95,7 @@ function renderShell({ title, body }) {
       padding: max(20px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
       background: radial-gradient(circle at top, #173a5e 0%, #091524 68%);
       color: #f1f5f9;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang HK", "Noto Sans TC", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans SC", sans-serif;
     }
     .card {
       width: 100%;
@@ -203,17 +203,17 @@ function renderLoginHtml(nextPath, errorMsg = "") {
   const safeNext = sanitizeNext(nextPath);
   const errHtml = errorMsg ? `<div class="err">${escapeHtml(errorMsg)}</div>` : "";
   return renderShell({
-    title: "私人驗證｜股票研究模型總控台",
+    title: "私人验证｜股票研究模型总控台",
     body: `
-      <span class="badge">Private Access</span>
-      <h1>股票研究模型總控台</h1>
-      <p>此研究總庫已設為私人瀏覽。請輸入你的存取密碼以於此裝置解鎖。</p>
+      <span class="badge">仅限私人访问</span>
+      <h1>股票研究模型总控台</h1>
+      <p>请输入访问密码，在此设备上解锁研究模型库。</p>
       ${errHtml}
       <form method="post" action="/__auth/login">
         <input type="hidden" name="next" value="${escapeHtml(safeNext)}" />
-        <label for="access-pw">私人存取密碼</label>
-        <input id="access-pw" type="password" name="password" autocomplete="current-password" placeholder="輸入私人存取密碼" required autofocus />
-        <button type="submit">解鎖進入（記住此 iPhone 一年）</button>
+        <label for="access-pw">私人访问密码</label>
+        <input id="access-pw" type="password" name="password" autocomplete="current-password" placeholder="输入私人访问密码" required autofocus />
+        <button type="submit">解锁进入（记住此 iPhone 一年）</button>
       </form>
     `,
   });
@@ -221,29 +221,29 @@ function renderLoginHtml(nextPath, errorMsg = "") {
 
 function renderMissingEnvHtml() {
   return renderShell({
-    title: "尚未設定存取密碼｜股票研究模型總控台",
+    title: "尚未设置访问密码｜股票研究模型总控台",
     body: `
-      <span class="badge">503 未完成設定</span>
-      <h1>尚未設定私人存取密碼</h1>
-      <p>為確保研究模型及 Excel 底稿不會對外公開，系統於設定密碼前已自動鎖定存取。</p>
-      <p>請於 Vercel 專案 <strong>Settings → Environment Variables</strong> 新增 <code>ACCESS_PASSWORD</code>，設定你自訂的密碼後按 <strong>Redeploy</strong> 即可啟用。</p>
+      <span class="badge">503 未完成设置</span>
+      <h1>尚未设置私人访问密码</h1>
+      <p>为保护研究模型和 Excel 底稿，设置密码前暂时无法访问。</p>
+      <p>请在 Vercel 项目的 <strong>Settings → Environment Variables</strong> 中添加 <code>ACCESS_PASSWORD</code>，填写密码后点击 <strong>Redeploy</strong>。</p>
     `,
   });
 }
 
 function renderBuybackLinkerHtml() {
   return renderShell({
-    title: "設定港股回購監察 App 連結",
+    title: "设置港股回购监控 App 链接",
     body: `
-      <span class="badge">App 互通設定</span>
-      <h1>連結私人「港股回購監察」</h1>
-      <p id="status-msg">貼上你部署好的私人 <code>hkex-buyback-monitor</code> Vercel 網址，之後點擊「港股回購監察 App」便會自動跳轉。</p>
+      <span class="badge">App 互通设置</span>
+      <h1>关联私人部署的港股回购监控应用</h1>
+      <p id="status-msg">粘贴你部署好的私人 <code>hkex-buyback-monitor</code> Vercel 网址，之后点击「港股回购监控 App」便会自动跳转。</p>
       <form id="linker-form">
-        <label for="buyback-url">港股回購監察 Vercel 網址</label>
+        <label for="buyback-url">港股回购监控 Vercel 网址</label>
         <input id="buyback-url" type="url" placeholder="https://your-buyback-app.vercel.app" required />
-        <button type="submit">儲存並開啟港股回購監察</button>
+        <button type="submit">保存并打开港股回购监控</button>
       </form>
-      <a class="btn-secondary" href="/">返回模型總控台</a>
+      <a class="btn-secondary" href="/">返回模型总控台</a>
       <script>
         (function () {
           var KEY = "gemcodex_buyback_url";
@@ -261,7 +261,7 @@ function renderBuybackLinkerHtml() {
             ev.preventDefault();
             var val = (input.value || "").trim();
             if (!/^https?:\\/\\//i.test(val)) {
-              alert("請輸入以 https:// 開頭的完整網址");
+              alert("请输入以 https:// 开头的完整网址");
               return;
             }
             try { localStorage.setItem(KEY, val); } catch (e) {}
@@ -360,7 +360,7 @@ export default async function middleware(request) {
       });
     }
 
-    return new Response(renderLoginHtml(safeNext, "密碼不正確，請重新輸入。"), {
+    return new Response(renderLoginHtml(safeNext, "密码不正确，请重新输入。"), {
       status: 401,
       headers: {
         "Content-Type": "text/html; charset=utf-8",

@@ -1,47 +1,47 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-HK">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>港股淨現金實時監察・PB&lt;1 價值池・00655 穿透 NAV・03818 資金核對</title>
-  <meta name="description" content="港股主板 16 隻 A/B 級嚴格淨現金核心追蹤、17 隻 PB<1 藍籌價值股池、00655 香港華人穿透 NAV 互動模型與 03818 中國動向 Level 3 資金回收核對，全面支援即時股價與即時市值重算。" />
+  <title>港股净现金实时监控・PB&lt;1 价值池・00655 穿透 NAV・03818 资金核对</title>
+  <meta name="description" content="港股主板 16 只 A/B 级严格净现金核心追踪、17 只 PB<1 蓝筹价值股池、00655 香港华人穿透 NAV 交互模型与 03818 中国动向 Level 3 资金回收核对，全面支持实时股价与实时市值重算。" />
   <link rel="stylesheet" href="../assets/research-ui.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand-group">
-        <a href="../index.html" class="nav-link">← 模型總庫</a>
-        <h1>港股淨現金・PB&lt;1・事件驅動即時估值台</h1>
-        <span class="badge-tag">即時股價・即時市值重算</span>
+        <a href="../index.html" class="nav-link">← 模型总库</a>
+        <h1>港股净现金・PB&lt;1・事件驱动实时估值台</h1>
+        <span class="badge-tag">实时股价・实时市值重算</span>
       </div>
       <div class="nav-actions">
-        <a href="moat-dividend.html" class="nav-link">護城河收息模型 ↗</a>
-        <a href="net-cash-dividend.html" class="nav-link">破淨現金收息模型 ↗</a>
+        <a href="moat-dividend.html" class="nav-link">护城河收息模型 ↗</a>
+        <a href="net-cash-dividend.html" class="nav-link">破净现金收息模型 ↗</a>
         <a href="hsi-core-three.html" class="nav-link">0941·0883·0288 ↗</a>
-        <a href="../models/value/港股主板淨現金核心追蹤表_20261128.xlsx" class="nav-link" download>下載淨現金 Excel</a>
-        <button type="button" class="nav-btn" id="btn-refresh">刷新全部即時市值</button>
+        <a href="../models/value/港股主板净现金核心追踪表_20261128.xlsx" class="nav-link" download>下载净现金 Excel</a>
+        <button type="button" class="nav-btn" id="btn-refresh">刷新全部实时市值</button>
       </div>
     </div>
   </header>
 
   <main class="container">
     <div class="status-banner">
-      <div><span class="dot" id="status-dot"></span><span id="status-text">正在連線港股即時行情，重算 35 隻價值股即時市值與淨現金覆蓋率…</span></div>
-      <div style="font-size:12px;">口徑：嚴格淨現金已剔除受限資金；動態 P/B 與市值/淨現金比率隨即時股價每 90 秒自動重算</div>
+      <div><span class="dot" id="status-dot"></span><span id="status-text">正在连接港股实时行情，重算 35 只价值股实时市值与净现金覆盖率…</span></div>
+      <div style="font-size:12px;">口径：严格净现金已剔除受限资金；动态 P/B 与市值/净现金比率随实时股价每 90 秒自动重算</div>
     </div>
 
     <nav class="tabs" role="tablist">
-      <button class="tab-btn active" data-tab="netcash" type="button">1. 港股主板嚴格淨現金核心池 (16隻)</button>
-      <button class="tab-btn" data-tab="pbpool" type="button">2. 主板 P/B &lt; 1 候選池 (17隻)</button>
-      <button class="tab-btn" data-tab="hk0655" type="button">3. 00655 香港華人 穿透 NAV 模型</button>
-      <button class="tab-btn" data-tab="hk3818" type="button">4. 03818 中國動向 Level 3 與 FVTPL 核對</button>
+      <button class="tab-btn active" data-tab="netcash" type="button">1. 港股主板严格净现金核心池 (16只)</button>
+      <button class="tab-btn" data-tab="pbpool" type="button">2. 主板 P/B &lt; 1 候选池 (17只)</button>
+      <button class="tab-btn" data-tab="hk0655" type="button">3. 00655 香港华人 穿透 NAV 模型</button>
+      <button class="tab-btn" data-tab="hk3818" type="button">4. 03818 中国动向 Level 3 与 FVTPL 核对</button>
     </nav>
 
     <!-- TAB 1: Net Cash -->
     <section id="panel-netcash" class="card">
-      <h2>港股主板 A/B 級嚴格淨現金核心實時監察（按即時市值 / 嚴格淨現金由低至高排序）</h2>
-      <p class="card-sub">比率 &lt; 1.00× 代表即時總市值低於帳上嚴格淨現金（即市場給予核心業務負企業價值 EV）。</p>
+      <h2>港股主板 A/B 级严格净现金核心实时监控（按实时市值 / 严格净现金由低至高排序）</h2>
+      <p class="card-sub">比率 &lt; 1.00× 代表实时总市值低于账上严格净现金（即市场给予核心业务负企业价值 EV）。</p>
       <div class="kpi-grid" id="nc-kpis" style="margin-bottom:14px;"></div>
       <div class="table-wrap hide-mobile-table">
         <table class="data-table" id="nc-table"></table>
@@ -51,8 +51,8 @@
 
     <!-- TAB 2: PB < 1 Pool -->
     <section id="panel-pbpool" class="card" hidden>
-      <h2>港股主板 P/B &lt; 1.0× 價值候選池（動態即時市值與即時 P/B）</h2>
-      <p class="card-sub">以基準帳面淨資產反推每股帳面值，隨即時市值動態更新最新 P/B 倍數。</p>
+      <h2>港股主板 P/B &lt; 1.0× 价值候选池（动态实时市值与实时 P/B）</h2>
+      <p class="card-sub">以基准账面净资产反推每股账面值，随实时市值动态更新最新 P/B 倍数。</p>
       <div class="table-wrap">
         <table class="data-table" id="pb-table"></table>
       </div>
@@ -60,28 +60,28 @@
 
     <!-- TAB 3: 00655 Look-through NAV -->
     <section id="panel-hk0655" class="card" hidden>
-      <h2>00655.HK 香港華人 · 穿透 NAV 回收率與控股折讓互動模型</h2>
-      <p class="card-sub">2026-06-30 已核實帳面組成：LAAPL 權益 HK$5,236m、LAAPL 無抵押股東貸款 HK$2,909m、其他合營 HK$161.7m、其他淨資產(扣銀行債) -HK$138.8m，合計核實股東權益 HK$8,168m（已發行 1,998.28m 股，每股帳面 NAV HK$4.087）。</p>
+      <h2>00655.HK 香港华人 · 穿透 NAV 回收率与控股折让交互模型</h2>
+      <p class="card-sub">2026-06-30 已核实账面组成：LAAPL 权益 HK$5,236m、LAAPL 无抵押股东贷款 HK$2,909m、其他合营 HK$161.7m、其他净资产(扣银行债) -HK$138.8m，合计核实股东权益 HK$8,168m（已发行 1,998.28m 股，每股账面 NAV HK$4.087）。</p>
 
       <div class="preset-row" style="margin-bottom:12px;">
-        <button type="button" class="preset-btn" data-655="0.05,0.30,0.40,0.60">極端下行 ($0.21)</button>
+        <button type="button" class="preset-btn" data-655="0.05,0.30,0.40,0.60">极端下行 ($0.21)</button>
         <button type="button" class="preset-btn" data-655="0.15,0.50,0.50,0.55">保守 ($0.49)</button>
         <button type="button" class="preset-btn" data-655="0.30,0.65,0.75,0.50">基本情景 ($0.86)</button>
-        <button type="button" class="preset-btn" data-655="0.70,0.95,1.00,0.35">樂觀 ($2.10)</button>
-        <button type="button" class="preset-btn" data-655="1.00,1.00,1.00,0.00">純帳面無折讓 ($4.09)</button>
+        <button type="button" class="preset-btn" data-655="0.70,0.95,1.00,0.35">乐观 ($2.10)</button>
+        <button type="button" class="preset-btn" data-655="1.00,1.00,1.00,0.00">纯账面无折让 ($4.09)</button>
       </div>
 
       <div class="controls-grid">
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>LAAPL 權益回收率</span><strong id="lbl-eq">30%</strong></div>
+          <div class="ctrl-head"><span>LAAPL 权益回收率</span><strong id="lbl-eq">30%</strong></div>
           <input type="range" id="rng-eq" min="0" max="100" step="5" value="30" />
         </div>
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>LAAPL 股東貸款回收率</span><strong id="lbl-loan">65%</strong></div>
+          <div class="ctrl-head"><span>LAAPL 股东贷款回收率</span><strong id="lbl-loan">65%</strong></div>
           <input type="range" id="rng-loan" min="10" max="100" step="5" value="65" />
         </div>
         <div class="ctrl-group">
-          <div class="ctrl-head"><span>額外控股／治理折讓</span><strong id="lbl-disc">50%</strong></div>
+          <div class="ctrl-head"><span>额外控股／治理折让</span><strong id="lbl-disc">50%</strong></div>
           <input type="range" id="rng-disc" min="0" max="75" step="5" value="50" />
         </div>
       </div>
@@ -91,8 +91,8 @@
 
     <!-- TAB 4: 03818 China Dongxiang -->
     <section id="panel-hk3818" class="card" hidden>
-      <h2>03818.HK 中國動向 · Level 3 金融資產十個半年變動與 FVTPL 實際現金流核對</h2>
-      <p class="card-sub">最新業績補齊：FY27 H1（截至 2026-09-30）營收 RMB 7.14 億元 (-4.5%)，歸母轉虧 RMB 1,300 萬元（中國運動服裝經營轉虧 1,800 萬元）；嚴格區分 Level 3 帳面處置額與全組合 FVTPL 現金回籠。</p>
+      <h2>03818.HK 中国动向 · Level 3 金融资产十个半年变动与 FVTPL 实际现金流核对</h2>
+      <p class="card-sub">最新业绩补齐：FY27 H1（截至 2026-09-30）营收 RMB 7.14 亿元 (-4.5%)，归母转亏 RMB 1,300 万元（中国运动服装经营转亏 1,800 万元）；严格区分 Level 3 账面处置额与全组合 FVTPL 现金回笼。</p>
       <div class="kpi-grid" id="kpis-3818" style="margin-bottom:14px;"></div>
       <div class="table-wrap">
         <table class="data-table" id="table-3818"></table>
@@ -104,42 +104,42 @@
   <script>
     (function () {
       const NET_CASH_POOL = [
-        { tier: "A級(核心)", code: "00909", name: "明源雲", sector: "軟件服務", snapPrice: 0.74, sharesYi: 18.95, netCashYi: 30.45 },
-        { tier: "A級(核心)", code: "06626", name: "越秀服務", sector: "物管地產", sharesYi: 15.02, snapPrice: 1.79, netCashYi: 57.16 },
-        { tier: "A級(核心)", code: "00420", name: "福田實業", sector: "紡織服飾", sharesYi: 12.35, snapPrice: 0.62, netCashYi: 14.79 },
-        { tier: "A級(核心)", code: "00710", name: "京東方精電", sector: "車載顯示", sharesYi: 7.916, snapPrice: 3.01, netCashYi: 45.04 },
-        { tier: "A級(核心)", code: "03983", name: "中海石油化學", sector: "化肥化工", sharesYi: 46.10, snapPrice: 1.70, netCashYi: 133.80 },
-        { tier: "A級(核心)", code: "00032", name: "港通控股", sector: "隧道投資", sharesYi: 3.73, snapPrice: 6.30, netCashYi: 29.43 },
-        { tier: "A級(核心)", code: "00113", name: "迪生創建", sector: "零售消費", sharesYi: 3.861, snapPrice: 5.49, netCashYi: 26.16 },
-        { tier: "A級(核心)", code: "02877", name: "神威藥業", sector: "中藥醫藥", sharesYi: 8.27, snapPrice: 8.38, netCashYi: 83.23 },
-        { tier: "A級(核心)", code: "02348", name: "東瑞製葯", sector: "醫藥製造", sharesYi: 15.00, snapPrice: 0.84, netCashYi: 14.83 },
-        { tier: "B級(優質)", code: "01896", name: "貓眼娛樂", sector: "傳媒票務", sharesYi: 11.72, snapPrice: 3.01, netCashYi: 35.43 },
-        { tier: "B級(優質)", code: "00321", name: "德永佳集團", sector: "紡織服飾", sharesYi: 13.82, snapPrice: 0.72, netCashYi: 9.84 },
-        { tier: "B級(優質)", code: "01666", name: "同仁堂科技", sector: "中藥醫藥", sharesYi: 12.83, snapPrice: 2.92, netCashYi: 36.33 },
-        { tier: "B級(優質)", code: "01205", name: "中信資源", sector: "能源資源", sharesYi: 77.74, snapPrice: 0.46, netCashYi: 32.46 },
-        { tier: "B級(優質)", code: "01114", name: "華晨中國", sector: "汽車製造", sharesYi: 50.45, snapPrice: 1.60, netCashYi: 71.09 },
-        { tier: "B級(優質)", code: "06980", name: "八馬茶業", sector: "食品飲品", sharesYi: 0.8286, snapPrice: 21.22, netCashYi: 13.46 },
-        { tier: "B級(優質)", code: "00811", aShare: "sh601811", name: "新華文軒", sector: "出版傳媒", sharesYi: 12.34, snapPrice: 8.40, netCashYi: 97.82 }
+        { tier: "A级(核心)", code: "00909", name: "明源云", sector: "软件服务", snapPrice: 0.74, sharesYi: 18.95, netCashYi: 30.45 },
+        { tier: "A级(核心)", code: "06626", name: "越秀服务", sector: "物管地产", sharesYi: 15.02, snapPrice: 1.79, netCashYi: 57.16 },
+        { tier: "A级(核心)", code: "00420", name: "福田实业", sector: "纺织服饰", sharesYi: 12.35, snapPrice: 0.62, netCashYi: 14.79 },
+        { tier: "A级(核心)", code: "00710", name: "京东方精电", sector: "车载显示", sharesYi: 7.916, snapPrice: 3.01, netCashYi: 45.04 },
+        { tier: "A级(核心)", code: "03983", name: "中海石油化学", sector: "化肥化工", sharesYi: 46.10, snapPrice: 1.70, netCashYi: 133.80 },
+        { tier: "A级(核心)", code: "00032", name: "港通控股", sector: "隧道投资", sharesYi: 3.73, snapPrice: 6.30, netCashYi: 29.43 },
+        { tier: "A级(核心)", code: "00113", name: "迪生创建", sector: "零售消费", sharesYi: 3.861, snapPrice: 5.49, netCashYi: 26.16 },
+        { tier: "A级(核心)", code: "02877", name: "神威药业", sector: "中药医药", sharesYi: 8.27, snapPrice: 8.38, netCashYi: 83.23 },
+        { tier: "A级(核心)", code: "02348", name: "东瑞制药", sector: "医药制造", sharesYi: 15.00, snapPrice: 0.84, netCashYi: 14.83 },
+        { tier: "B级(优质)", code: "01896", name: "猫眼娱乐", sector: "传媒票务", sharesYi: 11.72, snapPrice: 3.01, netCashYi: 35.43 },
+        { tier: "B级(优质)", code: "00321", name: "德永佳集团", sector: "纺织服饰", sharesYi: 13.82, snapPrice: 0.72, netCashYi: 9.84 },
+        { tier: "B级(优质)", code: "01666", name: "同仁堂科技", sector: "中药医药", sharesYi: 12.83, snapPrice: 2.92, netCashYi: 36.33 },
+        { tier: "B级(优质)", code: "01205", name: "中信资源", sector: "能源资源", sharesYi: 77.74, snapPrice: 0.46, netCashYi: 32.46 },
+        { tier: "B级(优质)", code: "01114", name: "华晨中国", sector: "汽车制造", sharesYi: 50.45, snapPrice: 1.60, netCashYi: 71.09 },
+        { tier: "B级(优质)", code: "06980", name: "八马茶业", sector: "食品饮品", sharesYi: 0.8286, snapPrice: 21.22, netCashYi: 13.46 },
+        { tier: "B级(优质)", code: "00811", aShare: "sh601811", name: "新华文轩", sector: "出版传媒", sharesYi: 12.34, snapPrice: 8.40, netCashYi: 97.82 }
       ];
 
       const PB_POOL = [
-        { code: "00017", name: "新世界發展", cat: "地產", baseMcapBn: 17.6, basePb: 0.09 },
-        { code: "00010", name: "恒隆集團", cat: "地產控股", baseMcapBn: 20.0, basePb: 0.13 },
-        { code: "00014", name: "希慎興業", cat: "地產收租", baseMcapBn: 16.0, basePb: 0.22 },
-        { code: "00101", name: "恒隆地產", cat: "地產收租", baseMcapBn: 35.0, basePb: 0.26 },
-        { code: "00001", name: "長和", cat: "綜合企業", baseMcapBn: 265.0, basePb: 0.37 },
-        { code: "00012", name: "恒基地產", cat: "地產", baseMcapBn: 129.0, basePb: 0.38 },
-        { code: "01113", name: "長實集團", cat: "地產／綜合", baseMcapBn: 158.0, basePb: 0.38 },
-        { code: "00019", name: "太古股份公司 A", cat: "綜合企業", baseMcapBn: 126.0, basePb: 0.39 },
-        { code: "00016", name: "新鴻基地產", cat: "地產", baseMcapBn: 333.0, basePb: 0.53 },
-        { code: "00083", name: "信和置業", cat: "地產(淨現金)", baseMcapBn: 98.0, basePb: 0.56 },
-        { code: "00004", name: "九龍倉集團", cat: "綜合／地產", baseMcapBn: 56.0, basePb: 0.60 },
-        { code: "00823", name: "領展房產基金", cat: "REIT", baseMcapBn: 100.0, basePb: 0.67 },
-        { code: "00148", name: "建滔集團", cat: "工業覆銅面板", baseMcapBn: 58.0, basePb: 0.67 },
-        { code: "03888", name: "金山軟件", cat: "科技軟件", baseMcapBn: 33.0, basePb: 0.82 },
-        { code: "00066", name: "港鐵公司", cat: "交通／地產", baseMcapBn: 198.0, basePb: 0.87 },
-        { code: "00288", name: "萬洲國際", cat: "食品消費", baseMcapBn: 96.0, basePb: 0.95 },
-        { code: "01044", name: "恒安國際", cat: "日用消費", baseMcapBn: 25.0, basePb: 0.98 }
+        { code: "00017", name: "新世界发展", cat: "地产", baseMcapBn: 17.6, basePb: 0.09 },
+        { code: "00010", name: "恒隆集团", cat: "地产控股", baseMcapBn: 20.0, basePb: 0.13 },
+        { code: "00014", name: "希慎兴业", cat: "地产收租", baseMcapBn: 16.0, basePb: 0.22 },
+        { code: "00101", name: "恒隆地产", cat: "地产收租", baseMcapBn: 35.0, basePb: 0.26 },
+        { code: "00001", name: "长和", cat: "综合企业", baseMcapBn: 265.0, basePb: 0.37 },
+        { code: "00012", name: "恒基地产", cat: "地产", baseMcapBn: 129.0, basePb: 0.38 },
+        { code: "01113", name: "长实集团", cat: "地产／综合", baseMcapBn: 158.0, basePb: 0.38 },
+        { code: "00019", name: "太古股份公司 A", cat: "综合企业", baseMcapBn: 126.0, basePb: 0.39 },
+        { code: "00016", name: "新鸿基地产", cat: "地产", baseMcapBn: 333.0, basePb: 0.53 },
+        { code: "00083", name: "信和置业", cat: "地产(净现金)", baseMcapBn: 98.0, basePb: 0.56 },
+        { code: "00004", name: "九龙仓集团", cat: "综合／地产", baseMcapBn: 56.0, basePb: 0.60 },
+        { code: "00823", name: "领展房产基金", cat: "REIT", baseMcapBn: 100.0, basePb: 0.67 },
+        { code: "00148", name: "建滔集团", cat: "工业覆铜面板", baseMcapBn: 58.0, basePb: 0.67 },
+        { code: "03888", name: "金山软件", cat: "科技软件", baseMcapBn: 33.0, basePb: 0.82 },
+        { code: "00066", name: "港铁公司", cat: "交通／地产", baseMcapBn: 198.0, basePb: 0.87 },
+        { code: "00288", name: "万洲国际", cat: "食品消费", baseMcapBn: 96.0, basePb: 0.95 },
+        { code: "01044", name: "恒安国际", cat: "日用消费", baseMcapBn: 25.0, basePb: 0.98 }
       ];
 
       const L3_3818 = [
@@ -162,8 +162,8 @@
         const st = document.getElementById("status-text");
         dot.className = `dot ${LiveMarket.state.liveOk ? "ok" : ""}`;
         st.textContent = LiveMarket.state.liveOk
-          ? `港股即時股價・即時市值已連線更新 (${LiveMarket.state.updatedAtHkt})`
-          : `基準快照模式 (${LiveMarket.state.updatedAtHkt || "離線備援"})`;
+          ? `港股实时股价・实时市值已更新 (${LiveMarket.state.updatedAtHkt})`
+          : `基准快照模式 (${LiveMarket.state.updatedAtHkt || "离线备用"})`;
 
         // Tab 1: Net Cash
         const ncRows = NET_CASH_POOL.map((item) => {
@@ -181,22 +181,22 @@
         const belowOne = ncRows.filter((r) => r.ratio < 1).length;
 
         document.getElementById("nc-kpis").innerHTML = `
-          <div class="kpi-box"><div class="kpi-title">16 隻標的即時總市值合計</div><div class="kpi-num">${totalMcap.toFixed(1)} 億港元</div><div class="kpi-foot">隨即時股價動態加總</div></div>
-          <div class="kpi-box"><div class="kpi-title">嚴格淨現金合計</div><div class="kpi-num up">${totalCash.toFixed(1)} 億港元</div><div class="kpi-foot">整體市值/淨現金 ${(totalMcap / totalCash).toFixed(2)}×</div></div>
-          <div class="kpi-box"><div class="kpi-title">市值低於淨現金 (&lt;1.0×) 家數</div><div class="kpi-num">${belowOne} / 16 隻</div><div class="kpi-foot">負企業價值 (Negative EV) 標的</div></div>
+          <div class="kpi-box"><div class="kpi-title">16 只标的实时总市值合计</div><div class="kpi-num">${totalMcap.toFixed(1)} 亿港元</div><div class="kpi-foot">随实时股价动态加总</div></div>
+          <div class="kpi-box"><div class="kpi-title">严格净现金合计</div><div class="kpi-num up">${totalCash.toFixed(1)} 亿港元</div><div class="kpi-foot">整体市值/净现金 ${(totalMcap / totalCash).toFixed(2)}×</div></div>
+          <div class="kpi-box"><div class="kpi-title">市值低于净现金 (&lt;1.0×) 家数</div><div class="kpi-num">${belowOne} / 16 只</div><div class="kpi-foot">负企业价值 (Negative EV) 标的</div></div>
         `;
 
         document.getElementById("nc-table").innerHTML = `
           <thead>
             <tr>
-              <th>代碼 / 名稱</th>
-              <th>分級 / 行業</th>
-              <th>即時股價</th>
+              <th>代码 / 名称</th>
+              <th>分级 / 行业</th>
+              <th>实时股价</th>
               <th>即日升跌</th>
-              <th>即時總市值 (億港元)</th>
-              <th>嚴格淨現金 (億港元)</th>
-              <th>即時市值 / 嚴格淨現金</th>
-              <th>淨現金佔市值 %</th>
+              <th>实时总市值 (亿港元)</th>
+              <th>严格净现金 (亿港元)</th>
+              <th>实时市值 / 严格净现金</th>
+              <th>净现金占市值 %</th>
             </tr>
           </thead>
           <tbody>
@@ -223,10 +223,10 @@
               <div><strong>HK$${r.price.toFixed(r.price < 1 ? 3 : 2)}</strong></div>
             </div>
             <div class="m-card-grid">
-              <div>即時市值：<strong>${r.mcapYi.toFixed(2)}億</strong></div>
-              <div>嚴格淨現金：<strong>${r.netCashYi.toFixed(2)}億</strong></div>
-              <div>市值/淨現金：<strong class="${r.ratio < 1 ? 'up' : ''}">${r.ratio.toFixed(3)}×</strong></div>
-              <div>淨現金覆蓋：<strong>${r.cashPct.toFixed(1)}%</strong></div>
+              <div>实时市值：<strong>${r.mcapYi.toFixed(2)}亿</strong></div>
+              <div>严格净现金：<strong>${r.netCashYi.toFixed(2)}亿</strong></div>
+              <div>市值/净现金：<strong class="${r.ratio < 1 ? 'up' : ''}">${r.ratio.toFixed(3)}×</strong></div>
+              <div>净现金覆盖：<strong>${r.cashPct.toFixed(1)}%</strong></div>
             </div>
           </div>
         `).join("");
@@ -243,13 +243,13 @@
         document.getElementById("pb-table").innerHTML = `
           <thead>
             <tr>
-              <th>代碼 / 公司</th>
-              <th>板塊</th>
-              <th>即時股價</th>
+              <th>代码 / 公司</th>
+              <th>板块</th>
+              <th>实时股价</th>
               <th>即日升跌</th>
-              <th>即時總市值 (HK$bn)</th>
-              <th>推算帳面淨資產 (HK$bn)</th>
-              <th>動態即時 P/B</th>
+              <th>实时总市值 (HK$bn)</th>
+              <th>推算账面净资产 (HK$bn)</th>
+              <th>动态实时 P/B</th>
             </tr>
           </thead>
           <tbody>
@@ -286,10 +286,10 @@
         const upside655 = ((perShareRec - p655) / p655) * 100;
 
         document.getElementById("kpis-655").innerHTML = `
-          <div class="kpi-box"><div class="kpi-title">00655 即時股價 / 即時市值</div><div class="kpi-num">HK$${p655.toFixed(3)}</div><div class="kpi-foot">即時市值 HK$${mcap655M.toFixed(1)}m · 會計 P/B ${(p655 / 4.087).toFixed(3)}×</div></div>
-          <div class="kpi-box"><div class="kpi-title">情景穿透回收總值</div><div class="kpi-num">HK$${Math.round(netRecM).toLocaleString()}m</div><div class="kpi-foot">折讓前 HK$${Math.round(grossRecM).toLocaleString()}m</div></div>
-          <div class="kpi-box"><div class="kpi-title">每股穿透資產回收值</div><div class="kpi-num">HK$${perShareRec.toFixed(3)}</div><div class="kpi-foot">帳面每股 NAV HK$4.087</div></div>
-          <div class="kpi-box"><div class="kpi-title">相對即時股價潛在空間</div><div class="kpi-num ${upside655 >= 0 ? 'up' : 'down'}">${upside655 >= 0 ? "+" : ""}${upside655.toFixed(1)}%</div><div class="kpi-foot">非目標價；反映回收與治理折讓敏感度</div></div>
+          <div class="kpi-box"><div class="kpi-title">00655 实时股价 / 实时市值</div><div class="kpi-num">HK$${p655.toFixed(3)}</div><div class="kpi-foot">实时市值 HK$${mcap655M.toFixed(1)}m · 会计 P/B ${(p655 / 4.087).toFixed(3)}×</div></div>
+          <div class="kpi-box"><div class="kpi-title">情景穿透回收总值</div><div class="kpi-num">HK$${Math.round(netRecM).toLocaleString()}m</div><div class="kpi-foot">折让前 HK$${Math.round(grossRecM).toLocaleString()}m</div></div>
+          <div class="kpi-box"><div class="kpi-title">每股穿透资产回收值</div><div class="kpi-num">HK$${perShareRec.toFixed(3)}</div><div class="kpi-foot">账面每股 NAV HK$4.087</div></div>
+          <div class="kpi-box"><div class="kpi-title">相对实时股价潜在空间</div><div class="kpi-num ${upside655 >= 0 ? 'up' : 'down'}">${upside655 >= 0 ? "+" : ""}${upside655.toFixed(1)}%</div><div class="kpi-foot">非目标价；反映回收与治理折让敏感度</div></div>
         `;
 
         // Tab 4: 03818
@@ -300,21 +300,21 @@
         const l3HkdYi = (54.68 * cnyHkd);
 
         document.getElementById("kpis-3818").innerHTML = `
-          <div class="kpi-box"><div class="kpi-title">03818 即時股價 / 即時市值</div><div class="kpi-num">HK$${p3818.toFixed(3)}</div><div class="kpi-foot">即時總市值 ${mcap3818Yi.toFixed(2)} 億港元</div></div>
-          <div class="kpi-box"><div class="kpi-title">FY26末 Level 3 金融資產帳面</div><div class="kpi-num">RMB 54.68億</div><div class="kpi-foot">折合 ${l3HkdYi.toFixed(1)} 億港元（即時市值之 ${(l3HkdYi / mcap3818Yi).toFixed(2)}×）</div></div>
-          <div class="kpi-box"><div class="kpi-title">FY27 H1 最新業績 (2026-09-30)</div><div class="kpi-num down">-RMB 1,300萬</div><div class="kpi-foot">營收 RMB 7.14億 (-4.5%) · 運動服裝轉虧</div></div>
+          <div class="kpi-box"><div class="kpi-title">03818 实时股价 / 实时市值</div><div class="kpi-num">HK$${p3818.toFixed(3)}</div><div class="kpi-foot">实时总市值 ${mcap3818Yi.toFixed(2)} 亿港元</div></div>
+          <div class="kpi-box"><div class="kpi-title">FY26末 Level 3 金融资产账面</div><div class="kpi-num">RMB 54.68亿</div><div class="kpi-foot">折合 ${l3HkdYi.toFixed(1)} 亿港元（实时市值之 ${(l3HkdYi / mcap3818Yi).toFixed(2)}×）</div></div>
+          <div class="kpi-box"><div class="kpi-title">FY27 H1 最新业绩 (2026-09-30)</div><div class="kpi-num down">-RMB 1,300万</div><div class="kpi-foot">营收 RMB 7.14亿 (-4.5%) · 运动服装转亏</div></div>
         `;
 
         document.getElementById("table-3818").innerHTML = `
           <thead>
             <tr>
-              <th>財年半年</th>
+              <th>财年半年</th>
               <th>Level 3 期初 (RMB m)</th>
-              <th>新增購入</th>
-              <th>處置帳面額</th>
-              <th>公允值變動</th>
+              <th>新增购入</th>
+              <th>处置账面额</th>
+              <th>公允值变动</th>
               <th>Level 3 期末 (RMB m)</th>
-              <th>全組合 FVTPL 實際淨現金回籠/(投入)</th>
+              <th>全组合 FVTPL 实际净现金回笼/(投入)</th>
             </tr>
           </thead>
           <tbody>

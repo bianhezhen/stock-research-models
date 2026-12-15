@@ -147,7 +147,7 @@
 
   function nowHktString() {
     return (
-      new Intl.DateTimeFormat("zh-HK", {
+      new Intl.DateTimeFormat("zh-CN", {
         timeZone: "Asia/Hong_Kong",
         month: "2-digit",
         day: "2-digit",
@@ -174,7 +174,7 @@
         const tril = it.combinedMktCapTrilKrw || it.mktCapLocal / 1e12;
         mktCapUsdB = (tril * 1000) / state.fx.USD_KRW;
         mktCapHkdYi = mktCapUsdB * state.fx.USD_HKD * 10;
-        mktCapDisplay = `₩${tril.toFixed(1)}萬億 (US$${mktCapUsdB.toFixed(1)}B)`;
+        mktCapDisplay = `₩${tril.toFixed(1)}万亿 (US$${mktCapUsdB.toFixed(1)}B)`;
       } else if (curr === "AUD") {
         const audB = it.mktCapLocal / 1e9;
         mktCapUsdB = audB * state.fx.AUD_USD;
@@ -184,7 +184,7 @@
         const twdB = it.mktCapLocal / 1e9;
         mktCapUsdB = twdB / state.fx.USD_TWD;
         mktCapHkdYi = mktCapUsdB * state.fx.USD_HKD * 10;
-        mktCapDisplay = `NT$${(it.mktCapLocal / 1e8).toFixed(0)}億 (US$${mktCapUsdB.toFixed(1)}B)`;
+        mktCapDisplay = `NT$${(it.mktCapLocal / 1e8).toFixed(0)}亿 (US$${mktCapUsdB.toFixed(1)}B)`;
       }
       return {
         price: it.price,
@@ -218,7 +218,7 @@
       const primaryYi = ahActualHkdYi != null ? ahActualHkdYi : totalHkdYi;
       mktCapUsdB = primaryYi != null ? primaryYi / 10 / state.fx.USD_HKD : null;
       if (ahActualHkdYi != null && totalHkdYi != null) {
-        mktCapDisplay = `A+H ${formatYi(ahActualHkdYi)}港元 · H口徑 ${formatYi(totalHkdYi)}`;
+        mktCapDisplay = `A+H ${formatYi(ahActualHkdYi)}港元 · H口径 ${formatYi(totalHkdYi)}`;
       } else if (totalHkdYi != null) {
         mktCapDisplay = `${formatYi(totalHkdYi)}港元`;
       }
@@ -248,9 +248,9 @@
 
   function formatYi(yi) {
     if (yi == null || !Number.isFinite(yi)) return "—";
-    if (yi >= 10000) return `${(yi / 10000).toFixed(2)}萬億`;
-    if (yi >= 100) return `${yi.toFixed(1)}億`;
-    return `${yi.toFixed(2)}億`;
+    if (yi >= 10000) return `${(yi / 10000).toFixed(2)}万亿`;
+    if (yi >= 100) return `${yi.toFixed(1)}亿`;
+    return `${yi.toFixed(2)}亿`;
   }
 
   function formatPrice(val, curr) {
@@ -290,13 +290,13 @@
       <div class="lm-bar-inner">
         <div class="lm-top-row">
           <div class="lm-nav-left">
-            <a class="lm-back-link" href="${cfg.backHref || "../index.html"}">← 股票模型總庫</a>
-            <span class="lm-title">${cfg.title || "即時股價與市值監察"}</span>
+            <a class="lm-back-link" href="${cfg.backHref || "../index.html"}">← 股票模型总库</a>
+            <span class="lm-title">${cfg.title || "实时股价与市值监控"}</span>
           </div>
           <div class="lm-status-right">
             <span class="lm-dot" id="lm-dot"></span>
-            <span id="lm-status">正在連線即時行情…</span>
-            <button type="button" class="lm-btn" id="lm-refresh-btn">刷新股價</button>
+            <span id="lm-status">正在连接实时行情…</span>
+            <button type="button" class="lm-btn" id="lm-refresh-btn">刷新股价</button>
           </div>
         </div>
         <div class="lm-tickers" id="lm-tickers"></div>
@@ -319,8 +319,8 @@
       const wrap = bar.querySelector("#lm-tickers");
       dot.className = `lm-dot ${state.liveOk ? "ok" : ""}`;
       st.textContent = state.liveOk
-        ? `即時行情・市值已更新 (${state.updatedAtHkt})`
-        : `基準快照 (${state.updatedAtHkt || "離線備援"})`;
+        ? `实时行情・市值已更新 (${state.updatedAtHkt})`
+        : `基准快照 (${state.updatedAtHkt || "离线备用"})`;
 
       const cards = [];
       (cfg.stocks || []).forEach((s) => {
@@ -331,7 +331,7 @@
         const sign = chg > 0 ? "+" : "";
         cards.push(`
           <div class="lm-chip">
-            <div class="lm-chip-head"><span>${s.label}</span><span>即時市值</span></div>
+            <div class="lm-chip-head"><span>${s.label}</span><span>实时市值</span></div>
             <div class="lm-chip-price">
               <span>${formatPrice(info.price, info.currency)}</span>
               <span class="${cls}">${sign}${chg.toFixed(2)}%</span>
@@ -350,12 +350,12 @@
         const disp = c.code === "hf_HG" ? `US$${(cm.price / 100).toFixed(2)}/lb` : `US$${cm.price.toFixed(2)}${c.unit || ""}`;
         cards.push(`
           <div class="lm-chip">
-            <div class="lm-chip-head"><span>${c.label}</span><span>商品期貨</span></div>
+            <div class="lm-chip-head"><span>${c.label}</span><span>商品期货</span></div>
             <div class="lm-chip-price">
               <span>${disp}</span>
               <span class="${cls}">${sign}${chg.toFixed(2)}%</span>
             </div>
-            <div class="lm-chip-mcap">${c.code === "hf_HG" ? `約 US$${Math.round(cm.price * 22.0462).toLocaleString()}/t` : "即時指標"}</div>
+            <div class="lm-chip-mcap">${c.code === "hf_HG" ? `约 US$${Math.round(cm.price * 22.0462).toLocaleString()}/t` : "实时指标"}</div>
           </div>
         `);
       });
