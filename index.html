@@ -118,7 +118,7 @@
     <!-- Sector Filter Tabs -->
     <section>
       <nav class="tabs" id="sector-tabs" style="margin-bottom:12px;">
-        <button class="tab-btn active" data-sec="ALL" type="button">全部模型與 App (15)</button>
+        <button class="tab-btn active" data-sec="ALL" type="button">全部模型與 App</button>
         <button class="tab-btn" data-sec="APP" type="button">App 工具</button>
         <button class="tab-btn" data-sec="OIL" type="button">石油與天然氣</button>
         <button class="tab-btn" data-sec="GOLD" type="button">黃金與礦業</button>
@@ -197,7 +197,7 @@
           desc: "跨國油企統一 IFRS 調整與頁岩油單井經濟性拆解，頂部配備即時油價、即時股價與市值追蹤列。",
           leadSpec: { qt: "usOXY" }, leadLabel: "OXY 西方石油",
           href: "./oil/brent85.html",
-          altHref: "./oil/oxy-2025.html", altLabel: "OXY 頁岩油報告 ↗"
+          related: [{ href: "./oil/oxy-2025.html", label: "OXY 頁岩油報告 ↗" }]
         },
         {
           sec: "GOLD", badge: "12 家金礦深度 v3", badgeCls: "amber",
@@ -205,7 +205,7 @@
           desc: "全口徑統一「億港元」：2023A–2026Q3 業績傳導回測、四口徑礦山壽命與 53 座單體礦山庫、2026E–2028E 2,500–5,000 美元/盎司即時滑桿、盈虧平衡與三組二維壓力測試。",
           leadSpec: { qt: "hk02099" }, leadLabel: "02099 中國黃金國際",
           href: "./gold/hk-12-gold-miners-v3.html",
-          altHref: "https://github.com/gemcodex/stock-research-models/blob/main/gold/HK_12_GOLD_MINERS_V3_REPORT.md", altLabel: "GitHub 報告 ↗",
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/gold/HK_12_GOLD_MINERS_V3_REPORT.md", label: "GitHub 報告 ↗" }],
           xlsx: "./models/gold/1031_香港12金礦股深度分析_業績壽命與金價敏感度_20261208.xlsx"
         },
         {
@@ -238,6 +238,7 @@
           desc: "CCFI 運價、貨量與燃油成本二維敏感度矩陣，橫向比較中遠海控、東方海外、海豐、長榮、陽明及 ZIM 即時股價與即時市值。",
           leadSpec: { qt: "hk01919", aShare: "sh601919" }, leadLabel: "01919 中遠海控",
           href: "./shipping/index.html",
+          related: [{ href: "./shipping/shipping-sensitivity-report.html", label: "集運敏感度報告 ↗" }],
           xlsx: "./models/shipping/1919-Shipping-Model-v3.xlsx"
         },
         {
@@ -246,6 +247,7 @@
           desc: "拆解內貿油運／LNG 長約底盤與外貿 VLCC 現貨彈性（2026 9M 歸母 +171.9% 至 73.9 億 RMB），配備即時 A+H 股價與市值追蹤。",
           leadSpec: { qt: "hk01138", aShare: "sh600026" }, leadLabel: "01138 中遠海能",
           href: "./shipping/cosco-energy-1138.html",
+          related: [{ href: "./shipping/1138-research.html", label: "中遠海能深度研究 ↗" }],
           xlsx: "./models/shipping/1138_中遠海能_18季財務回測_運價敏感度.xlsx"
         },
         {
@@ -262,7 +264,7 @@
           desc: "全市場 2,767 隻普通股+REIT 嚴格篩選：美債 5.06% 門檻、高淨現金、10 年低谷正 FCF 與 6 欄極端壓測，支援 1030 標準 A 池、1031 嚴格壓測及大盤增強三模式切換。",
           leadSpec: { qt: "hk00811", aShare: "sh601811" }, leadLabel: "00811 新華文軒",
           href: "./value/moat-dividend.html",
-          altHref: "https://github.com/gemcodex/stock-research-models/blob/main/value/MOAT_DIVIDEND_MODEL.md", altLabel: "GitHub 報告 ↗",
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/MOAT_DIVIDEND_MODEL.md", label: "GitHub 報告 ↗" }],
           xlsx: "./models/value/全港股護城河收息組合模型_v03_r2_20261207.xlsx"
         },
         {
@@ -271,7 +273,7 @@
           desc: "獨立破淨現金（市值/嚴格淨現金 0.45×–0.86×）穿透精算器：即時重算每百萬本金穿透享有淨現金倍數、常規普通息 vs 特別息拆解及 ≥1.25× 估值修復止盈訊號。",
           leadSpec: { qt: "hk03983" }, leadLabel: "03983 中海石油化學",
           href: "./value/net-cash-dividend.html",
-          altHref: "https://github.com/gemcodex/stock-research-models/blob/main/value/NET_CASH_DIVIDEND_MODEL.md", altLabel: "GitHub 報告 ↗",
+          related: [{ href: "https://github.com/bianhezhen/stock-research-models/blob/main/value/NET_CASH_DIVIDEND_MODEL.md", label: "GitHub 報告 ↗" }],
           xlsx: "./models/value/港股破淨現金收息組合模型_20261207.xlsx"
         },
         {
@@ -288,7 +290,10 @@
           desc: "中國移動可用淨現金與 FCF 覆息率、萬洲國際歐美肉製品現金流及恆指高息股環球折讓比較，整合即時股價與市值追蹤。",
           leadSpec: { qt: "hk00941", aShare: "sh600941" }, leadLabel: "00941 中國移動",
           href: "./value/hsi-core-three.html",
-          altHref: "./value/wh-group-0288.html", altLabel: "0288 萬洲專題 ↗"
+          related: [
+            { href: "./value/hsi-high-dividend.html", label: "恆指高息股估值 ↗" },
+            { href: "./value/wh-group-0288.html", label: "0288 萬洲專題 ↗" }
+          ]
         }
       ];
 
@@ -386,7 +391,7 @@
               <div class="hub-live-box" style="margin-bottom:10px;">${liveHtml}</div>
               <div class="hub-actions">
                 <a class="btn-link" href="${c.href}" ${targetAttr}>${c.external ? "開啟線上 App ↗" : "開啟互動模型 →"}</a>
-                ${c.altHref ? `<a class="btn-link sec" href="${c.altHref}">${c.altLabel}</a>` : ""}
+                ${(c.related || []).map(({ href, label }) => `<a class="btn-link sec" href="${href}">${label}</a>`).join("")}
                 ${c.xlsx ? `<a class="btn-link sec" href="${c.xlsx}" download>Excel 模型</a>` : ""}
                 ${c.repoHref ? `<a class="btn-link sec" href="${c.repoHref}" target="_blank" rel="noopener">GitHub 源碼</a>` : ""}
               </div>
@@ -468,6 +473,7 @@
         renderStocks();
       }
 
+      document.querySelector('#sector-tabs [data-sec="ALL"]').append(` (${MODEL_CARDS.length})`);
       document.getElementById("sector-tabs").addEventListener("click", (e) => {
         const btn = e.target.closest(".tab-btn");
         if (!btn) return;
@@ -484,6 +490,7 @@
 
       document.getElementById("btn-refresh").addEventListener("click", refreshAll);
 
+      renderCards();
       refreshAll();
       setInterval(() => {
         if (document.getElementById("chk-auto").checked && document.visibilityState === "visible") {
