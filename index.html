@@ -89,10 +89,10 @@
         <span class="badge-tag">35 標的 · 即時股價與市值</span>
       </div>
       <div class="nav-actions">
-        <a href="https://gemcodex.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener" class="nav-link">港股回購監察 App ↗</a>
+        <a href="https://bianhezhen.github.io/hkex-buyback-monitor/" target="_blank" rel="noopener" class="nav-link" id="buyback-link">港股回購監察 App ↗</a>
         <a href="./models/index/Codex_Backup_跨板塊研究總索引_2026Q3_20261129_現行版.xlsx" class="nav-link" download>下載總索引 Excel</a>
         <button type="button" class="nav-btn" id="btn-refresh">刷新即時股價・市值</button>
-        <a href="./__auth/logout" class="nav-link" title="在此裝置登出並重新上鎖">鎖定</a>
+        <a href="./__auth/logout" class="nav-link" id="site-link" title="在此裝置登出並重新上鎖">鎖定</a>
       </div>
     </div>
   </header>
@@ -151,14 +151,22 @@
   <script src="./assets/live-quotes.js"></script>
   <script>
     (function () {
+      // GitHub Pages 不提供 Vercel 的登入與登出路由。
+      if (location.hostname === "bianhezhen.github.io") {
+        const siteLink = document.getElementById("site-link");
+        siteLink.href = "/";
+        siteLink.textContent = "投研工具首頁";
+        siteLink.removeAttribute("title");
+      }
+
       const MODEL_CARDS = [
         {
           sec: "APP", badge: "iPhone PWA & SwiftUI App", badgeCls: "teal",
           title: "港股回購監察 App（HKEX 主板即時市值版）",
           desc: "自動抓取港交所每日主板股份購回報告，整合逐隻回購股即時股價、即時總市值、當日回購佔市值比例 (bps)，一鍵匯出標準 6 分頁中文 Excel。",
           leadSpec: { qt: "hk00700" }, leadLabel: "00700 騰訊示範",
-          href: "https://gemcodex.github.io/hkex-buyback-monitor/", external: true,
-          repoHref: "https://github.com/gemcodex/hkex-buyback-monitor"
+          href: document.getElementById("buyback-link").href, external: true,
+          repoHref: "https://github.com/bianhezhen/hkex-buyback-monitor"
         },
         {
           sec: "OIL", badge: "油氣旗艦 v34", badgeCls: "",
